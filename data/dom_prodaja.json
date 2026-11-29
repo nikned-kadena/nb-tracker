@@ -1,371 +1,375 @@
 {
   "mode": "prodaja",
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "pocetak_pracenja": "2026-06-29",
   "ukupno": {
-    "n_zavrseni": 464,
-    "n_aktivni": 288,
+    "n_zavrseni": 474,
+    "n_aktivni": 279,
     "dom_medijana": 52,
     "metod": "kaplan-meier",
     "pouzdano": true,
     "naivna_medijana_samo_skinuti": 23,
-    "starost_aktivnih_medijana": 59,
-    "udeo_jos_u_ponudi": 0.1942,
-    "udeo_aktivnih_pct": 38,
+    "starost_aktivnih_medijana": 60,
+    "udeo_jos_u_ponudi": 0.1881,
+    "udeo_aktivnih_pct": 37,
     "skinuti_p25": 9,
     "skinuti_p75": 52,
-    "brzo_do_30d": 60,
+    "brzo_do_30d": 59,
     "sporo_preko_180d": 0,
     "kriva": [
       {
         "dan": 2,
-        "preziveli": 0.9651
+        "preziveli": 0.964
       },
       {
         "dan": 4,
-        "preziveli": 0.922
+        "preziveli": 0.9196
       },
       {
         "dan": 6,
-        "preziveli": 0.9002
+        "preziveli": 0.8979
       },
       {
         "dan": 8,
-        "preziveli": 0.8426
+        "preziveli": 0.8405
       },
       {
         "dan": 10,
-        "preziveli": 0.786
+        "preziveli": 0.7841
       },
       {
         "dan": 12,
-        "preziveli": 0.7664
+        "preziveli": 0.7633
       },
       {
         "dan": 14,
-        "preziveli": 0.7495
+        "preziveli": 0.7465
       },
       {
         "dan": 16,
-        "preziveli": 0.7155
+        "preziveli": 0.7126
       },
       {
         "dan": 18,
-        "preziveli": 0.7055
+        "preziveli": 0.7027
       },
       {
         "dan": 20,
-        "preziveli": 0.694
+        "preziveli": 0.6913
       },
       {
         "dan": 22,
-        "preziveli": 0.6824
+        "preziveli": 0.6798
       },
       {
         "dan": 24,
-        "preziveli": 0.659
+        "preziveli": 0.6566
       },
       {
         "dan": 26,
-        "preziveli": 0.6501
+        "preziveli": 0.6477
       },
       {
         "dan": 28,
-        "preziveli": 0.6365
+        "preziveli": 0.6343
       },
       {
         "dan": 30,
-        "preziveli": 0.6092
+        "preziveli": 0.6072
       },
       {
         "dan": 32,
-        "preziveli": 0.5798
+        "preziveli": 0.5766
       },
       {
         "dan": 36,
-        "preziveli": 0.5736
+        "preziveli": 0.5704
       },
       {
         "dan": 38,
-        "preziveli": 0.5611
+        "preziveli": 0.558
       },
       {
         "dan": 40,
-        "preziveli": 0.5549
+        "preziveli": 0.5518
       },
       {
         "dan": 42,
-        "preziveli": 0.5517
+        "preziveli": 0.5487
       },
       {
         "dan": 44,
-        "preziveli": 0.5327
+        "preziveli": 0.5299
       },
       {
         "dan": 46,
-        "preziveli": 0.523
+        "preziveli": 0.5204
       },
       {
         "dan": 48,
-        "preziveli": 0.5197
+        "preziveli": 0.5171
       },
       {
         "dan": 50,
-        "preziveli": 0.5097
+        "preziveli": 0.5073
       },
       {
         "dan": 52,
-        "preziveli": 0.4908
+        "preziveli": 0.4888
       },
       {
         "dan": 54,
-        "preziveli": 0.482
+        "preziveli": 0.4801
       },
       {
         "dan": 56,
-        "preziveli": 0.4694
+        "preziveli": 0.4676
       },
       {
         "dan": 59,
-        "preziveli": 0.4622
+        "preziveli": 0.4605
       },
       {
         "dan": 61,
-        "preziveli": 0.4559
+        "preziveli": 0.4527
       },
       {
         "dan": 65,
-        "preziveli": 0.4473
+        "preziveli": 0.4442
       },
       {
         "dan": 68,
-        "preziveli": 0.434
+        "preziveli": 0.4311
       },
       {
         "dan": 70,
-        "preziveli": 0.4296
+        "preziveli": 0.4267
       },
       {
         "dan": 72,
-        "preziveli": 0.4251
+        "preziveli": 0.4223
       },
       {
-        "dan": 77,
-        "preziveli": 0.416
+        "dan": 75,
+        "preziveli": 0.4156
       },
       {
-        "dan": 80,
-        "preziveli": 0.4114
+        "dan": 79,
+        "preziveli": 0.4065
       },
       {
-        "dan": 82,
-        "preziveli": 0.4067
-      },
-      {
-        "dan": 85,
+        "dan": 81,
         "preziveli": 0.4019
       },
       {
-        "dan": 87,
-        "preziveli": 0.3946
+        "dan": 83,
+        "preziveli": 0.3973
       },
       {
-        "dan": 91,
-        "preziveli": 0.3823
+        "dan": 86,
+        "preziveli": 0.3902
+      },
+      {
+        "dan": 90,
+        "preziveli": 0.383
+      },
+      {
+        "dan": 92,
+        "preziveli": 0.3733
       },
       {
         "dan": 94,
-        "preziveli": 0.3699
+        "preziveli": 0.3612
       },
       {
         "dan": 97,
-        "preziveli": 0.3624
+        "preziveli": 0.3539
       },
       {
         "dan": 100,
-        "preziveli": 0.3416
+        "preziveli": 0.3291
       },
       {
         "dan": 102,
-        "preziveli": 0.33
+        "preziveli": 0.3179
       },
       {
         "dan": 106,
-        "preziveli": 0.3095
+        "preziveli": 0.2982
       },
       {
         "dan": 109,
-        "preziveli": 0.3037
+        "preziveli": 0.2926
       },
       {
         "dan": 112,
-        "preziveli": 0.2978
+        "preziveli": 0.2869
       },
       {
         "dan": 116,
-        "preziveli": 0.2891
+        "preziveli": 0.2785
       },
       {
         "dan": 118,
-        "preziveli": 0.2803
+        "preziveli": 0.2701
       },
       {
         "dan": 123,
-        "preziveli": 0.2738
+        "preziveli": 0.2644
       },
       {
         "dan": 126,
-        "preziveli": 0.263
+        "preziveli": 0.254
       },
       {
         "dan": 128,
-        "preziveli": 0.2522
+        "preziveli": 0.2435
       },
       {
         "dan": 131,
-        "preziveli": 0.2378
+        "preziveli": 0.2296
       },
       {
         "dan": 135,
-        "preziveli": 0.2306
+        "preziveli": 0.2227
       },
       {
         "dan": 139,
-        "preziveli": 0.2234
+        "preziveli": 0.2157
       },
       {
         "dan": 142,
-        "preziveli": 0.2118
+        "preziveli": 0.2047
       },
       {
         "dan": 146,
-        "preziveli": 0.1988
+        "preziveli": 0.1925
       }
     ]
   },
   "po_zgradi": {
     "A Blok": {
-      "n_zavrseni": 57,
-      "n_aktivni": 22,
-      "dom_medijana": 22,
+      "n_zavrseni": 59,
+      "n_aktivni": 21,
+      "dom_medijana": 21,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 10,
-      "starost_aktivnih_medijana": 59,
-      "udeo_jos_u_ponudi": 0.1235,
-      "udeo_aktivnih_pct": 28,
-      "skinuti_p25": 7,
+      "starost_aktivnih_medijana": 60,
+      "udeo_jos_u_ponudi": 0.1213,
+      "udeo_aktivnih_pct": 26,
+      "skinuti_p25": 6,
       "skinuti_p75": 31,
-      "brzo_do_30d": 74,
+      "brzo_do_30d": 75,
       "sporo_preko_180d": 0,
       "kriva": [
         {
           "dan": 2,
-          "preziveli": 0.9615
+          "preziveli": 0.9494
         },
         {
           "dan": 3,
-          "preziveli": 0.9231
+          "preziveli": 0.9114
         },
         {
           "dan": 4,
-          "preziveli": 0.8841
+          "preziveli": 0.8608
         },
         {
           "dan": 6,
-          "preziveli": 0.8321
+          "preziveli": 0.8101
         },
         {
           "dan": 7,
-          "preziveli": 0.7411
+          "preziveli": 0.7215
         },
         {
           "dan": 8,
-          "preziveli": 0.7281
+          "preziveli": 0.7089
         },
         {
           "dan": 9,
-          "preziveli": 0.6631
+          "preziveli": 0.6456
         },
         {
           "dan": 10,
-          "preziveli": 0.559
+          "preziveli": 0.5443
         },
         {
           "dan": 13,
-          "preziveli": 0.5457
+          "preziveli": 0.5313
         },
         {
           "dan": 15,
-          "preziveli": 0.5324
+          "preziveli": 0.5184
         },
         {
           "dan": 20,
-          "preziveli": 0.5191
+          "preziveli": 0.5054
         },
         {
           "dan": 21,
-          "preziveli": 0.5058
+          "preziveli": 0.4925
         },
         {
           "dan": 22,
-          "preziveli": 0.4792
+          "preziveli": 0.4665
         },
         {
           "dan": 24,
-          "preziveli": 0.4655
+          "preziveli": 0.4536
         },
         {
           "dan": 29,
-          "preziveli": 0.4518
+          "preziveli": 0.4402
         },
         {
           "dan": 31,
-          "preziveli": 0.4236
+          "preziveli": 0.4127
         },
         {
           "dan": 33,
-          "preziveli": 0.4094
+          "preziveli": 0.399
         },
         {
           "dan": 44,
-          "preziveli": 0.3802
+          "preziveli": 0.3715
         },
         {
           "dan": 45,
-          "preziveli": 0.3656
+          "preziveli": 0.3572
         },
         {
           "dan": 50,
-          "preziveli": 0.3503
+          "preziveli": 0.3423
         },
         {
           "dan": 52,
-          "preziveli": 0.3351
+          "preziveli": 0.3274
         },
         {
           "dan": 66,
-          "preziveli": 0.3112
+          "preziveli": 0.3056
         },
         {
           "dan": 77,
-          "preziveli": 0.2852
+          "preziveli": 0.2801
         },
         {
           "dan": 80,
-          "preziveli": 0.2593
+          "preziveli": 0.2546
         },
         {
           "dan": 94,
-          "preziveli": 0.2305
+          "preziveli": 0.2264
         },
         {
           "dan": 105,
-          "preziveli": 0.1646
+          "preziveli": 0.1617
         },
         {
           "dan": 142,
-          "preziveli": 0.1235
+          "preziveli": 0.1213
         }
       ]
     },
@@ -376,8 +380,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 31,
-      "starost_aktivnih_medijana": 73,
-      "udeo_jos_u_ponudi": 0.1782,
+      "starost_aktivnih_medijana": 74,
+      "udeo_jos_u_ponudi": 0.1835,
       "udeo_aktivnih_pct": 35,
       "skinuti_p25": 7,
       "skinuti_p75": 59,
@@ -398,159 +402,159 @@
         },
         {
           "dan": 6,
-          "preziveli": 0.8822
+          "preziveli": 0.8824
         },
         {
           "dan": 7,
-          "preziveli": 0.8327
+          "preziveli": 0.8328
         },
         {
           "dan": 9,
-          "preziveli": 0.8228
+          "preziveli": 0.8229
         },
         {
           "dan": 10,
-          "preziveli": 0.8029
+          "preziveli": 0.803
         },
         {
           "dan": 12,
-          "preziveli": 0.7929
+          "preziveli": 0.7931
         },
         {
           "dan": 13,
-          "preziveli": 0.7829
+          "preziveli": 0.7831
         },
         {
           "dan": 15,
-          "preziveli": 0.7628
+          "preziveli": 0.763
         },
         {
           "dan": 16,
-          "preziveli": 0.7221
+          "preziveli": 0.7228
         },
         {
           "dan": 23,
-          "preziveli": 0.7012
+          "preziveli": 0.7022
         },
         {
           "dan": 25,
-          "preziveli": 0.6907
+          "preziveli": 0.6917
         },
         {
           "dan": 30,
-          "preziveli": 0.6798
+          "preziveli": 0.6807
         },
         {
           "dan": 31,
-          "preziveli": 0.6578
+          "preziveli": 0.6588
         },
         {
           "dan": 32,
-          "preziveli": 0.6359
+          "preziveli": 0.6368
         },
         {
           "dan": 38,
-          "preziveli": 0.6247
+          "preziveli": 0.6256
         },
         {
           "dan": 43,
-          "preziveli": 0.6134
+          "preziveli": 0.6143
         },
         {
           "dan": 45,
-          "preziveli": 0.602
+          "preziveli": 0.6029
         },
         {
           "dan": 46,
-          "preziveli": 0.5907
+          "preziveli": 0.5915
         },
         {
           "dan": 49,
-          "preziveli": 0.5675
+          "preziveli": 0.5688
         },
         {
           "dan": 50,
-          "preziveli": 0.5439
+          "preziveli": 0.5456
         },
         {
           "dan": 52,
-          "preziveli": 0.5315
+          "preziveli": 0.5337
         },
         {
           "dan": 53,
-          "preziveli": 0.5188
+          "preziveli": 0.5213
         },
         {
           "dan": 54,
-          "preziveli": 0.5062
+          "preziveli": 0.5086
         },
         {
           "dan": 56,
-          "preziveli": 0.4809
+          "preziveli": 0.4831
         },
         {
           "dan": 59,
-          "preziveli": 0.4679
+          "preziveli": 0.4701
         },
         {
           "dan": 61,
-          "preziveli": 0.4545
+          "preziveli": 0.4567
         },
         {
           "dan": 64,
-          "preziveli": 0.4411
+          "preziveli": 0.4432
         },
         {
           "dan": 68,
-          "preziveli": 0.4278
+          "preziveli": 0.4298
         },
         {
           "dan": 72,
-          "preziveli": 0.4144
+          "preziveli": 0.4164
         },
         {
           "dan": 85,
-          "preziveli": 0.3996
+          "preziveli": 0.4015
         },
         {
           "dan": 99,
-          "preziveli": 0.3836
+          "preziveli": 0.3854
         },
         {
           "dan": 100,
-          "preziveli": 0.3669
+          "preziveli": 0.3694
         },
         {
           "dan": 101,
-          "preziveli": 0.3503
+          "preziveli": 0.3526
         },
         {
           "dan": 110,
-          "preziveli": 0.3336
+          "preziveli": 0.3358
         },
         {
           "dan": 117,
-          "preziveli": 0.3002
+          "preziveli": 0.3022
         },
         {
           "dan": 123,
-          "preziveli": 0.2771
+          "preziveli": 0.2854
         },
         {
           "dan": 127,
-          "preziveli": 0.254
+          "preziveli": 0.2616
         },
         {
           "dan": 128,
-          "preziveli": 0.2309
+          "preziveli": 0.2379
         },
         {
           "dan": 131,
-          "preziveli": 0.2078
+          "preziveli": 0.2141
         },
         {
           "dan": 146,
-          "preziveli": 0.1782
+          "preziveli": 0.1835
         }
       ]
     },
@@ -561,8 +565,8 @@
       "metod": "kaplan-meier",
       "pouzdano": false,
       "naivna_medijana_samo_skinuti": 8,
-      "starost_aktivnih_medijana": 52,
-      "udeo_jos_u_ponudi": 0.7795,
+      "starost_aktivnih_medijana": 54,
+      "udeo_jos_u_ponudi": 0.7819,
       "udeo_aktivnih_pct": 80,
       "napomena_grupa": "Kriva prezivljavanja nije pala ispod 50% u posmatranom prozoru — vise od polovine oglasa je jos u ponudi, pa se medijana jos ne moze izmeriti. Nije ista stvar kao 'nema podataka'.",
       "skinuti_p25": 7,
@@ -576,31 +580,31 @@
         },
         {
           "dan": 7,
-          "preziveli": 0.8972
+          "preziveli": 0.9
         },
         {
           "dan": 9,
-          "preziveli": 0.8444
+          "preziveli": 0.8471
         },
         {
           "dan": 31,
-          "preziveli": 0.7795
+          "preziveli": 0.7819
         }
       ]
     },
     "Belvil": {
-      "n_zavrseni": 58,
-      "n_aktivni": 11,
+      "n_zavrseni": 59,
+      "n_aktivni": 10,
       "dom_medijana": 20,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 12,
-      "starost_aktivnih_medijana": 60,
-      "udeo_jos_u_ponudi": 0.0678,
-      "udeo_aktivnih_pct": 16,
+      "starost_aktivnih_medijana": 54,
+      "udeo_jos_u_ponudi": 0.0571,
+      "udeo_aktivnih_pct": 14,
       "skinuti_p25": 5,
       "skinuti_p75": 31,
-      "brzo_do_30d": 72,
+      "brzo_do_30d": 71,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -677,55 +681,59 @@
         },
         {
           "dan": 29,
-          "preziveli": 0.3873
+          "preziveli": 0.3879
         },
         {
           "dan": 31,
-          "preziveli": 0.3066
+          "preziveli": 0.3103
         },
         {
           "dan": 33,
-          "preziveli": 0.2896
+          "preziveli": 0.2931
         },
         {
           "dan": 38,
-          "preziveli": 0.2726
+          "preziveli": 0.2758
         },
         {
           "dan": 42,
-          "preziveli": 0.2555
+          "preziveli": 0.2586
         },
         {
           "dan": 49,
-          "preziveli": 0.2373
+          "preziveli": 0.2401
         },
         {
           "dan": 52,
-          "preziveli": 0.219
+          "preziveli": 0.2217
         },
         {
           "dan": 56,
-          "preziveli": 0.2008
+          "preziveli": 0.2032
         },
         {
           "dan": 66,
-          "preziveli": 0.1807
+          "preziveli": 0.1829
         },
         {
           "dan": 96,
-          "preziveli": 0.1581
+          "preziveli": 0.16
         },
         {
           "dan": 99,
-          "preziveli": 0.1355
+          "preziveli": 0.1371
+        },
+        {
+          "dan": 100,
+          "preziveli": 0.1143
         },
         {
           "dan": 101,
-          "preziveli": 0.1016
+          "preziveli": 0.0857
         },
         {
           "dan": 109,
-          "preziveli": 0.0678
+          "preziveli": 0.0571
         }
       ]
     },
@@ -736,8 +744,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 16,
-      "starost_aktivnih_medijana": 29,
-      "udeo_jos_u_ponudi": 0.381,
+      "starost_aktivnih_medijana": 30,
+      "udeo_jos_u_ponudi": 0.3889,
       "udeo_aktivnih_pct": 54,
       "skinuti_p25": 10,
       "skinuti_p75": 23,
@@ -754,11 +762,11 @@
         },
         {
           "dan": 23,
-          "preziveli": 0.5714
+          "preziveli": 0.5833
         },
         {
           "dan": 57,
-          "preziveli": 0.381
+          "preziveli": 0.3889
         }
       ]
     },
@@ -769,7 +777,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 114,
-      "starost_aktivnih_medijana": 50,
+      "starost_aktivnih_medijana": 51,
       "udeo_jos_u_ponudi": 0.0,
       "udeo_aktivnih_pct": 20,
       "skinuti_p25": 112,
@@ -802,7 +810,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 28,
-      "starost_aktivnih_medijana": 66,
+      "starost_aktivnih_medijana": 68,
       "udeo_jos_u_ponudi": 0.2529,
       "udeo_aktivnih_pct": 40,
       "skinuti_p25": 12,
@@ -891,7 +899,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 29,
-      "starost_aktivnih_medijana": 132,
+      "starost_aktivnih_medijana": 133,
       "udeo_jos_u_ponudi": 0.2413,
       "udeo_aktivnih_pct": 30,
       "skinuti_p25": 9,
@@ -978,18 +986,18 @@
       ]
     },
     "New Minel": {
-      "n_zavrseni": 36,
-      "n_aktivni": 32,
-      "dom_medijana": 47,
+      "n_zavrseni": 38,
+      "n_aktivni": 30,
+      "dom_medijana": 46,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 24,
-      "starost_aktivnih_medijana": 59,
-      "udeo_jos_u_ponudi": 0.2479,
-      "udeo_aktivnih_pct": 47,
+      "starost_aktivnih_medijana": 60,
+      "udeo_jos_u_ponudi": 0.2294,
+      "udeo_aktivnih_pct": 44,
       "skinuti_p25": 12,
       "skinuti_p75": 43,
-      "brzo_do_30d": 67,
+      "brzo_do_30d": 63,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1006,103 +1014,107 @@
         },
         {
           "dan": 8,
-          "preziveli": 0.8901
+          "preziveli": 0.8906
         },
         {
           "dan": 9,
-          "preziveli": 0.8577
+          "preziveli": 0.8582
         },
         {
           "dan": 12,
-          "preziveli": 0.8415
+          "preziveli": 0.842
         },
         {
           "dan": 14,
-          "preziveli": 0.8253
+          "preziveli": 0.8259
         },
         {
           "dan": 15,
-          "preziveli": 0.793
+          "preziveli": 0.7935
         },
         {
           "dan": 16,
-          "preziveli": 0.7606
+          "preziveli": 0.7611
         },
         {
           "dan": 17,
-          "preziveli": 0.7444
+          "preziveli": 0.7449
         },
         {
           "dan": 20,
-          "preziveli": 0.7282
+          "preziveli": 0.7287
         },
         {
           "dan": 23,
-          "preziveli": 0.7117
+          "preziveli": 0.7125
         },
         {
           "dan": 24,
-          "preziveli": 0.6943
+          "preziveli": 0.6959
         },
         {
           "dan": 25,
-          "preziveli": 0.6765
+          "preziveli": 0.6785
         },
         {
           "dan": 27,
-          "preziveli": 0.6587
+          "preziveli": 0.6607
         },
         {
           "dan": 29,
-          "preziveli": 0.6221
+          "preziveli": 0.624
         },
         {
           "dan": 30,
-          "preziveli": 0.6033
+          "preziveli": 0.6056
         },
         {
           "dan": 31,
-          "preziveli": 0.5838
+          "preziveli": 0.5678
         },
         {
           "dan": 38,
-          "preziveli": 0.5644
+          "preziveli": 0.5488
         },
         {
           "dan": 39,
-          "preziveli": 0.5449
+          "preziveli": 0.5299
         },
         {
           "dan": 43,
-          "preziveli": 0.5247
+          "preziveli": 0.511
         },
         {
           "dan": 46,
-          "preziveli": 0.5037
+          "preziveli": 0.4906
         },
         {
           "dan": 47,
-          "preziveli": 0.4827
+          "preziveli": 0.4701
         },
         {
           "dan": 55,
-          "preziveli": 0.4617
+          "preziveli": 0.4497
         },
         {
           "dan": 56,
-          "preziveli": 0.4198
+          "preziveli": 0.4088
+        },
+        {
+          "dan": 60,
+          "preziveli": 0.3884
         },
         {
           "dan": 87,
-          "preziveli": 0.3778
+          "preziveli": 0.3495
         },
         {
           "dan": 99,
-          "preziveli": 0.3306
+          "preziveli": 0.3058
         },
         {
           "dan": 145,
-          "preziveli": 0.2479
+          "preziveli": 0.2294
         }
       ]
     },
@@ -1113,7 +1125,7 @@
       "metod": "kaplan-meier",
       "pouzdano": false,
       "naivna_medijana_samo_skinuti": 9,
-      "starost_aktivnih_medijana": 99,
+      "starost_aktivnih_medijana": 100,
       "udeo_jos_u_ponudi": 0.8571,
       "udeo_aktivnih_pct": 86,
       "napomena_grupa": "Kriva prezivljavanja nije pala ispod 50% u posmatranom prozoru — vise od polovine oglasa je jos u ponudi, pa se medijana jos ne moze izmeriti. Nije ista stvar kao 'nema podataka'.",
@@ -1135,8 +1147,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 61,
-      "starost_aktivnih_medijana": 62,
-      "udeo_jos_u_ponudi": 0.3712,
+      "starost_aktivnih_medijana": 64,
+      "udeo_jos_u_ponudi": 0.3829,
       "udeo_aktivnih_pct": 67,
       "skinuti_p25": 52,
       "skinuti_p75": 93,
@@ -1149,19 +1161,19 @@
         },
         {
           "dan": 52,
-          "preziveli": 0.8485
+          "preziveli": 0.8615
         },
         {
           "dan": 61,
-          "preziveli": 0.7424
+          "preziveli": 0.7658
         },
         {
           "dan": 93,
-          "preziveli": 0.5568
+          "preziveli": 0.5744
         },
         {
           "dan": 149,
-          "preziveli": 0.3712
+          "preziveli": 0.3829
         }
       ]
     },
@@ -1172,8 +1184,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 23,
-      "starost_aktivnih_medijana": 49,
-      "udeo_jos_u_ponudi": 0.3492,
+      "starost_aktivnih_medijana": 50,
+      "udeo_jos_u_ponudi": 0.3545,
       "udeo_aktivnih_pct": 53,
       "skinuti_p25": 10,
       "skinuti_p75": 51,
@@ -1182,43 +1194,43 @@
       "kriva": [
         {
           "dan": 9,
-          "preziveli": 0.9286
+          "preziveli": 0.9333
         },
         {
           "dan": 10,
-          "preziveli": 0.7857
+          "preziveli": 0.7897
         },
         {
           "dan": 23,
-          "preziveli": 0.7071
+          "preziveli": 0.7179
         },
         {
           "dan": 24,
-          "preziveli": 0.6286
+          "preziveli": 0.6382
         },
         {
           "dan": 51,
-          "preziveli": 0.5238
+          "preziveli": 0.5318
         },
         {
           "dan": 96,
-          "preziveli": 0.3492
+          "preziveli": 0.3545
         }
       ]
     },
     "Soul 64": {
-      "n_zavrseni": 54,
-      "n_aktivni": 33,
+      "n_zavrseni": 55,
+      "n_aktivni": 32,
       "dom_medijana": 54,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 26,
       "starost_aktivnih_medijana": 46,
-      "udeo_jos_u_ponudi": 0.0673,
-      "udeo_aktivnih_pct": 38,
+      "udeo_jos_u_ponudi": 0.0641,
+      "udeo_aktivnih_pct": 37,
       "skinuti_p25": 8,
-      "skinuti_p75": 64,
-      "brzo_do_30d": 57,
+      "skinuti_p75": 68,
+      "brzo_do_30d": 56,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1231,151 +1243,155 @@
         },
         {
           "dan": 4,
-          "preziveli": 0.9296
+          "preziveli": 0.9298
         },
         {
           "dan": 6,
-          "preziveli": 0.8814
+          "preziveli": 0.8809
         },
         {
           "dan": 7,
-          "preziveli": 0.8451
+          "preziveli": 0.8442
         },
         {
           "dan": 8,
-          "preziveli": 0.8206
+          "preziveli": 0.8197
         },
         {
           "dan": 9,
-          "preziveli": 0.7839
+          "preziveli": 0.7824
         },
         {
           "dan": 13,
-          "preziveli": 0.7714
+          "preziveli": 0.7698
         },
         {
           "dan": 16,
-          "preziveli": 0.7584
+          "preziveli": 0.7565
         },
         {
           "dan": 17,
-          "preziveli": 0.7453
+          "preziveli": 0.7433
         },
         {
           "dan": 19,
-          "preziveli": 0.7187
+          "preziveli": 0.7167
         },
         {
           "dan": 22,
-          "preziveli": 0.7054
+          "preziveli": 0.7032
         },
         {
           "dan": 23,
-          "preziveli": 0.6788
+          "preziveli": 0.6762
         },
         {
           "dan": 25,
-          "preziveli": 0.6654
+          "preziveli": 0.6626
         },
         {
           "dan": 26,
-          "preziveli": 0.6519
+          "preziveli": 0.6491
         },
         {
           "dan": 28,
-          "preziveli": 0.6383
+          "preziveli": 0.6353
         },
         {
           "dan": 29,
-          "preziveli": 0.6111
+          "preziveli": 0.6077
         },
         {
           "dan": 31,
-          "preziveli": 0.5972
+          "preziveli": 0.5939
         },
         {
           "dan": 32,
-          "preziveli": 0.5833
+          "preziveli": 0.5801
         },
         {
           "dan": 33,
-          "preziveli": 0.5695
+          "preziveli": 0.5662
         },
         {
           "dan": 37,
-          "preziveli": 0.5556
+          "preziveli": 0.5524
         },
         {
           "dan": 43,
-          "preziveli": 0.5409
+          "preziveli": 0.5379
         },
         {
           "dan": 48,
-          "preziveli": 0.5246
+          "preziveli": 0.5221
         },
         {
           "dan": 54,
-          "preziveli": 0.4884
+          "preziveli": 0.4861
         },
         {
           "dan": 59,
-          "preziveli": 0.4696
+          "preziveli": 0.4674
         },
         {
           "dan": 64,
-          "preziveli": 0.45
+          "preziveli": 0.4487
         },
         {
           "dan": 68,
-          "preziveli": 0.4305
+          "preziveli": 0.4292
         },
         {
           "dan": 69,
-          "preziveli": 0.4109
+          "preziveli": 0.4097
+        },
+        {
+          "dan": 75,
+          "preziveli": 0.3902
         },
         {
           "dan": 81,
-          "preziveli": 0.3881
+          "preziveli": 0.3696
         },
         {
           "dan": 94,
-          "preziveli": 0.3622
+          "preziveli": 0.345
         },
         {
           "dan": 97,
-          "preziveli": 0.3363
+          "preziveli": 0.3203
         },
         {
           "dan": 101,
-          "preziveli": 0.3027
+          "preziveli": 0.2883
         },
         {
           "dan": 105,
-          "preziveli": 0.2691
+          "preziveli": 0.2563
         },
         {
           "dan": 108,
-          "preziveli": 0.2354
+          "preziveli": 0.2242
         },
         {
           "dan": 115,
-          "preziveli": 0.2018
+          "preziveli": 0.1922
         },
         {
           "dan": 118,
-          "preziveli": 0.1682
+          "preziveli": 0.1602
         },
         {
           "dan": 124,
-          "preziveli": 0.1345
+          "preziveli": 0.1281
         },
         {
           "dan": 135,
-          "preziveli": 0.1009
+          "preziveli": 0.0961
         },
         {
           "dan": 137,
-          "preziveli": 0.0673
+          "preziveli": 0.0641
         }
       ]
     },
@@ -1405,18 +1421,18 @@
       ]
     },
     "Wellport": {
-      "n_zavrseni": 31,
-      "n_aktivni": 23,
-      "dom_medijana": 94,
+      "n_zavrseni": 34,
+      "n_aktivni": 20,
+      "dom_medijana": 92,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 24,
-      "starost_aktivnih_medijana": 99,
-      "udeo_jos_u_ponudi": 0.3354,
-      "udeo_aktivnih_pct": 43,
-      "skinuti_p25": 9,
-      "skinuti_p75": 91,
-      "brzo_do_30d": 58,
+      "naivna_medijana_samo_skinuti": 26,
+      "starost_aktivnih_medijana": 134,
+      "udeo_jos_u_ponudi": 0.2931,
+      "udeo_aktivnih_pct": 37,
+      "skinuti_p25": 10,
+      "skinuti_p75": 92,
+      "brzo_do_30d": 56,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1444,221 +1460,237 @@
           "preziveli": 0.8302
         },
         {
+          "dan": 12,
+          "preziveli": 0.8109
+        },
+        {
           "dan": 13,
-          "preziveli": 0.7907
+          "preziveli": 0.7723
         },
         {
           "dan": 14,
-          "preziveli": 0.7709
+          "preziveli": 0.753
         },
         {
           "dan": 16,
-          "preziveli": 0.7314
+          "preziveli": 0.7143
         },
         {
           "dan": 17,
-          "preziveli": 0.7116
+          "preziveli": 0.695
         },
         {
           "dan": 24,
-          "preziveli": 0.6918
+          "preziveli": 0.6757
         },
         {
           "dan": 27,
-          "preziveli": 0.6721
+          "preziveli": 0.6564
         },
         {
           "dan": 29,
-          "preziveli": 0.6523
+          "preziveli": 0.6371
         },
         {
           "dan": 39,
-          "preziveli": 0.6115
+          "preziveli": 0.5973
         },
         {
           "dan": 53,
-          "preziveli": 0.5911
+          "preziveli": 0.5774
         },
         {
           "dan": 90,
-          "preziveli": 0.5675
+          "preziveli": 0.5543
         },
         {
           "dan": 91,
-          "preziveli": 0.5202
+          "preziveli": 0.5081
+        },
+        {
+          "dan": 92,
+          "preziveli": 0.485
         },
         {
           "dan": 94,
-          "preziveli": 0.4707
+          "preziveli": 0.4388
         },
         {
           "dan": 99,
-          "preziveli": 0.3963
+          "preziveli": 0.3695
+        },
+        {
+          "dan": 100,
+          "preziveli": 0.3464
         },
         {
           "dan": 106,
-          "preziveli": 0.3354
+          "preziveli": 0.2931
         }
       ]
     },
     "West 65": {
-      "n_zavrseni": 46,
-      "n_aktivni": 35,
+      "n_zavrseni": 47,
+      "n_aktivni": 34,
       "dom_medijana": 55,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 28,
+      "naivna_medijana_samo_skinuti": 29,
       "starost_aktivnih_medijana": 52,
-      "udeo_jos_u_ponudi": 0.2315,
-      "udeo_aktivnih_pct": 43,
+      "udeo_jos_u_ponudi": 0.2227,
+      "udeo_aktivnih_pct": 42,
       "skinuti_p25": 12,
-      "skinuti_p75": 52,
-      "brzo_do_30d": 54,
+      "skinuti_p75": 55,
+      "brzo_do_30d": 53,
       "sporo_preko_180d": 0,
       "kriva": [
         {
           "dan": 2,
-          "preziveli": 0.9873
+          "preziveli": 0.9877
         },
         {
           "dan": 4,
-          "preziveli": 0.9745
+          "preziveli": 0.9748
         },
         {
           "dan": 7,
-          "preziveli": 0.9225
+          "preziveli": 0.9228
         },
         {
           "dan": 8,
-          "preziveli": 0.8966
+          "preziveli": 0.8968
         },
         {
           "dan": 9,
-          "preziveli": 0.8836
+          "preziveli": 0.8838
         },
         {
           "dan": 10,
-          "preziveli": 0.8706
+          "preziveli": 0.8708
         },
         {
           "dan": 12,
-          "preziveli": 0.8434
+          "preziveli": 0.8449
         },
         {
           "dan": 13,
-          "preziveli": 0.8162
+          "preziveli": 0.8176
         },
         {
           "dan": 15,
-          "preziveli": 0.8026
+          "preziveli": 0.804
         },
         {
           "dan": 16,
-          "preziveli": 0.7754
+          "preziveli": 0.7767
         },
         {
           "dan": 17,
-          "preziveli": 0.7617
+          "preziveli": 0.7631
         },
         {
           "dan": 19,
-          "preziveli": 0.7474
+          "preziveli": 0.7495
         },
         {
           "dan": 20,
-          "preziveli": 0.733
+          "preziveli": 0.7351
         },
         {
           "dan": 21,
-          "preziveli": 0.7186
+          "preziveli": 0.7206
         },
         {
           "dan": 25,
-          "preziveli": 0.704
+          "preziveli": 0.7059
         },
         {
           "dan": 28,
-          "preziveli": 0.689
+          "preziveli": 0.6909
         },
         {
           "dan": 29,
-          "preziveli": 0.659
+          "preziveli": 0.6609
         },
         {
           "dan": 31,
-          "preziveli": 0.6141
+          "preziveli": 0.6158
         },
         {
           "dan": 37,
-          "preziveli": 0.5991
+          "preziveli": 0.6008
         },
         {
           "dan": 38,
-          "preziveli": 0.5841
+          "preziveli": 0.5858
         },
         {
           "dan": 40,
-          "preziveli": 0.5692
+          "preziveli": 0.5708
         },
         {
           "dan": 43,
-          "preziveli": 0.5538
+          "preziveli": 0.5557
         },
         {
           "dan": 44,
-          "preziveli": 0.5384
+          "preziveli": 0.5403
         },
         {
           "dan": 45,
-          "preziveli": 0.5221
+          "preziveli": 0.5249
         },
         {
           "dan": 52,
-          "preziveli": 0.5047
+          "preziveli": 0.5074
         },
         {
           "dan": 55,
-          "preziveli": 0.4867
+          "preziveli": 0.4892
         },
         {
           "dan": 60,
-          "preziveli": 0.4664
+          "preziveli": 0.4711
         },
         {
           "dan": 66,
-          "preziveli": 0.4452
+          "preziveli": 0.4506
         },
         {
           "dan": 71,
-          "preziveli": 0.424
+          "preziveli": 0.4292
+        },
+        {
+          "dan": 79,
+          "preziveli": 0.4077
         },
         {
           "dan": 99,
-          "preziveli": 0.4017
+          "preziveli": 0.3863
         },
         {
           "dan": 102,
-          "preziveli": 0.378
+          "preziveli": 0.3635
         },
         {
           "dan": 116,
-          "preziveli": 0.3544
+          "preziveli": 0.3408
         },
         {
           "dan": 122,
-          "preziveli": 0.3308
+          "preziveli": 0.3181
         },
         {
           "dan": 126,
-          "preziveli": 0.2977
+          "preziveli": 0.2863
         },
         {
           "dan": 131,
-          "preziveli": 0.2646
+          "preziveli": 0.2545
         },
         {
           "dan": 134,
-          "preziveli": 0.2315
+          "preziveli": 0.2227
         }
       ]
     },
@@ -1669,8 +1701,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 31,
-      "starost_aktivnih_medijana": 110,
-      "udeo_jos_u_ponudi": 0.1464,
+      "starost_aktivnih_medijana": 111,
+      "udeo_jos_u_ponudi": 0.1565,
       "udeo_aktivnih_pct": 29,
       "skinuti_p25": 13,
       "skinuti_p75": 79,
@@ -1683,115 +1715,115 @@
         },
         {
           "dan": 3,
-          "preziveli": 0.9179
+          "preziveli": 0.9184
         },
         {
           "dan": 5,
-          "preziveli": 0.8971
+          "preziveli": 0.8975
         },
         {
           "dan": 11,
-          "preziveli": 0.8752
+          "preziveli": 0.8761
         },
         {
           "dan": 12,
-          "preziveli": 0.8314
+          "preziveli": 0.8323
         },
         {
           "dan": 13,
-          "preziveli": 0.8089
+          "preziveli": 0.8104
         },
         {
           "dan": 14,
-          "preziveli": 0.7865
+          "preziveli": 0.7879
         },
         {
           "dan": 15,
-          "preziveli": 0.764
+          "preziveli": 0.7654
         },
         {
           "dan": 16,
-          "preziveli": 0.7415
+          "preziveli": 0.7429
         },
         {
           "dan": 21,
-          "preziveli": 0.7191
+          "preziveli": 0.7204
         },
         {
           "dan": 23,
-          "preziveli": 0.6741
+          "preziveli": 0.6753
         },
         {
           "dan": 26,
-          "preziveli": 0.6509
+          "preziveli": 0.6521
         },
         {
           "dan": 30,
-          "preziveli": 0.6276
+          "preziveli": 0.6288
         },
         {
           "dan": 31,
-          "preziveli": 0.6044
+          "preziveli": 0.6055
         },
         {
           "dan": 38,
-          "preziveli": 0.5811
+          "preziveli": 0.5822
         },
         {
           "dan": 44,
-          "preziveli": 0.5579
+          "preziveli": 0.5589
         },
         {
           "dan": 45,
-          "preziveli": 0.5346
+          "preziveli": 0.5356
         },
         {
           "dan": 52,
-          "preziveli": 0.4882
+          "preziveli": 0.489
         },
         {
           "dan": 65,
-          "preziveli": 0.4637
+          "preziveli": 0.4646
         },
         {
           "dan": 73,
-          "preziveli": 0.4393
+          "preziveli": 0.4401
         },
         {
           "dan": 77,
-          "preziveli": 0.4149
+          "preziveli": 0.4157
         },
         {
           "dan": 79,
-          "preziveli": 0.3905
+          "preziveli": 0.3912
         },
         {
           "dan": 83,
-          "preziveli": 0.3661
+          "preziveli": 0.3668
         },
         {
           "dan": 90,
-          "preziveli": 0.3417
+          "preziveli": 0.3423
         },
         {
           "dan": 126,
-          "preziveli": 0.3132
+          "preziveli": 0.3138
         },
         {
           "dan": 128,
-          "preziveli": 0.2848
+          "preziveli": 0.2853
         },
         {
           "dan": 130,
-          "preziveli": 0.2278
+          "preziveli": 0.2282
         },
         {
           "dan": 142,
-          "preziveli": 0.1953
+          "preziveli": 0.1956
         },
         {
           "dan": 145,
-          "preziveli": 0.1464
+          "preziveli": 0.1565
         }
       ]
     },
@@ -1802,7 +1834,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 30,
-      "starost_aktivnih_medijana": 58,
+      "starost_aktivnih_medijana": 60,
       "udeo_jos_u_ponudi": 0.2532,
       "udeo_aktivnih_pct": 56,
       "skinuti_p25": 7,
@@ -1853,7 +1885,7 @@
       "metod": "kaplan-meier",
       "pouzdano": false,
       "naivna_medijana_samo_skinuti": 7,
-      "starost_aktivnih_medijana": 59,
+      "starost_aktivnih_medijana": 60,
       "udeo_jos_u_ponudi": 0.5,
       "udeo_aktivnih_pct": 50,
       "skinuti_p25": 7,
@@ -1874,7 +1906,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 13,
-      "starost_aktivnih_medijana": 52,
+      "starost_aktivnih_medijana": 53,
       "udeo_jos_u_ponudi": 0.3265,
       "udeo_aktivnih_pct": 44,
       "skinuti_p25": 7,
@@ -1911,7 +1943,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 28,
-      "starost_aktivnih_medijana": 42,
+      "starost_aktivnih_medijana": 43,
       "udeo_jos_u_ponudi": 0.375,
       "udeo_aktivnih_pct": 60,
       "skinuti_p25": 7,
@@ -1936,7 +1968,7 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 7,
-      "starost_aktivnih_medijana": 59,
+      "starost_aktivnih_medijana": 60,
       "udeo_jos_u_ponudi": 0.5,
       "udeo_aktivnih_pct": 50,
       "skinuti_p25": 7,
@@ -1982,8 +2014,8 @@
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 21,
-      "starost_aktivnih_medijana": 59,
-      "udeo_jos_u_ponudi": 0.4361,
+      "starost_aktivnih_medijana": 60,
+      "udeo_jos_u_ponudi": 0.4399,
       "udeo_aktivnih_pct": 49,
       "skinuti_p25": 7,
       "skinuti_p75": 43,
@@ -2012,268 +2044,272 @@
         },
         {
           "dan": 24,
-          "preziveli": 0.666
+          "preziveli": 0.6672
         },
         {
           "dan": 31,
-          "preziveli": 0.6343
+          "preziveli": 0.6354
         },
         {
           "dan": 37,
-          "preziveli": 0.6026
+          "preziveli": 0.6036
         },
         {
           "dan": 43,
-          "preziveli": 0.5392
+          "preziveli": 0.5401
         },
         {
           "dan": 44,
-          "preziveli": 0.4757
+          "preziveli": 0.4766
         },
         {
           "dan": 53,
-          "preziveli": 0.4361
+          "preziveli": 0.4399
         }
       ]
     },
     "nepoznato": {
-      "n_zavrseni": 419,
-      "n_aktivni": 240,
+      "n_zavrseni": 428,
+      "n_aktivni": 232,
       "dom_medijana": 52,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 23,
       "starost_aktivnih_medijana": 64,
-      "udeo_jos_u_ponudi": 0.1945,
-      "udeo_aktivnih_pct": 36,
+      "udeo_jos_u_ponudi": 0.1888,
+      "udeo_aktivnih_pct": 35,
       "skinuti_p25": 9,
-      "skinuti_p75": 54,
-      "brzo_do_30d": 60,
+      "skinuti_p75": 56,
+      "brzo_do_30d": 59,
       "sporo_preko_180d": 0,
       "kriva": [
         {
           "dan": 2,
-          "preziveli": 0.9618
+          "preziveli": 0.9604
         },
         {
           "dan": 4,
-          "preziveli": 0.9127
+          "preziveli": 0.9099
         },
         {
           "dan": 6,
-          "preziveli": 0.8879
+          "preziveli": 0.8853
         },
         {
           "dan": 8,
-          "preziveli": 0.852
+          "preziveli": 0.8495
         },
         {
           "dan": 10,
-          "preziveli": 0.7891
+          "preziveli": 0.7868
         },
         {
           "dan": 12,
-          "preziveli": 0.7667
+          "preziveli": 0.7631
         },
         {
           "dan": 14,
-          "preziveli": 0.7522
+          "preziveli": 0.7486
         },
         {
           "dan": 16,
-          "preziveli": 0.7148
+          "preziveli": 0.7115
         },
         {
           "dan": 18,
-          "preziveli": 0.7035
+          "preziveli": 0.7002
         },
         {
           "dan": 20,
-          "preziveli": 0.6903
+          "preziveli": 0.6871
         },
         {
           "dan": 22,
-          "preziveli": 0.6803
+          "preziveli": 0.6772
         },
         {
           "dan": 24,
-          "preziveli": 0.6552
+          "preziveli": 0.6524
         },
         {
           "dan": 26,
-          "preziveli": 0.645
+          "preziveli": 0.6422
         },
         {
           "dan": 28,
-          "preziveli": 0.6295
+          "preziveli": 0.6268
         },
         {
           "dan": 30,
-          "preziveli": 0.5983
+          "preziveli": 0.5959
         },
         {
           "dan": 32,
-          "preziveli": 0.5701
+          "preziveli": 0.5663
         },
         {
           "dan": 36,
-          "preziveli": 0.563
+          "preziveli": 0.5592
         },
         {
           "dan": 38,
-          "preziveli": 0.5524
+          "preziveli": 0.5487
         },
         {
           "dan": 40,
-          "preziveli": 0.5452
-        },
-        {
-          "dan": 42,
           "preziveli": 0.5416
         },
         {
+          "dan": 42,
+          "preziveli": 0.5381
+        },
+        {
           "dan": 44,
-          "preziveli": 0.5308
+          "preziveli": 0.5273
         },
         {
           "dan": 46,
-          "preziveli": 0.5235
+          "preziveli": 0.5201
         },
         {
           "dan": 48,
-          "preziveli": 0.5198
+          "preziveli": 0.5165
         },
         {
           "dan": 50,
-          "preziveli": 0.5103
+          "preziveli": 0.5072
         },
         {
           "dan": 52,
-          "preziveli": 0.489
+          "preziveli": 0.4864
         },
         {
           "dan": 54,
-          "preziveli": 0.481
+          "preziveli": 0.4786
         },
         {
           "dan": 56,
-          "preziveli": 0.469
+          "preziveli": 0.4666
         },
         {
           "dan": 59,
-          "preziveli": 0.4628
+          "preziveli": 0.4605
         },
         {
           "dan": 61,
-          "preziveli": 0.4566
+          "preziveli": 0.4544
         },
         {
           "dan": 65,
-          "preziveli": 0.4479
+          "preziveli": 0.4458
         },
         {
           "dan": 68,
-          "preziveli": 0.4347
+          "preziveli": 0.4327
         },
         {
           "dan": 70,
-          "preziveli": 0.4302
+          "preziveli": 0.4283
         },
         {
           "dan": 72,
-          "preziveli": 0.4257
+          "preziveli": 0.4238
         },
         {
-          "dan": 77,
-          "preziveli": 0.4166
+          "dan": 75,
+          "preziveli": 0.4171
         },
         {
-          "dan": 80,
-          "preziveli": 0.4119
+          "dan": 79,
+          "preziveli": 0.4079
         },
         {
-          "dan": 82,
-          "preziveli": 0.4072
+          "dan": 81,
+          "preziveli": 0.4034
         },
         {
-          "dan": 85,
-          "preziveli": 0.4024
+          "dan": 83,
+          "preziveli": 0.3987
         },
         {
-          "dan": 87,
-          "preziveli": 0.3952
+          "dan": 86,
+          "preziveli": 0.3917
         },
         {
-          "dan": 91,
-          "preziveli": 0.3828
+          "dan": 90,
+          "preziveli": 0.3844
+        },
+        {
+          "dan": 92,
+          "preziveli": 0.3747
         },
         {
           "dan": 94,
-          "preziveli": 0.3704
+          "preziveli": 0.3625
         },
         {
           "dan": 97,
-          "preziveli": 0.3629
+          "preziveli": 0.3552
         },
         {
           "dan": 100,
-          "preziveli": 0.3421
+          "preziveli": 0.3303
         },
         {
           "dan": 102,
-          "preziveli": 0.3304
+          "preziveli": 0.319
         },
         {
           "dan": 106,
-          "preziveli": 0.31
+          "preziveli": 0.2993
         },
         {
           "dan": 109,
-          "preziveli": 0.3041
+          "preziveli": 0.2936
         },
         {
           "dan": 112,
-          "preziveli": 0.2983
+          "preziveli": 0.288
         },
         {
           "dan": 116,
-          "preziveli": 0.2895
+          "preziveli": 0.2795
         },
         {
           "dan": 118,
-          "preziveli": 0.2807
+          "preziveli": 0.271
         },
         {
           "dan": 123,
-          "preziveli": 0.2742
+          "preziveli": 0.2654
         },
         {
           "dan": 126,
-          "preziveli": 0.2634
+          "preziveli": 0.2549
         },
         {
           "dan": 128,
-          "preziveli": 0.2525
+          "preziveli": 0.2444
         },
         {
           "dan": 131,
-          "preziveli": 0.2381
+          "preziveli": 0.2305
         },
         {
           "dan": 135,
-          "preziveli": 0.2309
+          "preziveli": 0.2235
         },
         {
           "dan": 139,
-          "preziveli": 0.2237
+          "preziveli": 0.2165
         },
         {
           "dan": 142,
-          "preziveli": 0.2121
+          "preziveli": 0.2055
         },
         {
           "dan": 146,
-          "preziveli": 0.199
+          "preziveli": 0.1932
         }
       ]
     },
@@ -2284,24 +2320,23 @@
       "metod": "kaplan-meier",
       "pouzdano": false,
       "naivna_medijana_samo_skinuti": null,
-      "starost_aktivnih_medijana": 48,
+      "starost_aktivnih_medijana": 49,
       "udeo_jos_u_ponudi": 1.0,
       "udeo_aktivnih_pct": 100
     },
     "Četvorosoban": {
-      "n_zavrseni": 7,
-      "n_aktivni": 12,
-      "dom_medijana": null,
+      "n_zavrseni": 8,
+      "n_aktivni": 11,
+      "dom_medijana": 60,
       "metod": "kaplan-meier",
-      "pouzdano": false,
-      "naivna_medijana_samo_skinuti": 45,
-      "starost_aktivnih_medijana": 59,
-      "udeo_jos_u_ponudi": 0.5611,
-      "udeo_aktivnih_pct": 63,
-      "napomena_grupa": "Kriva prezivljavanja nije pala ispod 50% u posmatranom prozoru — vise od polovine oglasa je jos u ponudi, pa se medijana jos ne moze izmeriti. Nije ista stvar kao 'nema podataka'.",
-      "skinuti_p25": 31,
-      "skinuti_p75": 56,
-      "brzo_do_30d": 14,
+      "pouzdano": true,
+      "naivna_medijana_samo_skinuti": 46,
+      "starost_aktivnih_medijana": 60,
+      "udeo_jos_u_ponudi": 0.4939,
+      "udeo_aktivnih_pct": 58,
+      "skinuti_p25": 38,
+      "skinuti_p75": 57,
+      "brzo_do_30d": 12,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -2318,19 +2353,23 @@
         },
         {
           "dan": 45,
-          "preziveli": 0.7652
+          "preziveli": 0.7697
         },
         {
           "dan": 46,
-          "preziveli": 0.7014
+          "preziveli": 0.7056
         },
         {
           "dan": 56,
-          "preziveli": 0.6313
+          "preziveli": 0.635
         },
         {
           "dan": 57,
-          "preziveli": 0.5611
+          "preziveli": 0.5645
+        },
+        {
+          "dan": 60,
+          "preziveli": 0.4939
         }
       ]
     }
@@ -2338,38 +2377,38 @@
   "cena_vs_dom": [
     {
       "kvartil": "najjeftiniji 25%",
-      "n": 116,
-      "cena_medijana": 183950,
+      "n": 118,
+      "cena_medijana": 184000,
       "dom_medijana": 16
     },
     {
       "kvartil": "25-50%",
-      "n": 116,
+      "n": 118,
       "cena_medijana": 275000,
-      "dom_medijana": 23
+      "dom_medijana": 24
     },
     {
       "kvartil": "50-75%",
-      "n": 116,
+      "n": 118,
       "cena_medijana": 380000,
       "dom_medijana": 22
     },
     {
       "kvartil": "najskuplji 25%",
-      "n": 116,
-      "cena_medijana": 549384,
-      "dom_medijana": 30
+      "n": 120,
+      "cena_medijana": 549995,
+      "dom_medijana": 31
     }
   ],
   "cene": {
-    "oglasa_sa_promenom": 153,
-    "ukupno_snizenja": 488,
+    "oglasa_sa_promenom": 165,
+    "ukupno_snizenja": 509,
     "prosecno_snizenje_pct": 3.9
   },
   "izvori": {
-    "halo": 673,
+    "halo": 675,
     "nadjidom": 75,
-    "4zida": 238
+    "4zida": 237
   },
   "napomena": "dom_medijana je Kaplan-Meier procena i JEDINI broj koji se citira kao trajanje oglasa. Aktivni oglasi ulaze u racun kao cenzurisana opazanja (trajali su BAR toliko), umesto da se izbace. naivna_medijana_samo_skinuti je kontrolni broj koji gleda samo zatvorene oglase i sistematski je POTCENJEN — na NB prodaji je davao 13 dana naspram stvarnih 29. Ne citirati ga. starost_aktivnih_medijana je koliko vec stoje oglasi koji su jos u ponudi; to je donja granica, ne trajanje. Medijana se prikazuje tek od 5 oglasa u grupi."
 }
