@@ -3,11 +3,12 @@
   "source": "all",
   "date": "2026-11-29",
   "scraped_at": "2026-11-29",
-  "total_raw": 218,
-  "total_unique": 153,
+  "total_raw": 220,
+  "total_unique": 155,
   "total_dups": 65,
   "diff_new": [
-    "a03ff78cd6d5049c"
+    "a03ff78cd6d5049c",
+    "9413fdadf7fcecd7"
   ],
   "diff_removed": [
     "30a3b59fa8d46092",
@@ -2707,6 +2708,34 @@
       "last_seen": "2026-11-28",
       "dedup_key": "Airport Garden|135.0|2500.0",
       "zgrada_izvor": "opis",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "e758e73e36e37028",
+      "url": "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6adce52c8c03c4a9610ef8b7",
+      "naslov": "Novi Beograd - West 65 #69907",
+      "zgrada": "West 65",
+      "agencija": "Beostan",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 65.0,
+      "cena": 1300,
+      "cena_m2": 20,
+      "sprat": null,
+      "izvori": [
+        "4zida",
+        "halo"
+      ],
+      "dana_na_trzistu": 35,
+      "prva_cena": 1300,
+      "promena_cene_pct": null,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-11-29",
+      "dedup_key": "West 65|65.0|1300",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6019,6 +6048,33 @@
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": null,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "9413fdadf7fcecd7",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west65-78m-3-0-luksuzno-namesten-stan/5425648060638?kid=1",
+      "naslov": "West65, 78m², 3.0 ,luksuzno namešten stan",
+      "zgrada": "West 65",
+      "agencija": "Codex Nekretnine",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 78.0,
+      "cena": 1500.0,
+      "cena_m2": 19,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1500.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "dedup_key": "West 65|78.0|1500.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     }
