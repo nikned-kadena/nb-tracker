@@ -2,15 +2,37 @@
   "date": "2026-11-30",
   "mode": "renta",
   "source": "halo",
-  "total_raw": 147,
-  "total_unique": 108,
+  "total_raw": 158,
+  "total_unique": 117,
   "diff_new": [
-    "5249aa676fd0"
+    "78ddfa6c7bcc",
+    "87fadc3663ab",
+    "040efc0ff39d",
+    "1fb4949d206e",
+    "5dfed86cb47a",
+    "804411572b5c",
+    "33177597f04c",
+    "805fc97718aa",
+    "c357a888808e",
+    "5d3b84d42823"
   ],
   "diff_removed": [
-    "70a3d8aaff40"
+    "67fe98bd57e7"
   ],
   "listings": [
+    {
+      "id": "541a46c4e491",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-lux-novogradnja-garaza-id-25953/5425647548965?kid=4",
+      "naslov": "The One, lux novogradnja, garaža, ID 25953",
+      "opis": "Lepo sređen, svetao stan, u lux kompleksu The One , na odličnoj lokaciji. Kvalitetno je opremljen, komforan, a poseduje open space koji čine dnevni boravak, kuhinja i trpezarija, zatim odvojenu spavaću sobu, kupatilo i terasu , orijentisanu ka ulici. Grejanje je cg po utrošku. Ceo kompleks je lepo uređen, održavan, zgrada je pokrivena video nadzorom. Garažno mesto je uračunato u cenu. Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
+      "zgrada": "The One",
+      "struktura": "2.0",
+      "cena": 1100.0,
+      "m2": 61.0,
+      "cena_m2": 18,
+      "agencija": "eminent-nekretnine",
+      "izvor": "halo"
+    },
     {
       "id": "8ff5f0f1a38d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69907/5425648060071?kid=4",
@@ -480,32 +502,6 @@
       "izvor": "halo"
     },
     {
-      "id": "67fe98bd57e7",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-lux-terasa-garaza-id-25546/5425647050854?kid=4",
-      "naslov": "West 65, lux, terasa, garaža, ID 25546",
-      "opis": "Veoma komforan, lepo i kvalitetno sređen stan u luksuznom kompleksu West 65. Stan poseduje dnevni boravak sa izlazom na terasu, kuhinju, odvojenu spavaću sobu i kupatilo, grejanje i hlađenje je pomoću gasa. Garažno mesto je moguće zakupiti uz doplatu. Kompleks je pod visokim stepenom obezbeđenja, jako lepo uređen i održavan. Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
-      "zgrada": "West 65",
-      "struktura": "2.0",
-      "cena": 1300.0,
-      "m2": 61.0,
-      "cena_m2": 21,
-      "agencija": "eminent-nekretnine",
-      "izvor": "halo"
-    },
-    {
-      "id": "541a46c4e491",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-lux-novogradnja-garaza-id-25953/5425647548965?kid=4",
-      "naslov": "The One, lux novogradnja, garaža, ID 25953",
-      "opis": "Lepo sređen, svetao stan, u lux kompleksu The One , na odličnoj lokaciji. Kvalitetno je opremljen, komforan, a poseduje open space koji čine dnevni boravak, kuhinja i trpezarija, zatim odvojenu spavaću sobu, kupatilo i terasu , orijentisanu ka ulici. Grejanje je cg po utrošku. Ceo kompleks je lepo uređen, održavan, zgrada je pokrivena video nadzorom. Garažno mesto je uračunato u cenu. Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
-      "zgrada": "The One",
-      "struktura": "2.0",
-      "cena": 1100.0,
-      "m2": 61.0,
-      "cena_m2": 18,
-      "agencija": "eminent-nekretnine",
-      "izvor": "halo"
-    },
-    {
       "id": "7d4b3fe2b883",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-elegantno-uredjen-stan-sa-terasom/5425648012833?kid=4",
       "naslov": "SOUL 64 – Elegantno uređen stan sa terasom",
@@ -607,6 +603,19 @@
       "m2": 194.0,
       "cena_m2": 14,
       "agencija": "Benefit",
+      "izvor": "halo"
+    },
+    {
+      "id": "5249aa676fd0",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-kula-tower-69416/5425647894394?kid=1",
+      "naslov": "Novi Beograd - West 65 kula Tower #69416",
+      "opis": "50% od prve mesečne zakupnine",
+      "zgrada": "West 65 Kula",
+      "struktura": "4.0",
+      "cena": 3500.0,
+      "m2": 125.0,
+      "cena_m2": 28,
+      "agencija": "beostan",
       "izvor": "halo"
     },
     {
@@ -1403,16 +1412,133 @@
       "izvor": "halo"
     },
     {
-      "id": "5249aa676fd0",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-kula-tower-69416/5425647894394?kid=1",
-      "naslov": "Novi Beograd - West 65 kula Tower #69416",
+      "id": "5d3b84d42823",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/elixir-garden-lux-novogradnja-id-20323/5425646495854?kid=4",
+      "naslov": "Elixir Garden, lux, novogradnja, ID 20323",
+      "opis": "Komforan stan u luksuznom kondominijumu na odličnoj lokaciji - Elixir Garden, kompleks zatvorenog tipa sa jako lepo uređenim unutrašnjim dvorištem. Stan je kompletno namešten, sastoji se od dnevnog boravka sa kuhinjom, odvojene spavaće sobe, kupatila i prostrane terase, grejanje je po utrošku. Stan je useljiv od 15. decembra 2026. godine &nbsp; Ukoliko ovaj stan odgovara Vašim željama, biće nam zadovoljstvo da Vam ga predstavimo uživo! Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
+      "zgrada": "Elixir Garden",
+      "struktura": "2.0",
+      "cena": 860.0,
+      "m2": 53.0,
+      "cena_m2": 16,
+      "agencija": "eminent-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "040efc0ff39d",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-69919/5425648066644?kid=4",
+      "naslov": "Novi Beograd - Soul 64 #69919",
       "opis": "50% od prve mesečne zakupnine",
-      "zgrada": "West 65 Kula",
-      "struktura": "4.0",
-      "cena": 3500.0,
-      "m2": 125.0,
-      "cena_m2": 28,
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "cena": 1200.0,
+      "m2": 56.0,
+      "cena_m2": 21,
       "agencija": "beostan",
+      "izvor": "halo"
+    },
+    {
+      "id": "33177597f04c",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-lux-novogradnja-id-19021/5425641764418?kid=4",
+      "naslov": "West 65, lux, novogradnja, ID 19021",
+      "opis": "Jako lepo sređen, lux opremljen stan u luksuznom naselju West 65. Stan je komforan, moderno uređen. Poseduje dnevni boravak, kuhinja sa trpezarijom, odvojena spavaća soba, kupatilo i prostrana terasa. Grejanje na gas. Zgrada, ako i celo naselje poseduje visoki nivo obezbeđenja. Garažno mesto uz doplatu 100 eur. U slučaju da tražite dom za Vas i Vašeg kućnog ljubimca, možda ste na dobrom putu. Možda je ovo baš stan za Vas. Useljiv od 01. januara 2027. godine &nbsp; Ukoliko ovaj stan odgovara Vašim željama, biće nam zadovoljstvo da Vam ga predstavimo uživo! Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
+      "zgrada": "West 65",
+      "struktura": "2.0",
+      "cena": 1050.0,
+      "m2": 50.0,
+      "cena_m2": 21,
+      "agencija": "eminent-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "78ddfa6c7bcc",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-wellport-2-garazna-mesta/5425648029320?kid=3",
+      "naslov": "Novi Beograd, Wellport,2 garazna mesta ",
+      "opis": "Petosoban stan u novogradnji Wellport Kula, polunamesten,opremljena kuhinja, 3 kupatila, toalet, terasa, klima, mogucnost doplate za duplo garazno mesto 150e, pogodan za zivot ili poslovni prostor,dva depozita.0693755500",
+      "zgrada": "Wellport",
+      "struktura": "5.0",
+      "cena": 2600.0,
+      "m2": 161.0,
+      "cena_m2": 16,
+      "agencija": "Beopro",
+      "izvor": "halo"
+    },
+    {
+      "id": "87fadc3663ab",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-2-bdrm-71-26-bm2/5425647964968?kid=3",
+      "naslov": "Soul 64, 2 bdrm, 71,26 bm2",
+      "opis": "Izdaje se potpuno nov, neuseljavan stan u prestižnom kompleksu Soul 64. Stan se može dodatno opremiti i prilagoditi željama i potrebama budućih zakupaca. Stan poseduje dve spavaće sobe, dva kupatila i prostranu terasu koja pruža dodatni komfor. Parking mesto nije uračunato u cenu zakupa, a njegovo iznajmljivanje je obavezno. Idealna prilika za one koji traže moderan i funkcionalan životni prostor na atraktivnoj lokaciji.",
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "cena": 1650.0,
+      "m2": 71.26,
+      "cena_m2": 23,
+      "agencija": "OrvasRealty",
+      "izvor": "halo"
+    },
+    {
+      "id": "c357a888808e",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---a-blok-69916/5425648066647?kid=1",
+      "naslov": "Novi Beograd - A blok #69916",
+      "opis": "50% od prve mesečne zakupnine",
+      "zgrada": "A Blok",
+      "struktura": "2.0",
+      "cena": 1000.0,
+      "m2": 56.0,
+      "cena_m2": 18,
+      "agencija": "beostan",
+      "izvor": "halo"
+    },
+    {
+      "id": "5dfed86cb47a",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64---omladinskih-brigada-46m2-30-47m2-ba/5425648066594?kid=1",
+      "naslov": "Soul 64 - Omladinskih brigada, 46m2, (30,47m2 +baš",
+      "opis": "Odličan mali stan, povoljan za poslovni prostor i za stanovanje. Izdaje se prazan, može i namešten. Nalazi se u prvoj zgradi do ulice , Omladinskih brigada. Istočno je orjentisan. U blizini je svih sadržaja neophodnih za udoban i kvalitetan život. Soul 64 je luksuzan kompleks sa odličnim sadržajem( parkovi, teretana, bazen). Stan se nalazi u blizini svih shoping mollova i značajnih saobraćajnica. Za savku preporuku. ( agencijska provizija 50%).",
+      "zgrada": "Soul 64",
+      "struktura": "1.0",
+      "cena": 1050.0,
+      "m2": 30.47,
+      "cena_m2": 34,
+      "agencija": "vidiknekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "805fc97718aa",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/namesten-stan-46-m-u-kompleksu-airport-garden/5425648066185?kid=1",
+      "naslov": "Namešten stan 46 m² u kompleksu Airport Garden",
+      "opis": "Izdaje se nov, kompletno opremljen dvosoban stan površine 46 m² u stambenom kompleksu Airport Garden na Novom Beogradu. Nalazi se na petom spratu savremene stambene zgrade sa devet spratova i liftom. Pažljivo osmišljen enterijer, funkcionalan raspored i velike staklene površine koje omogućavaju obilje prirodne svetlosti daju prostoru savremen i elegantan karakter. Raspored prostorija Stan se sastoji od ulaznog hodnika, dnevnog boravka povezanog sa kuhinjom i trpezarijom, odvojene spavaće sobe, kupatila i terase. Organizacija dnevnog i spavaćeg dela omogućava praktično korišćenje prostora i udobno svakodnevno stanovanje. Opremljenost i karakteristike stana Stan se izdaje kompletno namešten i opremljen. Grejanje je obezbeđeno sistemom toplotne pumpe, a stan poseduje klima-uređaj i interfon, uz dostupne priključke za internet i kablovsku televiziju. Lokacija i okruženje Stambeni kompleks Airport Garden odlikuju savremena arhitektura, uređeno okruženje i dobra saobraćajna povezanost sa poslovnim zonama Novog Beograda i ostalim delovima grada. U neposrednom okruženju dostupni su brojni komercijalni i uslužni sadržaji neophodni za svakodnevno stanovanje. Uslovi zakupa Postoji mogućnost d",
+      "zgrada": "Airport Garden",
+      "struktura": "2.0",
+      "cena": 1000.0,
+      "m2": 46.0,
+      "cena_m2": 22,
+      "agencija": "divis-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "804411572b5c",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/penthouse-za-izdavanje-novi-beograd-142m2-3-0/5425647927149?kid=1",
+      "naslov": "Penthouse za izdavanje, Novi Beograd, 142m2, 3.0",
+      "opis": "Odličan stan u kompleksu Savada na Novom Beogradu. Veoma lepo uređen blok, sa mnoštvom prodavnica, kafea i restorana, kao i zonama za šetnju i odmor. Veoma brzo i lako se stiže do svih delova grada. Stan je tipa penthouse, nalazi se na 7. spratu i gleda suprotno od izgrađenog bloka zgrada. Odlična pozicija, osunčanost i funkcionalnost stana su njegove prednosti. Poseduje veliku terasu, od kojih je 20m2 zastakljeno, dok je drugi deo otvoren sa prelepim pogledom na Novi Beograd i okolinu.&nbsp; Stan poseduje dnevni boravak koji izlazi na terasu, odvojenu trpezariju, kuhinju je kliznim vratima odvojena od trpezarije i dnevnog boravka. Na raspolaganju su dve komotne spavaće sobe. Jedna spavaća soba poseduje sopstveno kupatilo sa velikom tuš kabinom, ugradim plakarima i izlazi na zastakljenu terasu na kojoj je moguće boraviti tokom cele godine. Druga spavaća soba koristi drugo kupatilo sa tuš kabinom i jedan manji garderober. Stan poseduje dve ostave, dosta ugradnih plakara koji su se savršeno ukopili u moderan enterijer.",
+      "zgrada": "Savada",
+      "struktura": "3.0",
+      "cena": 1400.0,
+      "m2": 142.0,
+      "cena_m2": 10,
+      "agencija": "JBLConceptRE",
+      "izvor": "halo"
+    },
+    {
+      "id": "1fb4949d206e",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-54m2-vii-2-0/5425648064189?kid=1",
+      "naslov": "Soul 64, 54m2, VII, 2.0",
+      "opis": "Omladinskih brigada, 7/8, Stvarna površina-54m2 , ugovorna površina-54.00m2, Doplata za garažu 100e. Agencijska provizija koju plaća zakupac pri zakupu ove nepokretnosti iznosi 50% - 100% od ugovorene cene zakupa Oznaka na mapi pokazuje približnu lokaciju nekretnine ali ne i tačnu adresu ID#99232",
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "cena": 1100.0,
+      "m2": 54.0,
+      "cena_m2": 20,
+      "agencija": null,
       "izvor": "halo"
     }
   ]

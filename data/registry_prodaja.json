@@ -258,7 +258,7 @@
     "4a286f420402ecb8": {
       "uid": "4a286f420402ecb8",
       "first_seen": "2026-06-30",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "d865f41d549cb7ec",
@@ -291,8 +291,8 @@
       "str_label": null,
       "m2": 58.0,
       "sprat": "5",
-      "agencija": "Benefit nekretnine ",
-      "naslov": "Na prodaju stan u kompleksu Airport Garden",
+      "agencija": "JDPropertiesandConsultingdoo",
+      "naslov": "Prodaja stana Airport Garden Novi Beograd 58 m²",
       "price_first": 255200.0,
       "price_current": 235000,
       "price_changes": [
@@ -520,7 +520,7 @@
       "days_listed": 153,
       "cena_m2": 4052,
       "last_seen_src": {
-        "halo": "2026-11-28",
+        "halo": "2026-11-30",
         "nadjidom": "2026-11-29",
         "4zida": "2026-11-16"
       },
@@ -13296,7 +13296,7 @@
     "38ca702577143121": {
       "uid": "38ca702577143121",
       "first_seen": "2026-08-21",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "7574c24e2f38889b",
@@ -13305,7 +13305,8 @@
         "30fa18cebc0f32bd",
         "ea85f3ae91d05881",
         "13a6155fc04ee750",
-        "78a51f10bb942ff5"
+        "78a51f10bb942ff5",
+        "783f247ce5058ba9"
       ],
       "sources": [
         "halo",
@@ -13325,9 +13326,9 @@
       "m2": 112.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Četvorosoban stan na prodaju, Tošin Bunar, 410.000€, 112m²",
+      "naslov": "Prodaje se nov četvorosoban stan, New Minel 112m2",
       "price_first": 440000.0,
-      "price_current": 410000,
+      "price_current": 380000.0,
       "price_changes": [
         {
           "date": "2026-08-23",
@@ -13658,12 +13659,17 @@
           "date": "2026-11-26",
           "from": 382000.0,
           "to": 410000
+        },
+        {
+          "date": "2026-11-30",
+          "from": 410000,
+          "to": 380000.0
         }
       ],
       "days_listed": 101,
-      "cena_m2": 3661,
+      "cena_m2": 3393,
       "last_seen_src": {
-        "halo": "2026-11-26",
+        "halo": "2026-11-30",
         "4zida": "2026-11-29"
       },
       "fp_nosprat_all": [
@@ -15126,9 +15132,9 @@
     "da392ef220ae8317": {
       "uid": "da392ef220ae8317",
       "first_seen": "2026-08-21",
-      "last_seen": "2026-11-24",
-      "is_active": false,
-      "deactivated_at": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "14d101c101e4f7b3",
       "fp_strict_all": [
         "af418c1339765b23",
@@ -15151,7 +15157,7 @@
       "str_label": null,
       "m2": 75.0,
       "sprat": "2",
-      "agencija": "Kuca i stan Doo ",
+      "agencija": "OrvasRealty",
       "naslov": "Soul 64 – moderan stan u premium kompleksu",
       "price_first": 379000.0,
       "price_current": 368000.0,
@@ -15162,10 +15168,10 @@
           "to": 368000.0
         }
       ],
-      "days_listed": 97,
+      "days_listed": 101,
       "cena_m2": 4907,
       "last_seen_src": {
-        "halo": "2026-11-24",
+        "halo": "2026-11-30",
         "nadjidom": "2026-09-30"
       },
       "fp_nosprat_all": [
@@ -16887,9 +16893,9 @@
     "2e59f39f63edf93f": {
       "uid": "2e59f39f63edf93f",
       "first_seen": "2026-08-29",
-      "last_seen": "2026-11-27",
-      "is_active": false,
-      "deactivated_at": "2026-11-29",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "971270c9a1612ddd",
       "fp_strict_all": [
         "7b562421ff0f3b70"
@@ -16913,10 +16919,10 @@
       "price_first": 425000.0,
       "price_current": 425000.0,
       "price_changes": [],
-      "days_listed": 92,
+      "days_listed": 93,
       "cena_m2": 5449,
       "last_seen_src": {
-        "halo": "2026-11-27"
+        "halo": "2026-11-30"
       },
       "fp_nosprat_all": [
         "5d294f637852b660"
@@ -21971,9 +21977,9 @@
     "c937d9c33ada0b3c": {
       "uid": "c937d9c33ada0b3c",
       "first_seen": "2026-09-29",
-      "last_seen": "2026-11-28",
-      "is_active": false,
-      "deactivated_at": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "ce116bba6816de93",
       "fp_strict_all": [
         "e7eebba399766328",
@@ -21983,10 +21989,11 @@
         "halo"
       ],
       "source_ids": {
-        "halo": "6947641b4809"
+        "halo": "2520efed0730"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-namesten-wellport/5425647745362?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-namesten-wellport/5425647745362?kid=1",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-namesten-wellport/5425647745362?kid=4"
       ],
       "zgrada": "Wellport",
       "struktura": "1.0",
@@ -22007,7 +22014,7 @@
       "days_listed": 62,
       "cena_m2": 5769,
       "last_seen_src": {
-        "halo": "2026-11-28"
+        "halo": "2026-11-30"
       },
       "fp_nosprat_all": [
         "05d0879da983ec1f"
@@ -22331,9 +22338,9 @@
     "c176e58503e022f5": {
       "uid": "c176e58503e022f5",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-11-24",
-      "is_active": false,
-      "deactivated_at": "2026-11-26",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "69e1eda80c322592",
       "fp_strict_all": [
         "0de1dabe75332cee",
@@ -22353,7 +22360,7 @@
       "str_label": null,
       "m2": 65.0,
       "sprat": null,
-      "agencija": null,
+      "agencija": "OrvasRealty",
       "naslov": "Luksuzan namešten 3.0 stan – Elixir Garden",
       "price_first": 325600.0,
       "price_current": 318500.0,
@@ -22364,9 +22371,9 @@
           "to": 318500.0
         }
       ],
-      "days_listed": 57,
+      "days_listed": 61,
       "last_seen_src": {
-        "halo": "2026-11-24"
+        "halo": "2026-11-30"
       },
       "fp_nosprat_all": [
         "a7852d919f6eb4d8"
@@ -25323,7 +25330,8 @@
         "42278682e992d183"
       ],
       "fp_strict_all": [
-        "7441ee5ad5aa7b2c"
+        "7441ee5ad5aa7b2c",
+        "a5f3ea1a62bb1dee"
       ],
       "sources": [
         "halo"
@@ -25332,10 +25340,11 @@
         "halo": "2026-11-30"
       },
       "source_ids": {
-        "halo": "2205e20e2f18"
+        "halo": "8beb8c3b076d"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/trosoban-stan-u-najtrazenijem-kompleksu-soul/5425647762174?kid=4"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/trosoban-stan-u-najtrazenijem-kompleksu-soul/5425647762174?kid=4",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzan-stan-u-kompleksu-soul-64-sa-bazenom/5425647762174?kid=4"
       ],
       "zgrada": "Soul 64",
       "struktura": "3.0",
@@ -25343,12 +25352,18 @@
       "m2": 74.51,
       "sprat": null,
       "agencija": "Turaquadra",
-      "naslov": "Trosoban stan u najtraženijem kompleksu – Soul 64",
+      "naslov": "Luksuzan stan u kompleksu Soul 64 sa bazenom",
       "price_first": 389000.0,
-      "price_current": 389000.0,
-      "price_changes": [],
+      "price_current": 378375.0,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 389000.0,
+          "to": 378375.0
+        }
+      ],
       "days_listed": 59,
-      "cena_m2": 5221
+      "cena_m2": 5078
     },
     "5f12e0b31c8822f0": {
       "uid": "5f12e0b31c8822f0",
@@ -30384,7 +30399,7 @@
     "6d88140bbe5d361d": {
       "uid": "6d88140bbe5d361d",
       "first_seen": "2026-10-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "87b088b57f9a36c7",
@@ -30396,32 +30411,43 @@
         "c53a2b7aa6144d6a"
       ],
       "fp_strict_all": [
-        "0eae2093b43c355b"
+        "0eae2093b43c355b",
+        "e3a5e216b843d2a3"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-11-29"
+        "4zida": "2026-11-29",
+        "halo": "2026-11-30"
       },
       "source_ids": {
-        "4zida": "4zida:6ae3066f8fc70f86d20a1aa3"
+        "4zida": "4zida:6ae3066f8fc70f86d20a1aa3",
+        "halo": "25a5e960efb3"
       },
       "source_urls": [
-        "https://www.4zida.rs/prodaja-stanova/blok-65-novi-beograd-beograd/petosoban-stan/6ae3066f8fc70f86d20a1aa3"
+        "https://www.4zida.rs/prodaja-stanova/blok-65-novi-beograd-beograd/petosoban-stan/6ae3066f8fc70f86d20a1aa3",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/petosoban-luksuzan-stan-u-wellportu-165m2/5425646085276?kid=4"
       ],
       "zgrada": "Wellport",
       "struktura": "5.0",
       "str_label": "Petosoban+",
       "m2": 165.0,
       "sprat": null,
-      "agencija": null,
-      "naslov": "Petosoban stan na prodaju, Omladinskih Brigada, 790.000€, 165m²",
+      "agencija": "divis-nekretnine",
+      "naslov": "Petosoban luksuzan stan u Wellportu, 165m2",
       "price_first": 790000,
-      "price_current": 790000,
-      "price_changes": [],
+      "price_current": 770000.0,
+      "price_changes": [
+        {
+          "date": "2026-11-30",
+          "from": 790000,
+          "to": 770000.0
+        }
+      ],
       "days_listed": 32,
-      "cena_m2": 4788
+      "cena_m2": 4667
     },
     "c94021cf8966f1ef": {
       "uid": "c94021cf8966f1ef",
@@ -32776,9 +32802,9 @@
     "31907aefccf4a764": {
       "uid": "31907aefccf4a764",
       "first_seen": "2026-11-14",
-      "last_seen": "2026-11-28",
-      "is_active": false,
-      "deactivated_at": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "5c9cae9125aac6e2",
       "fp_loose_all": [
         "5c9cae9125aac6e2"
@@ -32794,7 +32820,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-28"
+        "halo": "2026-11-30"
       },
       "source_ids": {
         "halo": "02fa2f97c314"
@@ -32807,7 +32833,7 @@
       "str_label": null,
       "m2": 57.0,
       "sprat": null,
-      "agencija": null,
+      "agencija": "OrvasRealty",
       "naslov": "Hitna prodaja – Soul 64 po odličnoj ceni!",
       "price_first": 265000.0,
       "price_current": 265000.0,
@@ -34349,7 +34375,7 @@
     "31ca0f330ca501fa": {
       "uid": "31ca0f330ca501fa",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "bf1d863e75f73751",
@@ -34361,32 +34387,37 @@
         "4305034ce2248d57"
       ],
       "fp_strict_all": [
-        "4d527f2732cafec0"
+        "4d527f2732cafec0",
+        "f9020b1fa5da6b68"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-11-29"
+        "4zida": "2026-11-29",
+        "halo": "2026-11-30"
       },
       "source_ids": {
-        "4zida": "4zida:6b06c37622106d8c920ecb3a"
+        "4zida": "4zida:6b06c37622106d8c920ecb3a",
+        "halo": "97c6e4551f8c"
       },
       "source_urls": [
-        "https://www.4zida.rs/prodaja-stanova/a-blok-blok-67a-novi-beograd-beograd/jednosoban-stan/6b06c37622106d8c920ecb3a"
+        "https://www.4zida.rs/prodaja-stanova/a-blok-blok-67a-novi-beograd-beograd/jednosoban-stan/6b06c37622106d8c920ecb3a",
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64---omladinskih-brigada-46m2-30-47m2-te/5425648066592?kid=1"
       ],
       "zgrada": "Soul 64",
       "struktura": "1.0",
       "str_label": "Garsonjera/Studio",
-      "m2": 30.0,
+      "m2": 30.47,
       "sprat": null,
-      "agencija": null,
-      "naslov": "Jednosoban stan na prodaju, Omladinskih brigada, 247.400€, 30m²",
+      "agencija": "vidiknekretnine",
+      "naslov": "Soul 64 - Omladinskih brigada, 46m2, (30,47m2 + te",
       "price_first": 247400,
       "price_current": 247400,
       "price_changes": [],
       "days_listed": 5,
-      "cena_m2": 8247
+      "cena_m2": 8119
     },
     "328fc7ec6c271b36": {
       "uid": "328fc7ec6c271b36",
@@ -34559,9 +34590,9 @@
     "9ac167f7689b4ae6": {
       "uid": "9ac167f7689b4ae6",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-27",
-      "is_active": false,
-      "deactivated_at": "2026-11-29",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "2781282b3c8b3d5f",
       "fp_loose_all": [
         "2781282b3c8b3d5f"
@@ -34577,7 +34608,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-27"
+        "halo": "2026-11-30"
       },
       "source_ids": {
         "halo": "4d1e73e1e250"
@@ -34595,7 +34626,8 @@
       "price_first": 600000.0,
       "price_current": 600000.0,
       "price_changes": [],
-      "days_listed": 2
+      "days_listed": 3,
+      "cena_m2": 6229
     },
     "5c6054c9462987eb": {
       "uid": "5c6054c9462987eb",
@@ -34855,10 +34887,175 @@
       "price_first": 154900.0,
       "price_current": 154900.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 5958
+    },
+    "7999247f7fcae46a": {
+      "uid": "7999247f7fcae46a",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "96a98bbc83bde424",
+      "fp_loose_all": [
+        "96a98bbc83bde424"
+      ],
+      "fp_nosprat": "76c20136eeb20785",
+      "fp_nosprat_all": [
+        "76c20136eeb20785"
+      ],
+      "fp_strict_all": [
+        "a9df74161126575e"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "69570a8b0a92"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/zepterra-nov-neuseljavan-garazna-mesta/5425647751707"
+      ],
+      "zgrada": "Zepterra",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 112.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Zepterra, nov, neuseljavan, garažna mesta",
+      "price_first": 448000.0,
+      "price_current": 448000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "fc9a9e90b27e4264": {
+      "uid": "fc9a9e90b27e4264",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "5809605ad21ce9b0",
+      "fp_loose_all": [
+        "5809605ad21ce9b0"
+      ],
+      "fp_nosprat": "f198f1058dfa4202",
+      "fp_nosprat_all": [
+        "f198f1058dfa4202"
+      ],
+      "fp_strict_all": [
+        "073ab53ff6add31b"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "42b3811e9e58"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64---80-m2---3-0-nov-neuseljavan-stan/5425648035089"
+      ],
+      "zgrada": "Soul 64",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 80.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Soul 64 - 80 m2 - 3.0. nov, neuseljavan stan",
+      "price_first": 390000.0,
+      "price_current": 390000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "370ff3dc33648dd5": {
+      "uid": "370ff3dc33648dd5",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "cc8e9f8056c94f45",
+      "fp_loose_all": [
+        "cc8e9f8056c94f45"
+      ],
+      "fp_nosprat": "612235acfa95c569",
+      "fp_nosprat_all": [
+        "612235acfa95c569"
+      ],
+      "fp_strict_all": [
+        "2bd5626a93bbc17f"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "f7e1da457931"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaje-se-stan-u-savadi-3-tosin-bunar-181/5425648066894?kid=1"
+      ],
+      "zgrada": "Savada",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 89.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Prodaje se stan u Savadi 3, Tošin bunar 181",
+      "price_first": 356000.0,
+      "price_current": 356000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "9fa99cff54ca7acc": {
+      "uid": "9fa99cff54ca7acc",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "589fd9e2f74c873d",
+      "fp_loose_all": [
+        "589fd9e2f74c873d"
+      ],
+      "fp_nosprat": "099a84d6478fb432",
+      "fp_nosprat_all": [
+        "099a84d6478fb432"
+      ],
+      "fp_strict_all": [
+        "ac56e472c1052eac"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-11-30"
+      },
+      "source_ids": {
+        "halo": "87226559a431"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaje-se-stan-u-savadi-3-tosin-bunar-181b/5425648066414?kid=1"
+      ],
+      "zgrada": "Savada",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 84.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Prodaje se stan u Savadi 3, Tošin bunar 181b",
+      "price_first": 336000.0,
+      "price_current": 336000.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-11-30T05:02:16.335172+00:00",
+  "updated_at": "2026-11-30T14:13:31.833481+00:00",
   "last_run": {
     "4zida": "2026-11-29",
     "nadjidom": "2026-11-29",
