@@ -1,31 +1,19 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "mode": "prodaja",
   "source": "halo",
-  "total_raw": 220,
-  "total_unique": 168,
+  "total_raw": 218,
+  "total_unique": 167,
   "diff_new": [
-    "426aa3cacce3",
-    "0ef292b0aa0e"
+    "037f81b7874a",
+    "236352dcf9ba"
   ],
   "diff_removed": [
-    "9c92187d330c",
-    "ffc0de855440"
+    "4d51f09221fa",
+    "fff37404c473",
+    "ca59a0450e0d"
   ],
   "listings": [
-    {
-      "id": "a1bcd527fd3c",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-lux-odlicna-pozicija-stana/5425648057339",
-      "naslov": "A blok, lux, odlična pozicija stana",
-      "opis": "Prodaja stana u prestižnom kompleksu A blok. Stan je odličnog rasporeda sa orijentacijom ka unutrašnjem dvorištu prostrana dnevna soba, spavaća soba, terasa, kupatilo i ostava. Stan je uknjižen bez tereta i zabeležbi.",
-      "zgrada": "A Blok",
-      "struktura": "2.0",
-      "cena": 265000.0,
-      "m2": 52.0,
-      "cena_m2": 5096,
-      "agencija": null,
-      "izvor": "halo"
-    },
     {
       "id": "0ef292b0aa0e",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bel-mondo-83-m-dvosoban/5425647709061?kid=4",
@@ -37,6 +25,19 @@
       "m2": 83.0,
       "cena_m2": 4277,
       "agencija": "SonataProperties",
+      "izvor": "halo"
+    },
+    {
+      "id": "a1bcd527fd3c",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-lux-odlicna-pozicija-stana/5425648057339",
+      "naslov": "A blok, lux, odlična pozicija stana",
+      "opis": "Prodaja stana u prestižnom kompleksu A blok. Stan je odličnog rasporeda sa orijentacijom ka unutrašnjem dvorištu prostrana dnevna soba, spavaća soba, terasa, kupatilo i ostava. Stan je uknjižen bez tereta i zabeležbi.",
+      "zgrada": "A Blok",
+      "struktura": "2.0",
+      "cena": 265000.0,
+      "m2": 52.0,
+      "cena_m2": 5096,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -170,6 +171,32 @@
       "izvor": "halo"
     },
     {
+      "id": "2670580705dc",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-u-prestiznom-projektu-airport-g/5425647803010?kid=4",
+      "naslov": "Dvosoban stan u prestižnom projektu Airport Garden",
+      "opis": "U okviru modernog stambeno-poslovnog kompleksa Airport Garden na Novom Beogradu, nalazi se ovaj fantastičan dvosoban stan ukupne površine 57,42 m², smešten na petom spratu. Pažljivo osmišljena struktura pruža funkcionalan prostor za život. Stan predstavlja odličan izbor za one koji traže kvalitetan dom na atraktivnoj gradskoj lokaciji, ali i za investicione kupce koji prepoznaju potencijal nekretnina na Novom Beogradu. Stan poseduje jednu spavaću sobu, prostranu dnevnu zonu sa trpezarisjkim delom i blago uvučenim prostorom za kuhinju i jedno kupatilo. Iz dnevne zone i spavaće sobe izlazi se na prostranu terasu. Uz stan se prodaje pripadajuće garažno mesto po ceni od dodatnih 32.000 EUR. Airport Garden predstavlja savremeni koncept stanovanja koji objedinjuje moderan arhitektonski pristup, funkcionalnost i dobru povezanost sa ključnim gradskim sadržajima. Savremen zidni sistem grejanja i hlađenja, vrhunski materijali i završne obrade čine ovaj projekat visokokvalitetnim, po čemu se izdvaja od ostalih na tržištu.",
+      "zgrada": "Airport Garden",
+      "struktura": "2.0",
+      "cena": 240000.0,
+      "m2": 57.42,
+      "cena_m2": 4180,
+      "agencija": "Turaquadra",
+      "izvor": "halo"
+    },
+    {
+      "id": "17330092d853",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bezanijska-kosa-i-lux-51-cetvorosoban-garaza/5425647802148?kid=4",
+      "naslov": "Bezanijska Kosa I-Lux 51-Četvorosoban-Garaža ID#33",
+      "opis": "Stan na atraktivnoj lokaciji u okviru kompleksa Lux 51. Po strukturi cetvorosoban, dva kupatila, tri spavace sobe od kojih je jedna master sa sopstvenim kupatilom. Na raspolaganju i ostava velicine 5,5m2. Dva garazna mesta dostupna uz doplatu od 30.000 evra za jedno garazno mesto. Odlican prostor za zivot ali isto tako moze biti i nepogresiva dobra investicija. Uknjizen. Za preporuku. Agencijska provizija 2%. Za sve dodatne informacije, molimo da nas kontaktirate. ,",
+      "zgrada": "Lux 51",
+      "struktura": "4.0",
+      "cena": 399500.0,
+      "m2": 103.0,
+      "cena_m2": 3879,
+      "agencija": "m-real-estate",
+      "izvor": "halo"
+    },
+    {
       "id": "78583a2e0221",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-belvil-jednosoban-garaza-uknjize/5425647902717?kid=4",
       "naslov": "Novi Beograd-Belvil.Jednosoban-Garaža-Uknjižen ID#",
@@ -193,32 +220,6 @@
       "m2": 68.0,
       "cena_m2": 4100,
       "agencija": "Milenijumnekretnine",
-      "izvor": "halo"
-    },
-    {
-      "id": "17330092d853",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bezanijska-kosa-i-lux-51-cetvorosoban-garaza/5425647802148?kid=4",
-      "naslov": "Bezanijska Kosa I-Lux 51-Četvorosoban-Garaža ID#33",
-      "opis": "Stan na atraktivnoj lokaciji u okviru kompleksa Lux 51. Po strukturi cetvorosoban, dva kupatila, tri spavace sobe od kojih je jedna master sa sopstvenim kupatilom. Na raspolaganju i ostava velicine 5,5m2. Dva garazna mesta dostupna uz doplatu od 30.000 evra za jedno garazno mesto. Odlican prostor za zivot ali isto tako moze biti i nepogresiva dobra investicija. Uknjizen. Za preporuku. Agencijska provizija 2%. Za sve dodatne informacije, molimo da nas kontaktirate. ,",
-      "zgrada": "Lux 51",
-      "struktura": "4.0",
-      "cena": 399500.0,
-      "m2": 103.0,
-      "cena_m2": 3879,
-      "agencija": "m-real-estate",
-      "izvor": "halo"
-    },
-    {
-      "id": "2670580705dc",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-u-prestiznom-projektu-airport-g/5425647803010?kid=4",
-      "naslov": "Dvosoban stan u prestižnom projektu Airport Garden",
-      "opis": "U okviru modernog stambeno-poslovnog kompleksa Airport Garden na Novom Beogradu, nalazi se ovaj fantastičan dvosoban stan ukupne površine 57,42 m², smešten na petom spratu. Pažljivo osmišljena struktura pruža funkcionalan prostor za život. Stan predstavlja odličan izbor za one koji traže kvalitetan dom na atraktivnoj gradskoj lokaciji, ali i za investicione kupce koji prepoznaju potencijal nekretnina na Novom Beogradu. Stan poseduje jednu spavaću sobu, prostranu dnevnu zonu sa trpezarisjkim delom i blago uvučenim prostorom za kuhinju i jedno kupatilo. Iz dnevne zone i spavaće sobe izlazi se na prostranu terasu. Uz stan se prodaje pripadajuće garažno mesto po ceni od dodatnih 32.000 EUR. Airport Garden predstavlja savremeni koncept stanovanja koji objedinjuje moderan arhitektonski pristup, funkcionalnost i dobru povezanost sa ključnim gradskim sadržajima. Savremen zidni sistem grejanja i hlađenja, vrhunski materijali i završne obrade čine ovaj projekat visokokvalitetnim, po čemu se izdvaja od ostalih na tržištu.",
-      "zgrada": "Airport Garden",
-      "struktura": "2.0",
-      "cena": 240000.0,
-      "m2": 57.42,
-      "cena_m2": 4180,
-      "agencija": "Turaquadra",
       "izvor": "halo"
     },
     {
@@ -248,6 +249,19 @@
       "izvor": "halo"
     },
     {
+      "id": "9523eec561d6",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-soul-64-id1666/5425647994047?kid=4",
+      "naslov": "Novi Beograd-Soul 64 ID#1666",
+      "opis": "Na prodaju stan u prestižnom stambenom kompleksu SOUL 64, u ulici Omladinskih brigada, na Novom Beogradu. Stan se nalazi na trećem spratu od ukupno devet spratova i ima 53m². Odlična lokacija, moderno stambeno okruženje i blizina svih neophodnih sadržaja čine ovu nekretninu odličnim izborom kako za život, tako i kao investiciju. Cena stana: 265.000€ Garažno mesto: 30.000€ (dodatno) Prodaja isključivo za kupce koji raspolažu gotovinom (keš kupci). Za više informacija i zakazivanje gledanja, kontaktirajte nas. Agencijska provizija 2%",
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "cena": 265000.0,
+      "m2": 53.0,
+      "cena_m2": 5000,
+      "agencija": "bjanca",
+      "izvor": "halo"
+    },
+    {
       "id": "25139d1b723a",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64-lux-novogradnja-id-25107/5425646418929?kid=4",
       "naslov": "Soul 64, lux, novogradnja, ID 25107",
@@ -271,19 +285,6 @@
       "m2": 120.76,
       "cena_m2": 4200,
       "agencija": "Turaquadra",
-      "izvor": "halo"
-    },
-    {
-      "id": "9523eec561d6",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-soul-64-id1666/5425647994047?kid=4",
-      "naslov": "Novi Beograd-Soul 64 ID#1666",
-      "opis": "Na prodaju stan u prestižnom stambenom kompleksu SOUL 64, u ulici Omladinskih brigada, na Novom Beogradu. Stan se nalazi na trećem spratu od ukupno devet spratova i ima 53m². Odlična lokacija, moderno stambeno okruženje i blizina svih neophodnih sadržaja čine ovu nekretninu odličnim izborom kako za život, tako i kao investiciju. Cena stana: 265.000€ Garažno mesto: 30.000€ (dodatno) Prodaja isključivo za kupce koji raspolažu gotovinom (keš kupci). Za više informacija i zakazivanje gledanja, kontaktirajte nas. Agencijska provizija 2%",
-      "zgrada": "Soul 64",
-      "struktura": "2.0",
-      "cena": 265000.0,
-      "m2": 53.0,
-      "cena_m2": 5000,
-      "agencija": "bjanca",
       "izvor": "halo"
     },
     {
@@ -430,15 +431,15 @@
       "izvor": "halo"
     },
     {
-      "id": "ed47ac58d897",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-zeptera-penthouse-122m2/5425647933978?kid=4",
-      "naslov": "West 65 Zeptera Penthouse 122m2",
-      "opis": "Salonska Visina plafona 3.10m Podno grejanje u kupatilu Troslojna stolarija drvo aluminijum Klimatizacija u svakoj sobi Roletne i komarnici na svakom otvoru Uz stan se dodatno mogu kupiti i dva parking mesta&nbsp; Stan za svaku preporuku bez skrivenih mana&nbsp;",
-      "zgrada": "Zepterra",
-      "struktura": "4.0",
-      "cena": 459000.0,
-      "m2": 122.0,
-      "cena_m2": 3762,
+      "id": "93be689a0e79",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-lux-gradnja/5425644781058?kid=4",
+      "naslov": "Airport Garden lux gradnja",
+      "opis": "NE SARADJUJEM SA AGENCIJAMA!!! Prodajem stan u novom stambeno poslovnom kompleksu Airport Garden. Prostrana dnevna soba, kuhinja sa ostavom, dečija spavaća soba i master soba sa kupatilom. Stan ima 2 kupatila i prelepu prostranu terasu. Predsoblje je prostrano i idealno za instalaciju prostranih garderobera. Zgrada je pozicionirana izmedju Omladinskig brigada sa jedne strane i Tosinog bunara sa druge strane, u neposrednoj blizini West 65. Kvalitet gradnje je nenadmasiv. Ventilisana fasada sa plemenitim oblogama i tamnom aluminijumskom stolarijom sa vrhunskim profilima, staklima i opremom. Pregradni zidovi od blokova za maksimalnu zvučnu izolaciju. Visokokvalitetni energetski materijali . Autonomno grejanje i hlađenje 24/7 nezavisno od grejne sezone. Daljinsko upravljanje sistemom grejanja i hlađenja, putem aplikacije sa bilo koje lokacije putem interneta. Zidna klimatizacija bez radijatora i klima uređaja&nbsp; Organizovano održavanje. Objekat opremljen instalacijama optičke mreže - sistem video nadzora, sistem kontrole pristupa, sistem zvučnog obaveštavanja. Uz stan moze da se dokupi garazno mesto po ceni od 30000e.",
+      "zgrada": "Airport Garden",
+      "struktura": "3.0",
+      "cena": 339900.0,
+      "m2": 84.0,
+      "cena_m2": 4046,
       "agencija": null,
       "izvor": "halo"
     },
@@ -456,15 +457,15 @@
       "izvor": "halo"
     },
     {
-      "id": "93be689a0e79",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-lux-gradnja/5425644781058?kid=4",
-      "naslov": "Airport Garden lux gradnja",
-      "opis": "NE SARADJUJEM SA AGENCIJAMA!!! Prodajem stan u novom stambeno poslovnom kompleksu Airport Garden. Prostrana dnevna soba, kuhinja sa ostavom, dečija spavaća soba i master soba sa kupatilom. Stan ima 2 kupatila i prelepu prostranu terasu. Predsoblje je prostrano i idealno za instalaciju prostranih garderobera. Zgrada je pozicionirana izmedju Omladinskig brigada sa jedne strane i Tosinog bunara sa druge strane, u neposrednoj blizini West 65. Kvalitet gradnje je nenadmasiv. Ventilisana fasada sa plemenitim oblogama i tamnom aluminijumskom stolarijom sa vrhunskim profilima, staklima i opremom. Pregradni zidovi od blokova za maksimalnu zvučnu izolaciju. Visokokvalitetni energetski materijali . Autonomno grejanje i hlađenje 24/7 nezavisno od grejne sezone. Daljinsko upravljanje sistemom grejanja i hlađenja, putem aplikacije sa bilo koje lokacije putem interneta. Zidna klimatizacija bez radijatora i klima uređaja&nbsp; Organizovano održavanje. Objekat opremljen instalacijama optičke mreže - sistem video nadzora, sistem kontrole pristupa, sistem zvučnog obaveštavanja. Uz stan moze da se dokupi garazno mesto po ceni od 30000e.",
-      "zgrada": "Airport Garden",
-      "struktura": "3.0",
-      "cena": 339900.0,
-      "m2": 84.0,
-      "cena_m2": 4046,
+      "id": "ed47ac58d897",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-zeptera-penthouse-122m2/5425647933978?kid=4",
+      "naslov": "West 65 Zeptera Penthouse 122m2",
+      "opis": "Salonska Visina plafona 3.10m Podno grejanje u kupatilu Troslojna stolarija drvo aluminijum Klimatizacija u svakoj sobi Roletne i komarnici na svakom otvoru Uz stan se dodatno mogu kupiti i dva parking mesta&nbsp; Stan za svaku preporuku bez skrivenih mana&nbsp;",
+      "zgrada": "Zepterra",
+      "struktura": "4.0",
+      "cena": 459000.0,
+      "m2": 122.0,
+      "cena_m2": 3762,
       "agencija": null,
       "izvor": "halo"
     },
@@ -495,19 +496,6 @@
       "izvor": "halo"
     },
     {
-      "id": "fff37404c473",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/full-opremljen-studio---vlasnik-direktno/5425647756535?kid=4",
-      "naslov": "FULL opremljen studio - vlasnik direktno ",
-      "opis": "NEW MINEL | Potpuno opremljen studio za život ili izdavanje — direktno od vlasnika Vaš prvi stan ili prva nekretnina za izdavanje — sa već osmišljenim enterijerom, nameštajem i kompletnom belom tehnikom. Prodaje se pažljivo uređen studio u savremenom poslovno-stambenom kompleksu NEW MINEL na Novom Beogradu. Direktno od vlasnika, bez posrednika i agencijske provizije. Posebna vrednost ovog stana je njegov raspored: na kompaktnoj površini svoje mesto imaju kompletna kuhinja, trpezarija, kutak za rad od kuće i vizuelno odvojena zona za spavanje sa bračnim krevetom. Svaki deo prostora ima jasnu namenu. • Kuhinja u kojoj zaista možete da kuvate. Prostrana za ovaj format stana, sa frižiderom sa zamrzivačem, pločom za kuvanje, rernom, mikrotalasnom pećnicom, mašinom za pranje sudova i aspiratorom. LED osvetljenje za prijatnu atmosferu. • Posebno mesto za rad i obroke. Radni kutak sa sopstvenim stolom, stolicom i utičnicama, kao i visoki trpezarijski sto sa tri stolice. • Udobna zona za spavanje. Bračni krevet, komoda i Smart TV od 42”. Spavaći deo je vizuelno odvojen funkcionalnim regalom sa otvorenim policama i zatvorenim prostorom za odlaganje. • Kompletno opremljeno kupatilo. Tuš-kabin",
-      "zgrada": "New Minel",
-      "struktura": "garsonjera",
-      "cena": 154900.0,
-      "m2": 26.0,
-      "cena_m2": 5958,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "5ba1fed9d223",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-dvosobnog-stana-wellport-iv-faza-57m2/5425647144820?kid=4",
       "naslov": "Prodaja dvosobnog stana, Wellport IV faza, 57m2",
@@ -534,6 +522,19 @@
       "izvor": "halo"
     },
     {
+      "id": "d8577736f67d",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/zepterra-06-novogradnja-odlicna-investicija/5425647607163?kid=4",
+      "naslov": "Zepterra 06 | Novogradnja | Odlična investicija",
+      "opis": "U ponudi je stan površine 54 m² u kompleksu ZepTerra , funkcionalne strukture sa jednom spavaćom sobom i prostranom dnevnom zonom sa kuhinjom i trpezarijom. Stan se prodaje nenamešten , što budućem vlasniku omogućava da prostor uredi potpuno prema sopstvenim potrebama. &nbsp; Posebna pogodnost nekretnine je što je stan izdat za poslovni prostor , pa predstavlja zanimljivu investicionu priliku sa već postojećim zakupcem. Postoji mogućnost produžetka saradnje sa postojećim zakupcima , što budućem vlasniku omogućava kontinuitet prihoda od izdavanja. &nbsp; Dodatna prednost je mogućnost kupovine garažnog mesta na -1 nivou koje se nalazi odmah pored lifta i ulaza u garažu , po ceni od 32.000 EUR , što predstavlja praktično rešenje za parkiranje i dodatno povećava funkcionalnost nekretnine. &nbsp; ZepTerra je savremeni stambeni kompleks na atraktivnoj gradskoj lokaciji, pogodan kako za stanovanje, tako i za investiranje. Zahvaljujući postojećoj poslovnoj nameni i mogućnosti nastavka saradnje sa zakupcima, stan predstavlja zanimljivu opciju za kupce koji traže nekretninu sa investicionim potencijalom. &nbsp; &nbsp; Kredium je prepoznat kao Platinum &amp; Gold Agency - najbolji partner Beo",
+      "zgrada": "Zepterra",
+      "struktura": "2.0",
+      "cena": 273000.0,
+      "m2": 54.0,
+      "cena_m2": 5056,
+      "agencija": "Kredium",
+      "izvor": "halo"
+    },
+    {
       "id": "abdd9a69c783",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/savada-1---prelep-stan-pogodan-za-poslovni-pr/5425647902722?kid=3",
       "naslov": "Savada 1 - prelep stan, pogodan za poslovni prosto",
@@ -543,6 +544,19 @@
       "cena": 290000.0,
       "m2": 58.0,
       "cena_m2": 5000,
+      "agencija": "Benefit",
+      "izvor": "halo"
+    },
+    {
+      "id": "a8d6610676d3",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel-prelep-lux-stan/5425647826726?kid=3",
+      "naslov": "New Minel-prelep lux stan",
+      "opis": "U okviru New Minel kompleksa, prodaje se nov, namešten, luksuzno opremljen, dvosoban stan. Stan je dizajniran sa posebnim akcentom na kvalitet, funkcionalnost i estetiku. Podovi su od hrastovog masiv parketa, dok su kupatilo, kuhinja i terasa obloženi italijanskom keramikom renomiranih brendova, Ariostea i Marazzi. Kompletan prostor opremljen je Smart home sistemom, koji omogućava maksimalnu kontrolu i komfor savremenog načina života. Za adekvatnu temperaturu tokom cele godine zadužene su Daikin klime, dok aluminijumska Schüco prozori i vrata sa troslojnim staklom obezbeđuje vrhunsku toplotnu i zvučnu izolaciju. Ambijent dodatno oplemenjuje SLV nemačka rasveta, dok su kupatilo i kuhinja upotpunjeni Hansgrohe sanitarijom. Nameštaj je pažljivo biran i izrađen potpuno po meri - ugradni plakari od furniranog medijapana, skrivena (tapet) vrata od poda do plafona, kuhinja rađena od premium REHAU pločastih materijala, uz dodatak italijanskog nameštaja. Stan je opremljen Bosch tehnikom serije 6, što garantuje pouzdanost i vrhunske performanse. Stan je jugoistočno orijentisan i prodaje se kompletno opremljen. Pored toga, stan je opremljen mrežnim sistemima i instalacijama, te je lako prilag",
+      "zgrada": "New Minel",
+      "struktura": "2.0",
+      "cena": 275000.0,
+      "m2": 57.0,
+      "cena_m2": 4825,
       "agencija": "Benefit",
       "izvor": "halo"
     },
@@ -560,19 +574,6 @@
       "izvor": "halo"
     },
     {
-      "id": "d8577736f67d",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/zepterra-06-novogradnja-odlicna-investicija/5425647607163?kid=4",
-      "naslov": "Zepterra 06 | Novogradnja | Odlična investicija",
-      "opis": "U ponudi je stan površine 54 m² u kompleksu ZepTerra , funkcionalne strukture sa jednom spavaćom sobom i prostranom dnevnom zonom sa kuhinjom i trpezarijom. Stan se prodaje nenamešten , što budućem vlasniku omogućava da prostor uredi potpuno prema sopstvenim potrebama. &nbsp; Posebna pogodnost nekretnine je što je stan izdat za poslovni prostor , pa predstavlja zanimljivu investicionu priliku sa već postojećim zakupcem. Postoji mogućnost produžetka saradnje sa postojećim zakupcima , što budućem vlasniku omogućava kontinuitet prihoda od izdavanja. &nbsp; Dodatna prednost je mogućnost kupovine garažnog mesta na -1 nivou koje se nalazi odmah pored lifta i ulaza u garažu , po ceni od 32.000 EUR , što predstavlja praktično rešenje za parkiranje i dodatno povećava funkcionalnost nekretnine. &nbsp; ZepTerra je savremeni stambeni kompleks na atraktivnoj gradskoj lokaciji, pogodan kako za stanovanje, tako i za investiranje. Zahvaljujući postojećoj poslovnoj nameni i mogućnosti nastavka saradnje sa zakupcima, stan predstavlja zanimljivu opciju za kupce koji traže nekretninu sa investicionim potencijalom. &nbsp; &nbsp; Kredium je prepoznat kao Platinum &amp; Gold Agency - najbolji partner Beo",
-      "zgrada": "Zepterra",
-      "struktura": "2.0",
-      "cena": 273000.0,
-      "m2": 54.0,
-      "cena_m2": 5056,
-      "agencija": "Kredium",
-      "izvor": "halo"
-    },
-    {
       "id": "3c98879881cb",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/wellportpenthauspetosobaninvestitor/5425648051315?kid=3",
       "naslov": "Wellport/Penthaus/Petosoban/Investitor",
@@ -583,19 +584,6 @@
       "m2": 184.32,
       "cena_m2": 3368,
       "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "a8d6610676d3",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel-prelep-lux-stan/5425647826726?kid=3",
-      "naslov": "New Minel-prelep lux stan",
-      "opis": "U okviru New Minel kompleksa, prodaje se nov, namešten, luksuzno opremljen, dvosoban stan. Stan je dizajniran sa posebnim akcentom na kvalitet, funkcionalnost i estetiku. Podovi su od hrastovog masiv parketa, dok su kupatilo, kuhinja i terasa obloženi italijanskom keramikom renomiranih brendova, Ariostea i Marazzi. Kompletan prostor opremljen je Smart home sistemom, koji omogućava maksimalnu kontrolu i komfor savremenog načina života. Za adekvatnu temperaturu tokom cele godine zadužene su Daikin klime, dok aluminijumska Schüco prozori i vrata sa troslojnim staklom obezbeđuje vrhunsku toplotnu i zvučnu izolaciju. Ambijent dodatno oplemenjuje SLV nemačka rasveta, dok su kupatilo i kuhinja upotpunjeni Hansgrohe sanitarijom. Nameštaj je pažljivo biran i izrađen potpuno po meri - ugradni plakari od furniranog medijapana, skrivena (tapet) vrata od poda do plafona, kuhinja rađena od premium REHAU pločastih materijala, uz dodatak italijanskog nameštaja. Stan je opremljen Bosch tehnikom serije 6, što garantuje pouzdanost i vrhunske performanse. Stan je jugoistočno orijentisan i prodaje se kompletno opremljen. Pored toga, stan je opremljen mrežnim sistemima i instalacijama, te je lako prilag",
-      "zgrada": "New Minel",
-      "struktura": "2.0",
-      "cena": 275000.0,
-      "m2": 57.0,
-      "cena_m2": 4825,
-      "agencija": "Benefit",
       "izvor": "halo"
     },
     {
@@ -625,19 +613,6 @@
       "izvor": "halo"
     },
     {
-      "id": "cd31653cffb1",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/penthouse-126-m-soul-64-novi-beograd/5425647526269?kid=3",
-      "naslov": "Penthouse 126 m² | Soul 64 | Novi Beograd",
-      "opis": "Ekskluzivan penthouse od 126 m² u jednom od najprestižnijih stambenih kompleksa na Novom Beogradu – SOUL 64. Vrhunska arhitektura, izuzetna završna obrada, prostran i funkcionalan raspored, obilje prirodnog svetla i terasa koja pruža pravi osećaj luksuza. Kompleks nudi visok nivo privatnosti, pažljivo uređeno zeleno okruženje, vrhunske sadržaje i lokaciju koja uspešno spaja mir i komfor sa svim prednostima urbanog života. Penthouseu pripada garažno mesto, koje nije uračunato u cenu nekretnine i dostupno je uz dodatnu kupovinu. Nekretnina za one koji traže vrhunski kvalitet, ekskluzivnost i život bez kompromisa.",
-      "zgrada": "Soul 64",
-      "struktura": "4.0",
-      "cena": 620000.0,
-      "m2": 126.0,
-      "cena_m2": 4921,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "47aabe880f98",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-sakura/5425645303503?kid=3",
       "naslov": "Novi Beograd, Sakura",
@@ -648,6 +623,19 @@
       "m2": 99.0,
       "cena_m2": 4141,
       "agencija": "BELIGRAD",
+      "izvor": "halo"
+    },
+    {
+      "id": "cd31653cffb1",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/penthouse-126-m-soul-64-novi-beograd/5425647526269?kid=3",
+      "naslov": "Penthouse 126 m² | Soul 64 | Novi Beograd",
+      "opis": "Ekskluzivan penthouse od 126 m² u jednom od najprestižnijih stambenih kompleksa na Novom Beogradu – SOUL 64. Vrhunska arhitektura, izuzetna završna obrada, prostran i funkcionalan raspored, obilje prirodnog svetla i terasa koja pruža pravi osećaj luksuza. Kompleks nudi visok nivo privatnosti, pažljivo uređeno zeleno okruženje, vrhunske sadržaje i lokaciju koja uspešno spaja mir i komfor sa svim prednostima urbanog života. Penthouseu pripada garažno mesto, koje nije uračunato u cenu nekretnine i dostupno je uz dodatnu kupovinu. Nekretnina za one koji traže vrhunski kvalitet, ekskluzivnost i život bez kompromisa.",
+      "zgrada": "Soul 64",
+      "struktura": "4.0",
+      "cena": 620000.0,
+      "m2": 126.0,
+      "cena_m2": 4921,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -742,16 +730,16 @@
       "izvor": "halo"
     },
     {
-      "id": "12e1c497173d",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzno-opremljen-stan-u-a-bloku---retko-u-p/5425647580273?kid=3",
-      "naslov": "Luksuzno opremljen stan u A bloku - Retko u ponudi",
-      "opis": "A blok, 54 m², kompletno namešten i odlično organizovan stan, spreman za useljenje bez dodatnih ulaganja. Sastoji se od prostranog dnevnog boravka sa kuhinjom i trpezarijom, odvojene spavaće sobe, ulaznog hodnika sa dosta prostora za odlaganje i terase. Stan je svetao, funkcionalan i opremljen nameštajem rađenim po meri, sa obiljem ugradnih elemenata i pažljivo osmišljenom rasvetom. Prodaje se sa nameštajem i opremom.",
-      "zgrada": "A Blok",
-      "struktura": "2.0",
-      "cena": 295000.0,
-      "m2": 54.0,
-      "cena_m2": 5463,
-      "agencija": "BebaRealEstate",
+      "id": "2501651f3bf5",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-nov-prazan-useljiv-3-0-stan/5425647997223?kid=3",
+      "naslov": "Airport Garden, nov, prazan, useljiv, 3.0 stan",
+      "opis": "Na prodaju je luksuzan, potpuno nov i odmah useljiv trosoban stan površine 84 m², smešten na prestižnoj lokaciji u modernom stambeno-poslovnom kompleksu „Airport Garden“, u Ulici Đorđa Stanojevića na Novom Beogradu. Ova ekskluzivna nekretnina odlikuje se vrhunskim kvalitetom gradnje, savremenim materijalima najviše klase i izuzetno funkcionalnim rasporedom prostorija koji pruža maksimalan komfor za savremen porodični život. Stan je izuzetno svetao zahvaljujući velikim staklenim površinama koje prostoru daju dodatnu prozračnost i toplinu tokom celog dana. Prodaje se potpuno nov, neuseljavan i prazan, što budućim vlasnicima ostavlja savršenu priliku da enterijer opreme i dizajniraju u potpunosti prema sopstvenom ukusu i stilu. Sama mikrolokacija u kompleksu „Airport Garden“ i Ulici Đorđa Stanojevića predstavlja jedan od najatraktivnijih delova Novog Beograda, smešten u neposrednoj blizini poslovnog parka Airport City, tržnog centra Delta City i luksuznih kondominijuma. Ovaj moderni kompleks nudi vrhunski životni standard sa uređenim zelenim površinama, igralištima za decu, kontrolisanim pristupom i brojnim pratećim sadržajima u samom prizemlju zgrada, kao što su marketi, kafići, rest",
+      "zgrada": "Airport Garden",
+      "struktura": "3.0",
+      "cena": 299900.0,
+      "m2": 84.0,
+      "cena_m2": 3570,
+      "agencija": "city-hedonia-agencija-za-nekretnine",
       "izvor": "halo"
     },
     {
@@ -765,6 +753,19 @@
       "m2": 30.5,
       "cena_m2": 5570,
       "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "12e1c497173d",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzno-opremljen-stan-u-a-bloku---retko-u-p/5425647580273?kid=3",
+      "naslov": "Luksuzno opremljen stan u A bloku - Retko u ponudi",
+      "opis": "A blok, 54 m², kompletno namešten i odlično organizovan stan, spreman za useljenje bez dodatnih ulaganja. Sastoji se od prostranog dnevnog boravka sa kuhinjom i trpezarijom, odvojene spavaće sobe, ulaznog hodnika sa dosta prostora za odlaganje i terase. Stan je svetao, funkcionalan i opremljen nameštajem rađenim po meri, sa obiljem ugradnih elemenata i pažljivo osmišljenom rasvetom. Prodaje se sa nameštajem i opremom.",
+      "zgrada": "A Blok",
+      "struktura": "2.0",
+      "cena": 295000.0,
+      "m2": 54.0,
+      "cena_m2": 5463,
+      "agencija": "BebaRealEstate",
       "izvor": "halo"
     },
     {
@@ -794,6 +795,45 @@
       "izvor": "halo"
     },
     {
+      "id": "037f81b7874a",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-3-0-stan-dva-garazna-mesta-kompleks-zepte/5425647756645?kid=1",
+      "naslov": "Lux 3.0 stan, dva garažna mesta, kompleks ZepTerra",
+      "opis": "- Uknjižen 1/1 - Čista i uredna dokumentacija - Novogradnja ,zgrada iz 2023 god - Odmah useljivo - Prodaje se polunamešten ( klima ,kuhinja sa svim elementima i uredjajima ostaje i ugradjen plakar) - Dva kupatila - Ostava - Izlaz na terasu iz svih prostorija . - Okrenut ka dvorištu - Bez buke i saobraćaja - Južna orijentacija stana - Svetao i sunčan - Maksimalno iskorišćena kvadratura - Odličana termo i zvučna izolacija. . - Dva garažna mesta ( jedno pored drugog) - 30000 e po jednom garažnom mestu . - ZepTerra kompleks -24/7 bezbednost kompleksa . - Izuzetna lokacija - Odlična povezanost sa svim delovima grada - Blizina autoputa - Agencijska nadoknada iznosi 2%.",
+      "zgrada": "Zepterra",
+      "struktura": "3.0",
+      "cena": 470400.0,
+      "m2": 112.0,
+      "cena_m2": 4200,
+      "agencija": "ARTOPOLIS369",
+      "izvor": "halo"
+    },
+    {
+      "id": "0df51a0c0ba9",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-lux-izuzetan-stan/5425647546574?kid=1",
+      "naslov": "A blok-Lux-izuzetan stan",
+      "opis": "A blok-Lux novogradnja 2.0, 53m2, 1/7, CG kalorimetri, interfon, klima, KATV, internet prostorije: hodnik, kupatilo, open space dnevni boravak sa kuhinjom i trpezarijom, spavaća soba, terasa sa lepim pogledom na unutrašnjost kompleksa i dvorište sa zelenim površinama Izuzetan, luksuzan stan u stambenom objektu na jednoj od najekskluzivnijih lokacija na Novom Beogradu. U stanu su korišćeni visoko kvalitetni materijali i produkti proizvedeni od strane renomiranih italijanskih proizvođača: alu-drvo stolarija sa troslojnim niskoemisionin termopan staklima, keramika i sanitarije, višeslojni hrastov parket, sigurnosna protivprovalna blindirana vrata. Unutrašnja vrata su od medijapana sa magnetnim bravama, prozori sa aluminijumskim roletnama na elektromonitorni pogon. Stan se prodaje kompletno namešten. Imajući u vidu fantastičnu lokaciju i spratnost, ova nekretnina je pogodna kako za stanovanje tako i za različite poslovne namene. Pored stana postoji i mogućnost kupovine garažnog mesta na čvrstoj podlozi sa dvosmernim kolskim rampama dimenzija 5mx2,4m po ceni d 35.000 eur-a. Stambena zgrada stara je 10 godina, veoma očuvana i održavana, izgleda kao da je tek useljena i predstavlja stambe",
+      "zgrada": "A Blok",
+      "struktura": "2.0",
+      "cena": 339000.0,
+      "m2": 53.0,
+      "cena_m2": 6396,
+      "agencija": "gligoricnekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "236352dcf9ba",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel-lux-kompletno-namesten/5425647898401?kid=1",
+      "naslov": "New Minel, lux, kompletno namešten",
+      "opis": "Na prodaju lux opremljena garsonjera u prestižnom stambeno poslovnom kompleksu New Minel na Novom Beogradu. Stan je izuzetno svetao i opremljen modernim nameštajem i tehnikom vrhunskog kvaliteta. Zahvaljujući svojoj izuzetnoj poziciji na Novom Beogradu i blizini velikih biznis parkova ova nekretnina predstavlja savršenu investiciju koja donosi siguran, stabilan i visok mesečni prinos od rentiranja. Centralno grejanje sa kalorimetrima. Mogućnost kupovine garažnog mesta. U procesu dobijanja upotrebne dozvole. Odmah useljiv. Agencijska provizija za kupca 2%. Broj agencije u Registru posrednika 298. Mapa je informativnog karaktera, ne prikazuje tačnu lokaciju nekretnine.",
+      "zgrada": "New Minel",
+      "struktura": "garsonjera",
+      "cena": 154900.0,
+      "m2": 26.0,
+      "cena_m2": 5958,
+      "agencija": null,
+      "izvor": "halo"
+    },
+    {
       "id": "341977ac500f",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzan-penthouse-125m2---west-65-id15868/5425647474537?kid=1",
       "naslov": "Luksuzan Penthouse 125m2 - West 65 ID#15868",
@@ -817,19 +857,6 @@
       "m2": 69.9,
       "cena_m2": 4000,
       "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "2501651f3bf5",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-nov-prazan-useljiv-3-0-stan/5425647997223?kid=3",
-      "naslov": "Airport Garden, nov, prazan, useljiv, 3.0 stan",
-      "opis": "Na prodaju je luksuzan, potpuno nov i odmah useljiv trosoban stan površine 84 m², smešten na prestižnoj lokaciji u modernom stambeno-poslovnom kompleksu „Airport Garden“, u Ulici Đorđa Stanojevića na Novom Beogradu. Ova ekskluzivna nekretnina odlikuje se vrhunskim kvalitetom gradnje, savremenim materijalima najviše klase i izuzetno funkcionalnim rasporedom prostorija koji pruža maksimalan komfor za savremen porodični život. Stan je izuzetno svetao zahvaljujući velikim staklenim površinama koje prostoru daju dodatnu prozračnost i toplinu tokom celog dana. Prodaje se potpuno nov, neuseljavan i prazan, što budućim vlasnicima ostavlja savršenu priliku da enterijer opreme i dizajniraju u potpunosti prema sopstvenom ukusu i stilu. Sama mikrolokacija u kompleksu „Airport Garden“ i Ulici Đorđa Stanojevića predstavlja jedan od najatraktivnijih delova Novog Beograda, smešten u neposrednoj blizini poslovnog parka Airport City, tržnog centra Delta City i luksuznih kondominijuma. Ovaj moderni kompleks nudi vrhunski životni standard sa uređenim zelenim površinama, igralištima za decu, kontrolisanim pristupom i brojnim pratećim sadržajima u samom prizemlju zgrada, kao što su marketi, kafići, rest",
-      "zgrada": "Airport Garden",
-      "struktura": "3.0",
-      "cena": 299900.0,
-      "m2": 84.0,
-      "cena_m2": 3570,
-      "agencija": "city-hedonia-agencija-za-nekretnine",
       "izvor": "halo"
     },
     {
@@ -924,19 +951,6 @@
       "izvor": "halo"
     },
     {
-      "id": "2fc48696f030",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul64velika-terasa3-0/5425647629706?kid=1",
-      "naslov": "Soul64/Velika terasa/3.0",
-      "opis": "U ponudi je prostran i funkcionalno organizovan trosoban stan u okviru ekskluzivnog kompleksa Soul 64. Stan ukupne površine 73,46 m², sa terasom od 5,82 m², odlikuje se pažljivo osmišljenim rasporedom i prijatnim ambijentom. Stan se sastoji od dnevnog boravka sa trpezarijom i kuhinjom, dve spavaće sobe, dva kupatila i terase. Jedna od spavaćih soba poseduje privatno kupatilo, pružajući dodatni komfor i privatnost. Posebna prednost stana je velika terasa – bašta površine 99,10 m², koja predstavlja idealan prostor za odmor, druženje i uživanje na otvorenom. Soul 64 je moderan stambeni kompleks koji pruža savremen koncept stanovanja, uz kvalitetnu arhitekturu, uređeno okruženje i sadržaje namenjene udobnom svakodnevnom životu. Postoji mogućnost kupovine garažnog mesta uz stan, uz doplatu. Agencijska provizija: 2.00 % Opis provizije: + PDV Broj u Registru posrednika: 1203",
-      "zgrada": "Soul 64",
-      "struktura": "3.0",
-      "cena": 425000.0,
-      "m2": 73.4,
-      "cena_m2": 5790,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "d43be93b0fa7",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/petosoban-luksuzan-stan-u-wellportu-165m2/5425646085276?kid=1",
       "naslov": "Petosoban luksuzan stan u Wellportu, 165m2",
@@ -947,6 +961,19 @@
       "m2": 165.0,
       "cena_m2": 4788,
       "agencija": "divis-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "2fc48696f030",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul64velika-terasa3-0/5425647629706?kid=1",
+      "naslov": "Soul64/Velika terasa/3.0",
+      "opis": "U ponudi je prostran i funkcionalno organizovan trosoban stan u okviru ekskluzivnog kompleksa Soul 64. Stan ukupne površine 73,46 m², sa terasom od 5,82 m², odlikuje se pažljivo osmišljenim rasporedom i prijatnim ambijentom. Stan se sastoji od dnevnog boravka sa trpezarijom i kuhinjom, dve spavaće sobe, dva kupatila i terase. Jedna od spavaćih soba poseduje privatno kupatilo, pružajući dodatni komfor i privatnost. Posebna prednost stana je velika terasa – bašta površine 99,10 m², koja predstavlja idealan prostor za odmor, druženje i uživanje na otvorenom. Soul 64 je moderan stambeni kompleks koji pruža savremen koncept stanovanja, uz kvalitetnu arhitekturu, uređeno okruženje i sadržaje namenjene udobnom svakodnevnom životu. Postoji mogućnost kupovine garažnog mesta uz stan, uz doplatu. Agencijska provizija: 2.00 % Opis provizije: + PDV Broj u Registru posrednika: 1203",
+      "zgrada": "Soul 64",
+      "struktura": "3.0",
+      "cena": 425000.0,
+      "m2": 73.4,
+      "cena_m2": 5790,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -1015,19 +1042,6 @@
       "izvor": "halo"
     },
     {
-      "id": "2dd55665f511",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-airport-garden-novi-beograd/5425646890592?kid=1",
-      "naslov": "Dvosoban stan, Airport Garden, Novi Beograd",
-      "opis": "Dvosoban stan, Airport Garden, Novi Beograd U novom i modernom kompleksu Airport Garden prodaje se komforan dvosoban stan od 58m2 na petom spratu – odličan izbor za savremen način života ili kao sigurna investicija. Stan se nalazi u kvalitetnoj novogradnji, sa modernim instalacijama i visokim standardom gradnje, a useljenje je planirano za april 2026. godine. Raspored: open space dnevna soba sa kuhinjom, spavaća soba do koje vodi zaseban hodnik i moderno kupatilo sa kvalitetnom keramikom. Grejanje je na toplotne pumpe, a stan poseduje i centralnu klimu, što obezbeđuje visok nivo komfora tokom cele godine. Uz stan se prodaje i garažno mesto u okviru kompleksa. Pozovite za više informacija. A comfortable two-bedroom apartment of 58 m² is for sale on the 5th floor in the new and modern Airport Garden complex – an excellent choice for modern living or as a secure investment. The apartment is located in a high-quality new building with modern installations and a high construction standard. Move-in is planned for April 2026. Layout: Open-space living room with kitchen, a bedroom accessed through a separate hallway, and a modern bathroom with high-quality ceramics. Heating is provided by ",
-      "zgrada": "Airport Garden",
-      "struktura": "2.0",
-      "cena": 249000.0,
-      "m2": 58.0,
-      "cena_m2": 4293,
-      "agencija": "etagi3",
-      "izvor": "halo"
-    },
-    {
       "id": "c38f3ac2cadd",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-tower-luksuzan-3-0-stan-95m-garaza/5425647077944?kid=1",
       "naslov": "West 65 Tower – Luksuzan 3.0 stan 95m² + garaža",
@@ -1037,6 +1051,19 @@
       "cena": 530000.0,
       "m2": 95.0,
       "cena_m2": 5579,
+      "agencija": "etagi3",
+      "izvor": "halo"
+    },
+    {
+      "id": "2dd55665f511",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/dvosoban-stan-airport-garden-novi-beograd/5425646890592?kid=1",
+      "naslov": "Dvosoban stan, Airport Garden, Novi Beograd",
+      "opis": "Dvosoban stan, Airport Garden, Novi Beograd U novom i modernom kompleksu Airport Garden prodaje se komforan dvosoban stan od 58m2 na petom spratu – odličan izbor za savremen način života ili kao sigurna investicija. Stan se nalazi u kvalitetnoj novogradnji, sa modernim instalacijama i visokim standardom gradnje, a useljenje je planirano za april 2026. godine. Raspored: open space dnevna soba sa kuhinjom, spavaća soba do koje vodi zaseban hodnik i moderno kupatilo sa kvalitetnom keramikom. Grejanje je na toplotne pumpe, a stan poseduje i centralnu klimu, što obezbeđuje visok nivo komfora tokom cele godine. Uz stan se prodaje i garažno mesto u okviru kompleksa. Pozovite za više informacija. A comfortable two-bedroom apartment of 58 m² is for sale on the 5th floor in the new and modern Airport Garden complex – an excellent choice for modern living or as a secure investment. The apartment is located in a high-quality new building with modern installations and a high construction standard. Move-in is planned for April 2026. Layout: Open-space living room with kitchen, a bedroom accessed through a separate hallway, and a modern bathroom with high-quality ceramics. Heating is provided by ",
+      "zgrada": "Airport Garden",
+      "struktura": "2.0",
+      "cena": 249000.0,
+      "m2": 58.0,
+      "cena_m2": 4293,
       "agencija": "etagi3",
       "izvor": "halo"
     },
@@ -1132,19 +1159,6 @@
       "izvor": "halo"
     },
     {
-      "id": "ca59a0450e0d",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/zepterra-05-west-65-terasa-garaza/5425647716043?kid=1",
-      "naslov": "ZepTerra 05 | West 65 | Terasa | Garaža",
-      "opis": "Prodaje se stan površine 112 m² u modernom stambenom kompleksu ZepTerra , smešten na 8. spratu . Prostran enterijer, velika terasa i kvalitetna oprema čine ovu nekretninu odličnim izborom za kupce koji traže komforan savremeni dom. &nbsp; Centralni deo stana čini prostrana dnevna soba , povezana sa nameštenom kuhinjom , dok spavaći deo obuhvata 2 odvojene spavaće sobe . Stan poseduje i 2 kupatila , što doprinosi funkcionalnosti i komforu svakodnevnog života. &nbsp; Posebno se izdvaja velika terasa , kojoj se može pristupiti iz svake sobe , čime je unutrašnji prostor dodatno povezan sa eksterijerom i omogućeno prijatno korišćenje terase iz različitih delova stana. &nbsp; Stan je opremljen vrhunskom stolarijom , a kvalitet završne obrade i pažljivo organizovan raspored dodatno doprinose prijatnom i savremenom ambijentu. &nbsp; Uz stan se prodaju i 2 garažna mesta , po ceni od 30.000 € po garažnom mestu , što predstavlja značajnu pogodnost i obezbeđuje praktično parkiranje u okviru kompleksa. &nbsp; Zahvaljujući površini od 112 m² , velikoj terasi, dve spavaće sobe i mogućnosti kupovine dva garažna mesta, ova nekretnina u kompleksu ZepTerra predstavlja odličan izbor za kupce koji traž",
-      "zgrada": "Zepterra",
-      "struktura": "3.0",
-      "cena": 470400.0,
-      "m2": 112.0,
-      "cena_m2": 4200,
-      "agencija": "Kredium",
-      "izvor": "halo"
-    },
-    {
       "id": "2f6e6985688e",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/lastavice-05-novoizgradjen-kompleks-polunames/5425647561017?kid=1",
       "naslov": "Lastavice 05 | Novoizgrađen kompleks | Polunamešte",
@@ -1210,19 +1224,6 @@
       "izvor": "halo"
     },
     {
-      "id": "1687563b4899",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzno-opremljen-3-0-82m2-lastavica/5425645492773?kid=1",
-      "naslov": "Luksuzno opremljen, 3.0, 82m2, Lastavica",
-      "opis": "Komforan trosoban stan, površine 82m2, luksuzno je opremljen (uloženo 40.000 eur u opremanje stana). Nalazi se na četvrtom spratu osmospratne novoizgrađene zgrade u kompleksu \"Lastavica\". Visoki kvalitet korišćenih materijala za izgradnju obezbeđuju \"B\" kategoriju energetske efikasnosti. Centralno grejanje i topla voda po potrošnji, aluminijumska stolarija \"RAL\" ugradnje, granitna italijanska keramika, multi split inverter klima sa unutrašnjom jedinicom u svakoj sobi. Zgrada ima 24/7 fizičko obezbeđenje. Jugoistočna orijentacija stanu pruža prijatnu osvetljenost i toplinu. Mogućnost kupovine garažnog mesta u zgradi. Agencijska provizija 2%",
-      "zgrada": "Lastavica",
-      "struktura": "3.0",
-      "cena": 379000.0,
-      "m2": 82.0,
-      "cena_m2": 4622,
-      "agencija": "DomInvestnekretnine",
-      "izvor": "halo"
-    },
-    {
       "id": "ab2ca08b5ef0",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/bel-mondo-3-0-stan-odmah-dostupan/5425647438891?kid=1",
       "naslov": "Bel Mondo 3.0 stan odmah dostupan",
@@ -1236,16 +1237,16 @@
       "izvor": "halo"
     },
     {
-      "id": "db996d9481f8",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-luksuzan-penthouse-134-m/5425647853910?kid=1",
-      "naslov": "Airport Garden | Luksuzan penthouse, 134 m²",
-      "opis": "Ekskluzivan, kompletno opremljen penthouse površine 134 m², smešten na 12. spratu prestižnog stambenog kompleksa Airport Garden, iza kompleksa Soul i preko puta Rode. Stan se nalazi na poslednjem spratu zgrade i pruža visok nivo privatnosti, obilje prirodne svetlosti i otvoren pogled koji se ne može zakloniti. Prostor odlikuju plafoni visine 3 m, veliki portali od poda do plafona i funkcionalan raspored koji dodatno naglašava osećaj prostranosti. Stan je pažljivo uređen i kompletno opremljen, sa modernom kuhinjom, garniturom u dnevnom boravku, opremljenom spavaćom sobom i ugradnim plakarima u hodniku i spavaćoj sobi. Posebna pažnja posvećena je kvalitetu materijala i završnoj obradi. Stan poseduje italijansku keramiku, vrhunsku sanitariju, kao i Grohe slavine i tuševe u elegantnoj zlatnoj završnoj obradi. Kompleks Airport Garden nalazi se na atraktivnoj lokaciji na Novom Beogradu, u neposrednoj blizini kompleksa Soul i budućih sadržaja za kupovinu, ugostiteljstvo i opuštanje. Zgrada je useljiva i poseduje četiri lifta, a postoji i mogućnost kupovine garažnog mesta po posebnoj, povlašćenoj ceni. Stan predstavlja odličan izbor za one koji traže prostran i luksuzno opremljen dom, uz v",
-      "zgrada": "Airport Garden",
-      "struktura": "4.0",
-      "cena": 549990.0,
-      "m2": 134.0,
-      "cena_m2": 4104,
-      "agencija": "Exporealestate",
+      "id": "1687563b4899",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/luksuzno-opremljen-3-0-82m2-lastavica/5425645492773?kid=1",
+      "naslov": "Luksuzno opremljen, 3.0, 82m2, Lastavica",
+      "opis": "Komforan trosoban stan, površine 82m2, luksuzno je opremljen (uloženo 40.000 eur u opremanje stana). Nalazi se na četvrtom spratu osmospratne novoizgrađene zgrade u kompleksu \"Lastavica\". Visoki kvalitet korišćenih materijala za izgradnju obezbeđuju \"B\" kategoriju energetske efikasnosti. Centralno grejanje i topla voda po potrošnji, aluminijumska stolarija \"RAL\" ugradnje, granitna italijanska keramika, multi split inverter klima sa unutrašnjom jedinicom u svakoj sobi. Zgrada ima 24/7 fizičko obezbeđenje. Jugoistočna orijentacija stanu pruža prijatnu osvetljenost i toplinu. Mogućnost kupovine garažnog mesta u zgradi. Agencijska provizija 2%",
+      "zgrada": "Lastavica",
+      "struktura": "3.0",
+      "cena": 379000.0,
+      "m2": 82.0,
+      "cena_m2": 4622,
+      "agencija": "DomInvestnekretnine",
       "izvor": "halo"
     },
     {
@@ -1259,6 +1260,19 @@
       "m2": 90.45,
       "cena_m2": 4964,
       "agencija": "domigor",
+      "izvor": "halo"
+    },
+    {
+      "id": "db996d9481f8",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-luksuzan-penthouse-134-m/5425647853910?kid=1",
+      "naslov": "Airport Garden | Luksuzan penthouse, 134 m²",
+      "opis": "Ekskluzivan, kompletno opremljen penthouse površine 134 m², smešten na 12. spratu prestižnog stambenog kompleksa Airport Garden, iza kompleksa Soul i preko puta Rode. Stan se nalazi na poslednjem spratu zgrade i pruža visok nivo privatnosti, obilje prirodne svetlosti i otvoren pogled koji se ne može zakloniti. Prostor odlikuju plafoni visine 3 m, veliki portali od poda do plafona i funkcionalan raspored koji dodatno naglašava osećaj prostranosti. Stan je pažljivo uređen i kompletno opremljen, sa modernom kuhinjom, garniturom u dnevnom boravku, opremljenom spavaćom sobom i ugradnim plakarima u hodniku i spavaćoj sobi. Posebna pažnja posvećena je kvalitetu materijala i završnoj obradi. Stan poseduje italijansku keramiku, vrhunsku sanitariju, kao i Grohe slavine i tuševe u elegantnoj zlatnoj završnoj obradi. Kompleks Airport Garden nalazi se na atraktivnoj lokaciji na Novom Beogradu, u neposrednoj blizini kompleksa Soul i budućih sadržaja za kupovinu, ugostiteljstvo i opuštanje. Zgrada je useljiva i poseduje četiri lifta, a postoji i mogućnost kupovine garažnog mesta po posebnoj, povlašćenoj ceni. Stan predstavlja odličan izbor za one koji traže prostran i luksuzno opremljen dom, uz v",
+      "zgrada": "Airport Garden",
+      "struktura": "4.0",
+      "cena": 549990.0,
+      "m2": 134.0,
+      "cena_m2": 4104,
+      "agencija": "Exporealestate",
       "izvor": "halo"
     },
     {
@@ -1288,19 +1302,6 @@
       "izvor": "halo"
     },
     {
-      "id": "95b22f53b6d0",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-tower-nov-luksuzan-petosoban-stan/5425642711886?kid=1",
-      "naslov": "West Tower, nov, luksuzan petosoban stan",
-      "opis": "West 65 Tower je najmlađi član stambeno - poslovnog kompleksa West 65, popularnog &ldquo;ostrva&rdquo; na Novom Beogradu. Prelep, čvrst, moderan, visok sa neograničenim panoramskim pogledom, vrhunskom arhitekturom na 40 bezbednih spratova, neodoljivim osećajem slobode. Koncept kompleksaWest 65, naročito Towera-a, jeste da, osim kvaliteta življenja, pravilnim investiranjem dobijete - vreme. Da budete bliže svom radnom mestu, &scaron;koli, vrtiću, da vas čeka parking mesto, a onda bezbedan i udoban dom u kome uživate sa svojom porodicom. Namenjen je vama koji hoćete da investirate u svoju budućnost i obezbedite način života u skladu sa najmodernijim zahtevima, a istovremeno sačuvate mir, sigurnost, udobnost. Život u Tower-u je bezbedan sa atmosferom prestižnog hotela, a ulazak isključivo stanari sa karticom. Na raspolaganju su SPA centar, (bazen dug 20m sa termalnom vodom, Jacuzzi, tursko kupatilo, sauna, gym), kozmetički i frizerski salon, bioskop kao i direktan pristup iz Tower-a u mall. Na vama je samo da uživate u luksuzu savremenog stanovanja i spektakularnoj panorami velegrada. West Tower je izrastao u simbol Novog Beograda. Stan je po strukturi petosoban i sastoji se od dnevno",
-      "zgrada": "West 65 Kula",
-      "struktura": "5.0",
-      "cena": 990000.0,
-      "m2": 161.0,
-      "cena_m2": 6149,
-      "agencija": "city-hedonia-agencija-za-nekretnine",
-      "izvor": "halo"
-    },
-    {
       "id": "a258d4140cd5",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/nov-useljiv-savada-3/5425647849659?kid=1",
       "naslov": "Nov, useljiv, Savada 3",
@@ -1314,16 +1315,16 @@
       "izvor": "halo"
     },
     {
-      "id": "c890205de7b0",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-lux-4-0-stan-125m2-id2219/5425647257676?kid=1",
-      "naslov": "West 65, Lux 4.0 stan, 125m2 ID#2219",
-      "opis": "Luksuzan 4.0 stan u Zepterra – odmah pored West 65. Prodaje se ekskluzivan četvorosoban stan u prestižnom kompleksu Zepterra, na jednoj od najtraženijih lokacija u Novom Beogradu, u neposrednoj blizini West 65. Kompleks se nalazi u srcu Bloka 65, sa odličnom saobraćajnom povezanošću i kompletnim sadržajima za moderan način života. Stan se nalazi na 9. spratu i prostire se na 125 m². Odlikuje ga funkcionalan raspored, obilje prirodne svetlosti i visok nivo komfora. Karakteristike stana: 4.0 stan Površina: 125 m² sprat Dva mokra čvora Prostrana terasa Garažno mesto Odlična lokacija, nadomak poslovnih centara, restorana, kafića i tržnog centra Ova nekretnina predstavlja idealan izbor za porodice i sve koji žele vrhunski kvalitet života na jednoj od najatraktivnijih lokacija u Beogradu. Vise informacija na 060 5005265 Marko Pronalaženje adekvatne nekretnine za vas, pomoć u pregovorima, provera dokumentacije,izrada ugovora/predugovora o kupoprodaji, bezbedno vođenje celokupnog kupoprodajnog procesa i papirologije Agencijska provizija 2%",
-      "zgrada": "West 65",
-      "struktura": "4.0",
-      "cena": 469000.0,
-      "m2": 123.0,
-      "cena_m2": 3813,
-      "agencija": "nekretninegavrilovic",
+      "id": "95b22f53b6d0",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-tower-nov-luksuzan-petosoban-stan/5425642711886?kid=1",
+      "naslov": "West Tower, nov, luksuzan petosoban stan",
+      "opis": "West 65 Tower je najmlađi član stambeno - poslovnog kompleksa West 65, popularnog &ldquo;ostrva&rdquo; na Novom Beogradu. Prelep, čvrst, moderan, visok sa neograničenim panoramskim pogledom, vrhunskom arhitekturom na 40 bezbednih spratova, neodoljivim osećajem slobode. Koncept kompleksaWest 65, naročito Towera-a, jeste da, osim kvaliteta življenja, pravilnim investiranjem dobijete - vreme. Da budete bliže svom radnom mestu, &scaron;koli, vrtiću, da vas čeka parking mesto, a onda bezbedan i udoban dom u kome uživate sa svojom porodicom. Namenjen je vama koji hoćete da investirate u svoju budućnost i obezbedite način života u skladu sa najmodernijim zahtevima, a istovremeno sačuvate mir, sigurnost, udobnost. Život u Tower-u je bezbedan sa atmosferom prestižnog hotela, a ulazak isključivo stanari sa karticom. Na raspolaganju su SPA centar, (bazen dug 20m sa termalnom vodom, Jacuzzi, tursko kupatilo, sauna, gym), kozmetički i frizerski salon, bioskop kao i direktan pristup iz Tower-a u mall. Na vama je samo da uživate u luksuzu savremenog stanovanja i spektakularnoj panorami velegrada. West Tower je izrastao u simbol Novog Beograda. Stan je po strukturi petosoban i sastoji se od dnevno",
+      "zgrada": "West 65 Kula",
+      "struktura": "5.0",
+      "cena": 990000.0,
+      "m2": 161.0,
+      "cena_m2": 6149,
+      "agencija": "city-hedonia-agencija-za-nekretnine",
       "izvor": "halo"
     },
     {
@@ -1337,6 +1338,19 @@
       "m2": 83.0,
       "cena_m2": 4699,
       "agencija": "Beostil_nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "c890205de7b0",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-lux-4-0-stan-125m2-id2219/5425647257676?kid=1",
+      "naslov": "West 65, Lux 4.0 stan, 125m2 ID#2219",
+      "opis": "Luksuzan 4.0 stan u Zepterra – odmah pored West 65. Prodaje se ekskluzivan četvorosoban stan u prestižnom kompleksu Zepterra, na jednoj od najtraženijih lokacija u Novom Beogradu, u neposrednoj blizini West 65. Kompleks se nalazi u srcu Bloka 65, sa odličnom saobraćajnom povezanošću i kompletnim sadržajima za moderan način života. Stan se nalazi na 9. spratu i prostire se na 125 m². Odlikuje ga funkcionalan raspored, obilje prirodne svetlosti i visok nivo komfora. Karakteristike stana: 4.0 stan Površina: 125 m² sprat Dva mokra čvora Prostrana terasa Garažno mesto Odlična lokacija, nadomak poslovnih centara, restorana, kafića i tržnog centra Ova nekretnina predstavlja idealan izbor za porodice i sve koji žele vrhunski kvalitet života na jednoj od najatraktivnijih lokacija u Beogradu. Vise informacija na 060 5005265 Marko Pronalaženje adekvatne nekretnine za vas, pomoć u pregovorima, provera dokumentacije,izrada ugovora/predugovora o kupoprodaji, bezbedno vođenje celokupnog kupoprodajnog procesa i papirologije Agencijska provizija 2%",
+      "zgrada": "West 65",
+      "struktura": "4.0",
+      "cena": 469000.0,
+      "m2": 123.0,
+      "cena_m2": 3813,
+      "agencija": "nekretninegavrilovic",
       "izvor": "halo"
     },
     {
@@ -1366,19 +1380,6 @@
       "izvor": "halo"
     },
     {
-      "id": "d5f8cfb62772",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/4-0-wellport-nov-lux-68-113m2/5425646775045?kid=1",
-      "naslov": "4.0 Wellport nov Lux 6/8 113m2",
-      "opis": "Luxuzni nov 4.0 stan u prestižnom Wellport kondominijumu – mirna luka na Novom Beogradu! Savršena prilika za porodični život na top lokaciji&nbsp; – 6. sprat od 8, odličan pogled, centralno grejanje, predbeležen &nbsp;i spreman za useljenje!&nbsp; &nbsp;Prostran raspored: → Elegantan ulazni hodnik → Velika dnevna zona sa kuhinjom i trpezarijom → Degažman → 3 prostrane spavaće sobe → Veliki garderober → 2 kupatila → Poseban vešeraj sa mokrim čvorom (može lako postati gostinjski toalet) &nbsp; → Prostrana terasa celom dužinom stana na koju se može izaći iz svih prostorija Stan: 470.000 €+ 2 garažna mesta po 25.000 € svako → Ukupno sa oba parkinga: 520.000 € &nbsp; &nbsp;Wellport – zatvoreni kondominijum na Novom Beogradu: 24/7 recepcija, privatni park, zelene površine, dečija igrališta, vrhunska bezbednost i blizina svih sadržaja (Airport City, West 65, šoping, škole, vrtići, auto put…).&nbsp; &nbsp;Agencijska provizija 2%. Retka ponuda – stanovi ovog tipa se brzo prodaju! Pozovite za više informacija i dogovor oko razgledanja. Agent prodaje: Milena Gligorović dipl. inž. građ. Br licence: 2678",
-      "zgrada": "Wellport",
-      "struktura": "4.0",
-      "cena": 470000.0,
-      "m2": 113.0,
-      "cena_m2": 4159,
-      "agencija": "vigilantia",
-      "izvor": "halo"
-    },
-    {
       "id": "85bdeba5fa59",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-airport-garden-djordja-stanojevi/5425647429063?kid=1",
       "naslov": "Novi Beograd, Airport garden, Đorđa Stanojevića ID",
@@ -1392,16 +1393,16 @@
       "izvor": "halo"
     },
     {
-      "id": "10064e5e2f66",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel-84m/5425647032397?kid=1",
-      "naslov": "New Minel, 84m²",
-      "opis": "Na prodaju je četvorosoban stan u prestižnom kompleksu New Minel, na 14. spratu zgrade od ukupno 22 sprata, sa pogledom ka Tošinom bunaru. Stan ima površinu od 84,15 m² i funkcionalan raspored, jedna master spavaća soba, dve standardne spavaće sobe, dnevna soba spojena sa trpezarijom po principu otvorenog koncepta, dva kupatila i terasa. U neposrednoj blizini se nalaze osnovne i srednje škole, marketi, restorani, a neposredan izlaz na autoput E-75 i brza veza sa mostom na Adi, omogućava lak dolazak do svih delova grada. Planirani rok izgradnje je novembar - decembar 2026. godine. U opremi i završnoj obradi predviđeni su fasadna aluminijumska stolarija u antracit boji, sobna vrata od medijapana, višeslojni hrastov parket, granitna keramika, inverter klima uređaji i video interfon. Za kupce prvog stana, postoji mogućnost povrata PDV-a. Agencijska provizija iznosi 2% dogovorene kupoprodajne cene. Agencija Premium Real Estate doo je Gold partner Belgrade Waterfront-a za 2022, 2023, 2024. godinu i Platinum partner za 2025. godinu. 069 343 000 3",
-      "zgrada": "New Minel",
+      "id": "d5f8cfb62772",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/4-0-wellport-nov-lux-68-113m2/5425646775045?kid=1",
+      "naslov": "4.0 Wellport nov Lux 6/8 113m2",
+      "opis": "Luxuzni nov 4.0 stan u prestižnom Wellport kondominijumu – mirna luka na Novom Beogradu! Savršena prilika za porodični život na top lokaciji&nbsp; – 6. sprat od 8, odličan pogled, centralno grejanje, predbeležen &nbsp;i spreman za useljenje!&nbsp; &nbsp;Prostran raspored: → Elegantan ulazni hodnik → Velika dnevna zona sa kuhinjom i trpezarijom → Degažman → 3 prostrane spavaće sobe → Veliki garderober → 2 kupatila → Poseban vešeraj sa mokrim čvorom (može lako postati gostinjski toalet) &nbsp; → Prostrana terasa celom dužinom stana na koju se može izaći iz svih prostorija Stan: 470.000 €+ 2 garažna mesta po 25.000 € svako → Ukupno sa oba parkinga: 520.000 € &nbsp; &nbsp;Wellport – zatvoreni kondominijum na Novom Beogradu: 24/7 recepcija, privatni park, zelene površine, dečija igrališta, vrhunska bezbednost i blizina svih sadržaja (Airport City, West 65, šoping, škole, vrtići, auto put…).&nbsp; &nbsp;Agencijska provizija 2%. Retka ponuda – stanovi ovog tipa se brzo prodaju! Pozovite za više informacija i dogovor oko razgledanja. Agent prodaje: Milena Gligorović dipl. inž. građ. Br licence: 2678",
+      "zgrada": "Wellport",
       "struktura": "4.0",
-      "cena": 337000.0,
-      "m2": 84.15,
-      "cena_m2": 4005,
-      "agencija": "PremiumRealEstate",
+      "cena": 470000.0,
+      "m2": 113.0,
+      "cena_m2": 4159,
+      "agencija": "vigilantia",
       "izvor": "halo"
     },
     {
@@ -1428,6 +1429,19 @@
       "m2": 75.0,
       "cena_m2": 4933,
       "agencija": "eminent-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "10064e5e2f66",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel-84m/5425647032397?kid=1",
+      "naslov": "New Minel, 84m²",
+      "opis": "Na prodaju je četvorosoban stan u prestižnom kompleksu New Minel, na 14. spratu zgrade od ukupno 22 sprata, sa pogledom ka Tošinom bunaru. Stan ima površinu od 84,15 m² i funkcionalan raspored, jedna master spavaća soba, dve standardne spavaće sobe, dnevna soba spojena sa trpezarijom po principu otvorenog koncepta, dva kupatila i terasa. U neposrednoj blizini se nalaze osnovne i srednje škole, marketi, restorani, a neposredan izlaz na autoput E-75 i brza veza sa mostom na Adi, omogućava lak dolazak do svih delova grada. Planirani rok izgradnje je novembar - decembar 2026. godine. U opremi i završnoj obradi predviđeni su fasadna aluminijumska stolarija u antracit boji, sobna vrata od medijapana, višeslojni hrastov parket, granitna keramika, inverter klima uređaji i video interfon. Za kupce prvog stana, postoji mogućnost povrata PDV-a. Agencijska provizija iznosi 2% dogovorene kupoprodajne cene. Agencija Premium Real Estate doo je Gold partner Belgrade Waterfront-a za 2022, 2023, 2024. godinu i Platinum partner za 2025. godinu. 069 343 000 3",
+      "zgrada": "New Minel",
+      "struktura": "4.0",
+      "cena": 337000.0,
+      "m2": 84.15,
+      "cena_m2": 4005,
+      "agencija": "PremiumRealEstate",
       "izvor": "halo"
     },
     {
@@ -1509,19 +1523,6 @@
       "izvor": "halo"
     },
     {
-      "id": "cfb1cf0bf597",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-stanova-bez-ag-provizije-pupinova-pal/5425646184555?kid=1",
-      "naslov": "Prodaja stanova bez ag. provizije, Pupinova Palata",
-      "opis": "Pupinova palata na Novom Beogradu oslikava idealan spoj materijalizacije premium kvaliteta i najsavremenije tehnologije. Atraktivan izgled i moderan dizajn ovog objekta izuzetno doprinose funkcionalnosti i maksimalnoj iskorišćenosti prostora i lokacije. Odlično poslovno okruženje, koje podrazumeva blizinu nekih od najvećih biznis parkova, Pupinovu palatu čini optimalnim izborom za poslovni prostor. Pored velikog biznis potencijala, Pupinova palata na Novom Beogradu nudi komforan i funkcionalan životni prostor, stanove namenjene svima onima koji teže sadržajnom i kvalitetnom životu u atraktivnom i dinamičnom delu prestonice. Objekat se nalazi 50m od Airport City u neposrednoj blizini Delta City. &nbsp;Cena bez PDV-a",
-      "zgrada": "Pupinova palata",
-      "struktura": "4.0",
-      "cena": 376534.0,
-      "m2": 103.16,
-      "cena_m2": 3650,
-      "agencija": "feniks-sistem-d-o-o",
-      "izvor": "halo"
-    },
-    {
       "id": "03bc2ccb7f26",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-stanova-bez-ag-provizije-pupinova-pal/5425646184554?kid=1",
       "naslov": "Prodaja stanova bez ag. provizije, Pupinova palata",
@@ -1531,6 +1532,19 @@
       "cena": 290160.0,
       "m2": 78.0,
       "cena_m2": 3720,
+      "agencija": "feniks-sistem-d-o-o",
+      "izvor": "halo"
+    },
+    {
+      "id": "cfb1cf0bf597",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-stanova-bez-ag-provizije-pupinova-pal/5425646184555?kid=1",
+      "naslov": "Prodaja stanova bez ag. provizije, Pupinova Palata",
+      "opis": "Pupinova palata na Novom Beogradu oslikava idealan spoj materijalizacije premium kvaliteta i najsavremenije tehnologije. Atraktivan izgled i moderan dizajn ovog objekta izuzetno doprinose funkcionalnosti i maksimalnoj iskorišćenosti prostora i lokacije. Odlično poslovno okruženje, koje podrazumeva blizinu nekih od najvećih biznis parkova, Pupinovu palatu čini optimalnim izborom za poslovni prostor. Pored velikog biznis potencijala, Pupinova palata na Novom Beogradu nudi komforan i funkcionalan životni prostor, stanove namenjene svima onima koji teže sadržajnom i kvalitetnom životu u atraktivnom i dinamičnom delu prestonice. Objekat se nalazi 50m od Airport City u neposrednoj blizini Delta City. &nbsp;Cena bez PDV-a",
+      "zgrada": "Pupinova palata",
+      "struktura": "4.0",
+      "cena": 376534.0,
+      "m2": 103.16,
+      "cena_m2": 3650,
       "agencija": "feniks-sistem-d-o-o",
       "izvor": "halo"
     },
@@ -1600,19 +1614,6 @@
       "izvor": "halo"
     },
     {
-      "id": "4ee2fd6565d7",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-iv-faza-nov-lux-4-0-retko-u-ponudi/5425647146884?kid=1",
-      "naslov": "A blok, IV faza, nov, lux, 4.0, retko u ponudi",
-      "opis": "Naselje A blok predstavlja jedinstvenu arhitektonsko-ambijentalnu celinu, koja predstavlja spoj savremene umetnosti i pejzažnog uređenja. Stanari i posetioci ovog kompleksa osećaju se zaštićeno i sigurno jer u kompleksu postoji 24h obezbeđenje. Kompleks se dnevno održava - zelenilo, higijena, sve odiše luksuzom. Izuzetna infrastruktura, povezanost sa svim delovima grada autobuskim i tramvajskim linijama. Stan je smešten na šestom spratu novogradnje - IV faza. Po strukturi je četvorosoban, nov i luksuzan. Južno je orijentisan, svetao i veoma funkcionalan. Sastoji se iz ulaznog hodnika, dnevnog boravka sa kuhinjom i trpezarijom, tri spavaće sobe, dva kupatila, ostave i terase. Mogućnost kupovine jednog ili dva parking mesta. Retko u ponudi! Agencijska provizija 2% 069/2191-847 i 011/2283-734",
-      "zgrada": "A Blok",
-      "struktura": "4.0",
-      "cena": 450000.0,
-      "m2": 88.0,
-      "cena_m2": 5114,
-      "agencija": "city-hedonia-agencija-za-nekretnine",
-      "izvor": "halo"
-    },
-    {
       "id": "67faa3941f90",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64-ii-faza-studio-id-25094/5425646395388?kid=1",
       "naslov": "Soul 64, II faza, studio, ID 25094",
@@ -1623,6 +1624,19 @@
       "m2": 30.0,
       "cena_m2": 5667,
       "agencija": "eminent-nekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "4ee2fd6565d7",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-iv-faza-nov-lux-4-0-retko-u-ponudi/5425647146884?kid=1",
+      "naslov": "A blok, IV faza, nov, lux, 4.0, retko u ponudi",
+      "opis": "Naselje A blok predstavlja jedinstvenu arhitektonsko-ambijentalnu celinu, koja predstavlja spoj savremene umetnosti i pejzažnog uređenja. Stanari i posetioci ovog kompleksa osećaju se zaštićeno i sigurno jer u kompleksu postoji 24h obezbeđenje. Kompleks se dnevno održava - zelenilo, higijena, sve odiše luksuzom. Izuzetna infrastruktura, povezanost sa svim delovima grada autobuskim i tramvajskim linijama. Stan je smešten na šestom spratu novogradnje - IV faza. Po strukturi je četvorosoban, nov i luksuzan. Južno je orijentisan, svetao i veoma funkcionalan. Sastoji se iz ulaznog hodnika, dnevnog boravka sa kuhinjom i trpezarijom, tri spavaće sobe, dva kupatila, ostave i terase. Mogućnost kupovine jednog ili dva parking mesta. Retko u ponudi! Agencijska provizija 2% 069/2191-847 i 011/2283-734",
+      "zgrada": "A Blok",
+      "struktura": "4.0",
+      "cena": 450000.0,
+      "m2": 88.0,
+      "cena_m2": 5114,
+      "agencija": "city-hedonia-agencija-za-nekretnine",
       "izvor": "halo"
     },
     {
@@ -1691,19 +1705,6 @@
       "izvor": "halo"
     },
     {
-      "id": "ad075185004c",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/stan-4-0-preko-puta-ruske-skole-i-delta-city-/5425647949807?kid=1",
-      "naslov": "Stan 4.0 preko puta Ruske škole i Delta city-ja",
-      "opis": "Prodaje se stan na jednoj od najatraktivnijih lokacija na Novom Beogradu - stambeno poslovnom kompleksu Belvil. Sastoji se od dnevne sobe, 3 spavaće sobe, kuhinje, trpezarije, 2 kupatila i terase.&nbsp; Odmah je useljiv i prodaje se kompletno namešten. Uređen u modernom stilu, opremljen vrhunskim nameštajem i pažljivo osmišljenim enerijerskim detaljima koji pružaju maksimalan komfor i stil. Spušteni plafoni u kombinaciji sa LED i ambijentalnim svetlima prostoru daju dodatnu dubinu i ekskluzivnost. Duple zavese pružaju potpunu kontrolu prirodne svetlosti i toplinu prostora.&nbsp; Postoji mogućnost kupovine garažnog mesta u zatvorenoj garaži ispod zgrade po ceni od 28.000 evra. Liftovi vode do niva -1, gde se nalazi garažno mesto, što obezbeđuje lagodno kretanje iz stana i u stan. Postoji mogućnost zakupa više garažnih mesta. U zgradi su 2 lifta i veliko stepenište pogodno za unošenje stvari. Ispred zgrade je trim staza i dečje igralište.&nbsp; Celo naselje je pokriveno video nadzorom i obezbeđenjem 24/7. Naselje ima plaćeno održavanje naselja i zgrada. Nalazi se odmah preko puta Ruske škole i Delta city-ja. U neposrednoj blizini restorana, parkova, supermarketa i svih sadržaja neoph",
-      "zgrada": "Belvil",
-      "struktura": "4.0",
-      "cena": 391000.0,
-      "m2": 94.0,
-      "cena_m2": 4160,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "87fa60ac9f7d",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/penthouse-107m2-west-65/5425647951373?kid=1",
       "naslov": "Penthouse 107m2 West 65",
@@ -1717,16 +1718,16 @@
       "izvor": "halo"
     },
     {
-      "id": "53e091349851",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64-luksuzan-cetvorosoban-stan-sa-velikom/5425647949628?kid=1",
-      "naslov": "Soul 64 – Luksuzan četvorosoban stan sa velikom te",
-      "opis": "U ponudi agencije Optimist nekretnine izdvajamo izuzetan četvorosoban stan u prestižnom kompleksu Soul 64, u Omladinskih brigada na Novom Beogradu. Stan ima 109 m² unutrašnjeg prostora i raskošnu terasu od 34 m², ukupno 143 m² (uknjiženo 119 m²). Nalazi se na drugom spratu, zapadno je orijentisan i obiluje prirodnom svetlošću. Posebna prednost ove nekretnine je njena jedinstvena pozicija iznad bazena, sa predivnim pogledom na uređeno zelenilo. Sve glavne prostorije imaju izlaz na prostranu terasu, koja pruža poseban osećaj privatnosti i komfora. Stan se sastoji od prostranog dnevnog boravka sa kuhinjom i trpezarijom, tri spavaće sobe, dva kupatila, gostinjskog toaleta, tehničke prostorije i ostave. Potpuno nov, nikada useljavan, sa luksuznim ševron parketom, aluminijumskom stolarijom, troslojnim staklima, električnim roletnama i centralnim grejanjem prema potrošnji. Kompleks nudi zatvoreno uređeno dvorište, bazen, fitnes centar, dečje igralište, recepciju i brojne sadržaje za kvalitetan porodični život. Izuzetna lokacija u neposrednoj blizini Airport Cityja, Savskog keja, škola i vrtića. Postoji mogućnost dodatne kupovine garažnog mesta sa punjačem za električna vozila, kao i više ",
-      "zgrada": "Soul 64",
+      "id": "ad075185004c",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/stan-4-0-preko-puta-ruske-skole-i-delta-city-/5425647949807?kid=1",
+      "naslov": "Stan 4.0 preko puta Ruske škole i Delta city-ja",
+      "opis": "Prodaje se stan na jednoj od najatraktivnijih lokacija na Novom Beogradu - stambeno poslovnom kompleksu Belvil. Sastoji se od dnevne sobe, 3 spavaće sobe, kuhinje, trpezarije, 2 kupatila i terase.&nbsp; Odmah je useljiv i prodaje se kompletno namešten. Uređen u modernom stilu, opremljen vrhunskim nameštajem i pažljivo osmišljenim enerijerskim detaljima koji pružaju maksimalan komfor i stil. Spušteni plafoni u kombinaciji sa LED i ambijentalnim svetlima prostoru daju dodatnu dubinu i ekskluzivnost. Duple zavese pružaju potpunu kontrolu prirodne svetlosti i toplinu prostora.&nbsp; Postoji mogućnost kupovine garažnog mesta u zatvorenoj garaži ispod zgrade po ceni od 28.000 evra. Liftovi vode do niva -1, gde se nalazi garažno mesto, što obezbeđuje lagodno kretanje iz stana i u stan. Postoji mogućnost zakupa više garažnih mesta. U zgradi su 2 lifta i veliko stepenište pogodno za unošenje stvari. Ispred zgrade je trim staza i dečje igralište.&nbsp; Celo naselje je pokriveno video nadzorom i obezbeđenjem 24/7. Naselje ima plaćeno održavanje naselja i zgrada. Nalazi se odmah preko puta Ruske škole i Delta city-ja. U neposrednoj blizini restorana, parkova, supermarketa i svih sadržaja neoph",
+      "zgrada": "Belvil",
       "struktura": "4.0",
-      "cena": 499000.0,
-      "m2": 119.0,
-      "cena_m2": 4193,
-      "agencija": "Optimist",
+      "cena": 391000.0,
+      "m2": 94.0,
+      "cena_m2": 4160,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -1740,6 +1741,19 @@
       "m2": 122.0,
       "cena_m2": 3844,
       "agencija": "Leverage",
+      "izvor": "halo"
+    },
+    {
+      "id": "53e091349851",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/soul-64-luksuzan-cetvorosoban-stan-sa-velikom/5425647949628?kid=1",
+      "naslov": "Soul 64 – Luksuzan četvorosoban stan sa velikom te",
+      "opis": "U ponudi agencije Optimist nekretnine izdvajamo izuzetan četvorosoban stan u prestižnom kompleksu Soul 64, u Omladinskih brigada na Novom Beogradu. Stan ima 109 m² unutrašnjeg prostora i raskošnu terasu od 34 m², ukupno 143 m² (uknjiženo 119 m²). Nalazi se na drugom spratu, zapadno je orijentisan i obiluje prirodnom svetlošću. Posebna prednost ove nekretnine je njena jedinstvena pozicija iznad bazena, sa predivnim pogledom na uređeno zelenilo. Sve glavne prostorije imaju izlaz na prostranu terasu, koja pruža poseban osećaj privatnosti i komfora. Stan se sastoji od prostranog dnevnog boravka sa kuhinjom i trpezarijom, tri spavaće sobe, dva kupatila, gostinjskog toaleta, tehničke prostorije i ostave. Potpuno nov, nikada useljavan, sa luksuznim ševron parketom, aluminijumskom stolarijom, troslojnim staklima, električnim roletnama i centralnim grejanjem prema potrošnji. Kompleks nudi zatvoreno uređeno dvorište, bazen, fitnes centar, dečje igralište, recepciju i brojne sadržaje za kvalitetan porodični život. Izuzetna lokacija u neposrednoj blizini Airport Cityja, Savskog keja, škola i vrtića. Postoji mogućnost dodatne kupovine garažnog mesta sa punjačem za električna vozila, kao i više ",
+      "zgrada": "Soul 64",
+      "struktura": "4.0",
+      "cena": 499000.0,
+      "m2": 119.0,
+      "cena_m2": 4193,
+      "agencija": "Optimist",
       "izvor": "halo"
     },
     {
@@ -1769,19 +1783,6 @@
       "izvor": "halo"
     },
     {
-      "id": "f0ca9e0e0f73",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel--novogradnja-bez-provizije/5425647734757?kid=1",
-      "naslov": "New Minel- novogradnja, bez provizije",
-      "opis": "NEW MINEL Residence &amp; Office je luksuzan stambeno-poslovni kompleks duž ulice Tošin bunar, idealan za porodice i poslovne ljude koji traže najviši standard stanovanja. Kompleks karakteriše vrhunski kvalitet gradnje, funkcionalan prostor i maksimalna bezbednost (obezbeđenje, video nadzor, profesionalno održavanje). Sadržaji kompleksa: podzemna garaža (sa e-punjačima), dečije igralište, vrtić, market i lokalne prodavnice. Lokacija: Izuzetna povezanost sa ključnim saobraćajnicama i Mostom na Adi. Infrastruktura: autobuska stanica (20m), supermarket (10m), dom zdravlja (400m), osnovna škola (450m), železnička stanica i sportski centar (500m).U blizini: pijaca (1km), pošta (1.2km), policija (1.5km), aerodrom (9.3km). Petosoban stan površine 113.32m², funkcionalnog rasporeda koji obuhvata ulazni hodnik, dnevni boravak sa trpezarijom i kuhinjom, četiri spavaće sobe, dva kupatila, toalet, ostavu i terasu. Stan se nalazi na 8.spratu. Postoji mogućnost kupovine garaže u objektu. Useljenje početkom 2027. godine. Na navedenu cenu potrebno je dodati iznos PDV-a. Bez provizije za kupce! Agencija Benefit nekretnine - agent Luka",
-      "zgrada": "New Minel",
-      "struktura": "5.0",
-      "cena": 388000.0,
-      "m2": 113.32,
-      "cena_m2": 3424,
-      "agencija": "Benefit",
-      "izvor": "halo"
-    },
-    {
       "id": "efe90d51e51a",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-stan-sa-dva-garazna-mesta-id16703/5425647800104?kid=1",
       "naslov": "West 65,stan sa dva garažna mesta ID#16703",
@@ -1792,6 +1793,19 @@
       "m2": 110.0,
       "cena_m2": 4822,
       "agencija": "art-nekretnine-d-o-o",
+      "izvor": "halo"
+    },
+    {
+      "id": "f0ca9e0e0f73",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/new-minel--novogradnja-bez-provizije/5425647734757?kid=1",
+      "naslov": "New Minel- novogradnja, bez provizije",
+      "opis": "NEW MINEL Residence &amp; Office je luksuzan stambeno-poslovni kompleks duž ulice Tošin bunar, idealan za porodice i poslovne ljude koji traže najviši standard stanovanja. Kompleks karakteriše vrhunski kvalitet gradnje, funkcionalan prostor i maksimalna bezbednost (obezbeđenje, video nadzor, profesionalno održavanje). Sadržaji kompleksa: podzemna garaža (sa e-punjačima), dečije igralište, vrtić, market i lokalne prodavnice. Lokacija: Izuzetna povezanost sa ključnim saobraćajnicama i Mostom na Adi. Infrastruktura: autobuska stanica (20m), supermarket (10m), dom zdravlja (400m), osnovna škola (450m), železnička stanica i sportski centar (500m).U blizini: pijaca (1km), pošta (1.2km), policija (1.5km), aerodrom (9.3km). Petosoban stan površine 113.32m², funkcionalnog rasporeda koji obuhvata ulazni hodnik, dnevni boravak sa trpezarijom i kuhinjom, četiri spavaće sobe, dva kupatila, toalet, ostavu i terasu. Stan se nalazi na 8.spratu. Postoji mogućnost kupovine garaže u objektu. Useljenje početkom 2027. godine. Na navedenu cenu potrebno je dodati iznos PDV-a. Bez provizije za kupce! Agencija Benefit nekretnine - agent Luka",
+      "zgrada": "New Minel",
+      "struktura": "5.0",
+      "cena": 388000.0,
+      "m2": 113.32,
+      "cena_m2": 3424,
+      "agencija": "Benefit",
       "izvor": "halo"
     },
     {
@@ -1834,19 +1848,6 @@
       "izvor": "halo"
     },
     {
-      "id": "dfc720cc4f95",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novogradnja-new-minel-bez-provizije-za-kupce/5425647458722?kid=1",
-      "naslov": "Novogradnja New Minel bez provizije za kupce",
-      "opis": "Stambeno – poslovni kompleks New Minel nalazi se na idealnoj lokaciji i odlikuje ga najkvalitetnija i najsavremenija materijalizacija. Čitav objekat je projektovan tako da prati potrebe i način života savremene porodice i upravo iz tog razloga, svi sadržaji koji se nalaze u sklopu kondominijuma napravljeni su da pomognu modernoj porodici u organizaciji dnevnih obaveza i uštedi vremena. Stanarima će na raspolaganju biti različiti objekti ugostiteljske i komercijalne delatnosti, kao i vrtić, igraonica i igralište za najmlađe. Za izgradnju stanova različite strukture i orijentacije koristi se najsavremenija materijalizacija, inovativna rešenja i moderna tehnologija koja kvalitet stanovanja podiže na još viši nivo. Zaokružujući prostor protkan bogatim poslovnim,zabavnim i rekreativnim sadržajima, kondominijum koncept pruža neophodnu privatnost, sigurnost i udoban život budućim stanarima. Materijalizacija pojedinih delova objekata, sa postojanim prirodnim materijalima, oslikava njihov karakter i arhitektonski program. Kompleks je zamišljen kao poluzatvorena celina sa svim potrebnim elementima za život. Svi fasadni zidovi objekta kao i pregradni zidovi u okviru stana, zidaju se od kvalit",
-      "zgrada": "New Minel",
-      "struktura": "5.0",
-      "cena": 530024.0,
-      "m2": 139.48,
-      "cena_m2": 3800,
-      "agencija": "feniks-sistem-d-o-o",
-      "izvor": "halo"
-    },
-    {
       "id": "da71fbc136d4",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-stanova-bez-ag-provizije-pupinova-pal/5425647458720?kid=1",
       "naslov": "Prodaja stanova bez ag. provizije, Pupinova Palata",
@@ -1856,6 +1857,19 @@
       "cena": 435970.0,
       "m2": 118.0,
       "cena_m2": 3695,
+      "agencija": "feniks-sistem-d-o-o",
+      "izvor": "halo"
+    },
+    {
+      "id": "dfc720cc4f95",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novogradnja-new-minel-bez-provizije-za-kupce/5425647458722?kid=1",
+      "naslov": "Novogradnja New Minel bez provizije za kupce",
+      "opis": "Stambeno – poslovni kompleks New Minel nalazi se na idealnoj lokaciji i odlikuje ga najkvalitetnija i najsavremenija materijalizacija. Čitav objekat je projektovan tako da prati potrebe i način života savremene porodice i upravo iz tog razloga, svi sadržaji koji se nalaze u sklopu kondominijuma napravljeni su da pomognu modernoj porodici u organizaciji dnevnih obaveza i uštedi vremena. Stanarima će na raspolaganju biti različiti objekti ugostiteljske i komercijalne delatnosti, kao i vrtić, igraonica i igralište za najmlađe. Za izgradnju stanova različite strukture i orijentacije koristi se najsavremenija materijalizacija, inovativna rešenja i moderna tehnologija koja kvalitet stanovanja podiže na još viši nivo. Zaokružujući prostor protkan bogatim poslovnim,zabavnim i rekreativnim sadržajima, kondominijum koncept pruža neophodnu privatnost, sigurnost i udoban život budućim stanarima. Materijalizacija pojedinih delova objekata, sa postojanim prirodnim materijalima, oslikava njihov karakter i arhitektonski program. Kompleks je zamišljen kao poluzatvorena celina sa svim potrebnim elementima za život. Svi fasadni zidovi objekta kao i pregradni zidovi u okviru stana, zidaju se od kvalit",
+      "zgrada": "New Minel",
+      "struktura": "5.0",
+      "cena": 530024.0,
+      "m2": 139.48,
+      "cena_m2": 3800,
       "agencija": "feniks-sistem-d-o-o",
       "izvor": "halo"
     },
@@ -1912,19 +1926,6 @@
       "izvor": "halo"
     },
     {
-      "id": "ea265502dd9c",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/elixir-garden-west-65-nov-useljiv/5425647930093?kid=1",
-      "naslov": "Elixir garden, West 65, nov, useljiv,",
-      "opis": "Na atraktivnoj lokaciji, između stambenog dela kompleksa WEST 65 i poslovnog kompleksa Airport City, u ponudi je kompletno opremljen stan površine 73 m², smešten na drugom spratu kompleksa Elixir Garden. Stan karakteriše moderan enterijer, funkcionalan raspored i pažljivo organizovan prostor. Sastoji se od dve prostrane spavaće sobe, komfornog dnevnog boravka, kuhinje sa trpezarijskim delom, dva kupatila, zasebne prostorije za pranje i sušenje veša, kao i terase sa izlazom iz dnevnog boravka i obe spavaće sobe. Stan je kompletno opremljen novim nameštajem i savremenom tehnikom, uz ugrađen Smart Home sistem. Karakteristike i sadržaji kompleksa: * Obezbeđenje i video-nadzor 24/7 * Hrastov parket * Stolarija najvišeg kvaliteta * Smart Home sistem * Uređeno dvorište sa zelenim površinama * Prostor namenjen deci i privatni dečiji vrtić * Fontane i uređene zajedničke zone za odmor i relaksaciju Zahvaljujući kvalitetu opreme, funkcionalnom rasporedu i lokaciji, stan je pogodan kako za stanovanje, tako i za poslovnu namenu. Prostorije: predsoblje, dnevna soba, kuhinja sa trpezarijom, 2 spavaće sobe, kupatilo, toalet, vešeraj laundry, terasa. Agencijska provizija 2%",
-      "zgrada": "Elixir Garden",
-      "struktura": "3.0",
-      "cena": 320000.0,
-      "m2": 75.0,
-      "cena_m2": 4267,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "837ab0596537",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novogradnja-2-0-59m2-b-kosa/5425647383592?kid=1",
       "naslov": "Novogradnja, 2.0, 59m2, B.kosa",
@@ -1935,6 +1936,19 @@
       "m2": 59.0,
       "cena_m2": 3949,
       "agencija": "DomInvestnekretnine",
+      "izvor": "halo"
+    },
+    {
+      "id": "ea265502dd9c",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/elixir-garden-west-65-nov-useljiv/5425647930093?kid=1",
+      "naslov": "Elixir garden, West 65, nov, useljiv,",
+      "opis": "Na atraktivnoj lokaciji, između stambenog dela kompleksa WEST 65 i poslovnog kompleksa Airport City, u ponudi je kompletno opremljen stan površine 73 m², smešten na drugom spratu kompleksa Elixir Garden. Stan karakteriše moderan enterijer, funkcionalan raspored i pažljivo organizovan prostor. Sastoji se od dve prostrane spavaće sobe, komfornog dnevnog boravka, kuhinje sa trpezarijskim delom, dva kupatila, zasebne prostorije za pranje i sušenje veša, kao i terase sa izlazom iz dnevnog boravka i obe spavaće sobe. Stan je kompletno opremljen novim nameštajem i savremenom tehnikom, uz ugrađen Smart Home sistem. Karakteristike i sadržaji kompleksa: * Obezbeđenje i video-nadzor 24/7 * Hrastov parket * Stolarija najvišeg kvaliteta * Smart Home sistem * Uređeno dvorište sa zelenim površinama * Prostor namenjen deci i privatni dečiji vrtić * Fontane i uređene zajedničke zone za odmor i relaksaciju Zahvaljujući kvalitetu opreme, funkcionalnom rasporedu i lokaciji, stan je pogodan kako za stanovanje, tako i za poslovnu namenu. Prostorije: predsoblje, dnevna soba, kuhinja sa trpezarijom, 2 spavaće sobe, kupatilo, toalet, vešeraj laundry, terasa. Agencijska provizija 2%",
+      "zgrada": "Elixir Garden",
+      "struktura": "3.0",
+      "cena": 320000.0,
+      "m2": 75.0,
+      "cena_m2": 4267,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -2003,19 +2017,6 @@
       "izvor": "halo"
     },
     {
-      "id": "ecf1bc464f89",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-novog-uknjizenog-stana-n-beogradu/5425647764031?kid=1",
-      "naslov": "Prodaja novog uknjiženog stana N.Beogradu",
-      "opis": "PRODAJA – West 65, moderan trosoban stan U okviru jednog od najpoznatijih poslovno-stambenih kompleksa Novog Beograda, West 65, na prodaju je moderan trosoban stan površine 112 m², smešten na osmom spratu zgrade sa liftom. Stan je izgrađen 2023. godine i odlikuju ga prostranost, funkcionalan raspored i visok nivo komfora. Stan se sastoji od prostranog dnevnog boravka, kuhinje, dve spavaće sobe, dva kupatila, ostave i velike terase. Posebna prednost je što se na veliku terasu izlazi direktno iz obe spavaće sobe, kao i iz dnevnog boravka, čime je ceo dnevni prostor dodatno povezan sa otvorenim delom stana. Južna orijentacija obezbeđuje obilje prirodne svetlosti tokom dana, dok pogled ka dvorištu pruža mirniji ambijent. Stan poseduje i ugrađenu kuhinju sa aparatima, centralno grejanje i klima-uređaj. Zahvaljujući atraktivnoj lokaciji, kvadraturi i funkcionalnom rasporedu, nekretnina predstavlja odličnu opciju kako za stanovanje, tako i kao investicija za izdavanje. West 65 je veoma tražena poslovno-stambena lokacija, zbog čega stan može biti interesantan i za zakupce koji žele kvalitetan prostor u neposrednoj blizini poslovnih sadržaja. Dodatno, zbog svoje površine, rasporeda i reprez",
-      "zgrada": "West 65",
-      "struktura": "3.0",
-      "cena": 459200.0,
-      "m2": 112.0,
-      "cena_m2": 4100,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
       "id": "22a07cd43af3",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/ekskluzivan-stan-u-a-bloku-sam-na-spratu/5425647719895?kid=1",
       "naslov": "Ekskluzivan stan u A bloku, sam na spratu",
@@ -2026,6 +2027,19 @@
       "m2": 176.0,
       "cena_m2": 4375,
       "agencija": "r-e-a-l-consulting",
+      "izvor": "halo"
+    },
+    {
+      "id": "ecf1bc464f89",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaja-novog-uknjizenog-stana-n-beogradu/5425647764031?kid=1",
+      "naslov": "Prodaja novog uknjiženog stana N.Beogradu",
+      "opis": "PRODAJA – West 65, moderan trosoban stan U okviru jednog od najpoznatijih poslovno-stambenih kompleksa Novog Beograda, West 65, na prodaju je moderan trosoban stan površine 112 m², smešten na osmom spratu zgrade sa liftom. Stan je izgrađen 2023. godine i odlikuju ga prostranost, funkcionalan raspored i visok nivo komfora. Stan se sastoji od prostranog dnevnog boravka, kuhinje, dve spavaće sobe, dva kupatila, ostave i velike terase. Posebna prednost je što se na veliku terasu izlazi direktno iz obe spavaće sobe, kao i iz dnevnog boravka, čime je ceo dnevni prostor dodatno povezan sa otvorenim delom stana. Južna orijentacija obezbeđuje obilje prirodne svetlosti tokom dana, dok pogled ka dvorištu pruža mirniji ambijent. Stan poseduje i ugrađenu kuhinju sa aparatima, centralno grejanje i klima-uređaj. Zahvaljujući atraktivnoj lokaciji, kvadraturi i funkcionalnom rasporedu, nekretnina predstavlja odličnu opciju kako za stanovanje, tako i kao investicija za izdavanje. West 65 je veoma tražena poslovno-stambena lokacija, zbog čega stan može biti interesantan i za zakupce koji žele kvalitetan prostor u neposrednoj blizini poslovnih sadržaja. Dodatno, zbog svoje površine, rasporeda i reprez",
+      "zgrada": "West 65",
+      "struktura": "3.0",
+      "cena": 459200.0,
+      "m2": 112.0,
+      "cena_m2": 4100,
+      "agencija": null,
       "izvor": "halo"
     },
     {
@@ -2169,32 +2183,6 @@
       "m2": 83.0,
       "cena_m2": 4575,
       "agencija": "atase-nekretnine-d-o-o",
-      "izvor": "halo"
-    },
-    {
-      "id": "4d51f09221fa",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/prodaje-se-stan-west-65-id1672/5425646689731?kid=1",
-      "naslov": "Prodaje se stan,West 65 ID#1672",
-      "opis": "Prelep svetao stan u ponudi na izvanrednoj lokaciji u kvalitetno izvedenom objektu u okviru kompleksa West 65 - portirska sluzba 24h - video nadzor kompletnog kompleksa - higijena kompleksa na dnevnom nivou - ulaz u garazu sa prepoznavanjem tablica - ekskluzivna stolarija drvo-aluminijum sa troslojnim stop sol staklima sa odlicnom toplotnom i zvucnom izolacijom - sanitarije Grohe - visina plafona van standardna preko 3m sto omogucava jedinstven dozivljaj svakodnevice u prelepom ambijentu - stan poseduje na svim otvorima komarnike - stan poseduje elektro pomicne roletne u 3 polozaja - centralno grejanje sa kalorimetrima (kontrola utroska) - poseduje podno grejanje master kupatila - stan poseduje smart video interfon kojim se upravlja - uz stan su rezervisana dva prostrana parking mesta u garazi koja ima dve ulazno/izlazne rampe - garaza je uradjena po najvisim standardima sa najmodenijim sistemom odimljavanja i dr. - zgrada je sagradjena u stilu kondominiuma i poseduje svoj vrt, zelenu povrsinu koja je rezervisana samo za opustanje i uzivanje stanara - opticki internet - stan poseduje savremenu magnetnu sinsku rasvetu NAPOMENA: Prozori su od poda do plafona u stolariji visokog kvali",
-      "zgrada": "West 65",
-      "struktura": "4.0",
-      "cena": 459000.0,
-      "m2": 125.0,
-      "cena_m2": 3672,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "0df51a0c0ba9",
-      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-lux-izuzetan-stan/5425647546574?kid=1",
-      "naslov": "A blok-Lux-izuzetan stan",
-      "opis": "A blok-Lux novogradnja 2.0, 53m2, 1/7, CG kalorimetri, interfon, klima, KATV, internet prostorije: hodnik, kupatilo, open space dnevni boravak sa kuhinjom i trpezarijom, spavaća soba, terasa sa lepim pogledom na unutrašnjost kompleksa i dvorište sa zelenim površinama Izuzetan, luksuzan stan u stambenom objektu na jednoj od najekskluzivnijih lokacija na Novom Beogradu. U stanu su korišćeni visoko kvalitetni materijali i produkti proizvedeni od strane renomiranih italijanskih proizvođača: alu-drvo stolarija sa troslojnim niskoemisionin termopan staklima, keramika i sanitarije, višeslojni hrastov parket, sigurnosna protivprovalna blindirana vrata. Unutrašnja vrata su od medijapana sa magnetnim bravama, prozori sa aluminijumskim roletnama na elektromonitorni pogon. Stan se prodaje kompletno namešten. Imajući u vidu fantastičnu lokaciju i spratnost, ova nekretnina je pogodna kako za stanovanje tako i za različite poslovne namene. Pored stana postoji i mogućnost kupovine garažnog mesta na čvrstoj podlozi sa dvosmernim kolskim rampama dimenzija 5mx2,4m po ceni d 35.000 eur-a. Stambena zgrada stara je 10 godina, veoma očuvana i održavana, izgleda kao da je tek useljena i predstavlja stambe",
-      "zgrada": "A Blok",
-      "struktura": "2.0",
-      "cena": 339000.0,
-      "m2": 53.0,
-      "cena_m2": 6396,
-      "agencija": "gligoricnekretnine",
       "izvor": "halo"
     }
   ]
