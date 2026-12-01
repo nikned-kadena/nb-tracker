@@ -6250,9 +6250,9 @@
     "c1ce4d9838ba758b": {
       "uid": "c1ce4d9838ba758b",
       "first_seen": "2026-07-02",
-      "last_seen": "2026-10-07",
-      "is_active": false,
-      "deactivated_at": "2026-10-09",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "0c6ac36ead38aa52",
       "fp_strict_all": [
         "fc93be733829010c"
@@ -6262,12 +6262,13 @@
         "4zida"
       ],
       "source_ids": {
-        "halo": "8103dde182ae",
+        "halo": "a139f626d35f",
         "4zida": "4zida:6abe2361d2b6d775a2007d91"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-67914/5425647292084?kid=1",
-        "https://www.4zida.rs/izdavanje-stanova/blok-64-novi-beograd-beograd/dvosoban-stan/6abe2361d2b6d775a2007d91"
+        "https://www.4zida.rs/izdavanje-stanova/blok-64-novi-beograd-beograd/dvosoban-stan/6abe2361d2b6d775a2007d91",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-69937/5425648069481?kid=4"
       ],
       "zgrada": "Soul 64",
       "struktura": "2.0",
@@ -6275,15 +6276,15 @@
       "m2": 55.0,
       "sprat": null,
       "agencija": "beostan",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih brigada, 1.300€, 55m²",
+      "naslov": "Novi Beograd - Soul 64 #69937",
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
-      "days_listed": 99,
+      "days_listed": 152,
       "cena_m2": 24,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-10-07",
+        "halo": "2026-12-01",
         "4zida": "2026-10-07"
       },
       "fp_nosprat_all": [
@@ -22445,13 +22446,14 @@
         "nadjidom"
       ],
       "source_ids": {
-        "halo": "63c6ba4685f5",
+        "halo": "44710ebfdeb5",
         "nadjidom": "nadjidom:2348634"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=4",
         "https://www.nadjidom.com/sr/details/2348634/Beograd-Novi+Beograd-Blok+65-Izdavanje-Stan.html",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=3"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=3",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=1"
       ],
       "zgrada": "West 65",
       "struktura": "4.0",
@@ -27252,38 +27254,47 @@
     "bb7ff29dfc0864d8": {
       "uid": "bb7ff29dfc0864d8",
       "first_seen": "2026-09-30",
-      "last_seen": "2026-09-30",
-      "is_active": false,
-      "deactivated_at": "2026-10-07",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "2a43da78029adf8c",
       "fp_strict_all": [
         "8eac4716abafde2b"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "source_ids": {
-        "4zida": "4zida:6a5e42ac65406453bc0fd65e"
+        "4zida": "4zida:6a5e42ac65406453bc0fd65e",
+        "halo": "b5bd81dd4d58"
       },
       "source_urls": [
-        "https://www.4zida.rs/izdavanje-stanova/a-blok-blok-67a-novi-beograd-beograd/dvosoban-stan/6a5e42ac65406453bc0fd65e"
+        "https://www.4zida.rs/izdavanje-stanova/a-blok-blok-67a-novi-beograd-beograd/dvosoban-stan/6a5e42ac65406453bc0fd65e",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-lux-stan-sa-garazom/5425648072049?kid=4"
       ],
       "zgrada": "A Blok",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 55.0,
       "sprat": null,
-      "agencija": null,
-      "naslov": "Dvosoban stan za izdavanje, Jurija Gagarina, 1.000€, 55m²",
+      "agencija": "astranowa",
+      "naslov": "A blok, lux stan sa garažom",
       "price_first": 1000,
       "price_current": 1000,
       "price_changes": [],
-      "days_listed": 7,
+      "days_listed": 62,
       "last_seen_src": {
-        "4zida": "2026-09-30"
+        "4zida": "2026-09-30",
+        "halo": "2026-12-01"
       },
       "deactivation_uncertain": true,
-      "deactivation_window_days": 7
+      "deactivation_window_days": 7,
+      "fp_nosprat_all": [
+        "baeacd949868c517"
+      ],
+      "fp_nosprat": "baeacd949868c517",
+      "cena_m2": 18
     },
     "8a48ffe66af54c78": {
       "uid": "8a48ffe66af54c78",
@@ -30099,7 +30110,8 @@
       "price_first": 3600.0,
       "price_current": 3600.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 24
     },
     "c7bb4c859e2336f8": {
       "uid": "c7bb4c859e2336f8",
@@ -33289,11 +33301,12 @@
         "halo": "2026-12-01"
       },
       "source_ids": {
-        "halo": "697464f55401"
+        "halo": "5d9f191a4d3d"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-odlican/5425647832005?kid=1",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-odlican/5425647832005?kid=4"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-odlican/5425647832005?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-odlican/5425647832005?kid=3"
       ],
       "zgrada": "A Blok",
       "struktura": "3.5",
@@ -40560,7 +40573,7 @@
         "4zida": "2026-11-30"
       },
       "source_ids": {
-        "halo": "003b95542145",
+        "halo": "6af2a76ba48d",
         "4zida": "4zida:6918d874707e64506a0d23b6"
       },
       "source_urls": [
@@ -40568,7 +40581,8 @@
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69647/5425647853905?kid=1",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69647/5425647993380?kid=4",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-2469647/5425648032260?kid=1",
-        "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6918d874707e64506a0d23b6"
+        "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6918d874707e64506a0d23b6",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69647/5425648032260?kid=1"
       ],
       "zgrada": "West 65",
       "struktura": "2.0",
@@ -40576,7 +40590,7 @@
       "m2": 68.0,
       "sprat": null,
       "agencija": "beostan",
-      "naslov": "Novi Beograd - West 65 #2469647",
+      "naslov": "Novi Beograd - West 65 #69647",
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
@@ -44272,7 +44286,7 @@
     "5eddf85a70693a2d": {
       "uid": "5eddf85a70693a2d",
       "first_seen": "2026-11-19",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "c648f5cd9be9c5bd",
@@ -44285,20 +44299,22 @@
       ],
       "fp_strict_all": [
         "ed4245d041a17520",
-        "2932bf2d6b0d286f"
+        "2932bf2d6b0d286f",
+        "417785448e471961"
       ],
       "sources": [
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-30"
+        "halo": "2026-12-01"
       },
       "source_ids": {
-        "halo": "8c2db4883a18"
+        "halo": "a3410d8e6057"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-lux-3-0-stan-garaza-id19648/5425648003696?kid=4",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-lux-3-0-stan-garaza-id819648/5425648031152?kid=4"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-lux-3-0-stan-garaza-id819648/5425648031152?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-lux-3-0-stan-garaza-id19648/5425648069508?kid=4"
       ],
       "zgrada": "Airport Garden",
       "struktura": "3.0",
@@ -44306,18 +44322,23 @@
       "m2": 72.0,
       "sprat": null,
       "agencija": "bilding-nekretnine-d-o-o",
-      "naslov": "Airport Garden,lux 3.0 stan,garaža ID#819648",
+      "naslov": "Airport Garden,lux 3.0 stan,garaža ID#19648",
       "price_first": 1350.0,
-      "price_current": 1300.0,
+      "price_current": 1250.0,
       "price_changes": [
         {
           "date": "2026-11-26",
           "from": 1350.0,
           "to": 1300.0
+        },
+        {
+          "date": "2026-12-01",
+          "from": 1300.0,
+          "to": 1250.0
         }
       ],
       "days_listed": 12,
-      "cena_m2": 18
+      "cena_m2": 17
     },
     "3e0f44a1ae8a281a": {
       "uid": "3e0f44a1ae8a281a",
@@ -47550,7 +47571,8 @@
       "price_first": 1150.0,
       "price_current": 1150.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 21
     },
     "33f55a3f8be0e4d5": {
       "uid": "33f55a3f8be0e4d5",
@@ -47591,7 +47613,8 @@
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 21
     },
     "ea702a7f83d5e655": {
       "uid": "ea702a7f83d5e655",
@@ -47632,7 +47655,8 @@
       "price_first": 1400.0,
       "price_current": 1400.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 20
     },
     "0df56b8ed6d961dc": {
       "uid": "0df56b8ed6d961dc",
@@ -47673,7 +47697,8 @@
       "price_first": 1100.0,
       "price_current": 1100.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 20
     },
     "7900bbca5270b1a9": {
       "uid": "7900bbca5270b1a9",
@@ -47714,10 +47739,339 @@
       "price_first": 1100.0,
       "price_current": 1100.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 18
+    },
+    "1d78ef0ac726854c": {
+      "uid": "1d78ef0ac726854c",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "f70750de6161d1f9",
+      "fp_loose_all": [
+        "f70750de6161d1f9"
+      ],
+      "fp_nosprat": "6c8b930e2d63a7e5",
+      "fp_nosprat_all": [
+        "6c8b930e2d63a7e5"
+      ],
+      "fp_strict_all": [
+        "65a7512c2659b985"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "d7afd6a940b1"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savada-3-novogradnja-garaza-id-17807/5425643429424?kid=4"
+      ],
+      "zgrada": "Savada",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 65.0,
+      "sprat": null,
+      "agencija": "eminent-nekretnine",
+      "naslov": "Savada 3, novogradnja, garaža, ID 17807",
+      "price_first": 1200.0,
+      "price_current": 1200.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "abb95d318900058e": {
+      "uid": "abb95d318900058e",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "533c0a5532c8ee56",
+      "fp_loose_all": [
+        "533c0a5532c8ee56"
+      ],
+      "fp_nosprat": "734ddfa21b79f43c",
+      "fp_nosprat_all": [
+        "734ddfa21b79f43c"
+      ],
+      "fp_strict_all": [
+        "c4eb2bc9967b46d3"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "880f48138fcb"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/moderan-nov-stan-garaza-zeptera-id-5564/5425643032441?kid=4"
+      ],
+      "zgrada": "Zepterra",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 60.0,
+      "sprat": null,
+      "agencija": "symbol-properties-doo-beograd",
+      "naslov": "Moderan, nov stan, garaža, Zeptera, ID 5564",
+      "price_first": 1100.0,
+      "price_current": 1100.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "928d9ca316900a8a": {
+      "uid": "928d9ca316900a8a",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "649b9f95fbb3b357",
+      "fp_loose_all": [
+        "649b9f95fbb3b357"
+      ],
+      "fp_nosprat": "f5755e35c5a6c3ec",
+      "fp_nosprat_all": [
+        "f5755e35c5a6c3ec"
+      ],
+      "fp_strict_all": [
+        "15b6ac4fb1483dde"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "bc485b0b6a44"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---belville-69944/5425648072141?kid=4"
+      ],
+      "zgrada": "Belvil",
+      "struktura": "1.0",
+      "str_label": null,
+      "m2": 31.0,
+      "sprat": null,
+      "agencija": "beostan",
+      "naslov": "Novi Beograd - Belville #69944",
+      "price_first": 500.0,
+      "price_current": 500.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "a5e67063fdfc276c": {
+      "uid": "a5e67063fdfc276c",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "72eeb390e47df1c9",
+      "fp_loose_all": [
+        "72eeb390e47df1c9"
+      ],
+      "fp_nosprat": "9e7e08f2e0bc5bab",
+      "fp_nosprat_all": [
+        "9e7e08f2e0bc5bab"
+      ],
+      "fp_strict_all": [
+        "ff3f2bc429bf7fbf"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "890667b21a12"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-lux-novogradnja-garaza-pp-id-19530/5425643811301?kid=4"
+      ],
+      "zgrada": "The One",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 81.0,
+      "sprat": null,
+      "agencija": "eminent-nekretnine",
+      "naslov": "The One, lux, novogradnja, garaža, PP, ID 19530",
+      "price_first": 1150.0,
+      "price_current": 1150.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "3ee7bcb90da037e3": {
+      "uid": "3ee7bcb90da037e3",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "ad0b0ef3c3b4279b",
+      "fp_loose_all": [
+        "ad0b0ef3c3b4279b"
+      ],
+      "fp_nosprat": "880849ca4ca45197",
+      "fp_nosprat_all": [
+        "880849ca4ca45197"
+      ],
+      "fp_strict_all": [
+        "b1ddd86e7eeff0c4"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "90defaaae6ca"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savada-a-blok---direktno-od-vlasnika/5425646866756?kid=3"
+      ],
+      "zgrada": "A Blok",
+      "struktura": "2.5",
+      "str_label": null,
+      "m2": 58.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Savada / A Blok - direktno od vlasnika ",
+      "price_first": 900.0,
+      "price_current": 900.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "ce2aba98b6d19206": {
+      "uid": "ce2aba98b6d19206",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "4e3422e51fc366f3",
+      "fp_loose_all": [
+        "4e3422e51fc366f3"
+      ],
+      "fp_nosprat": "5010ad9b974ed795",
+      "fp_nosprat_all": [
+        "5010ad9b974ed795"
+      ],
+      "fp_strict_all": [
+        "03d4111b39fb13b3"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "4ca4d000585c"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/garsonjerastudio-belmondo/5425647958479?kid=3"
+      ],
+      "zgrada": "Bel Mondo",
+      "struktura": "garsonjera",
+      "str_label": null,
+      "m2": 35.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Garsonjera/Studio Belmondo",
+      "price_first": 1000.0,
+      "price_current": 1000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "c4d5eabcc4f0d8ce": {
+      "uid": "c4d5eabcc4f0d8ce",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "d0399d961ef497a3",
+      "fp_loose_all": [
+        "d0399d961ef497a3"
+      ],
+      "fp_nosprat": "9774c6a978c4a8b1",
+      "fp_nosprat_all": [
+        "9774c6a978c4a8b1"
+      ],
+      "fp_strict_all": [
+        "424be2aa85797bfb"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "b03ee85a711e"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-dvosoban-stan-sa-parking-mestom/5425648067483?kid=1"
+      ],
+      "zgrada": "West 65",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 63.0,
+      "sprat": null,
+      "agencija": "Exporealestate",
+      "naslov": "West 65 | Dvosoban stan sa parking mestom",
+      "price_first": 1300.0,
+      "price_current": 1300.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "23e253f3d0ad1c29": {
+      "uid": "23e253f3d0ad1c29",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "d30b4d9a4cfe2f84",
+      "fp_loose_all": [
+        "d30b4d9a4cfe2f84"
+      ],
+      "fp_nosprat": "348be20cc0d09158",
+      "fp_nosprat_all": [
+        "348be20cc0d09158"
+      ],
+      "fp_strict_all": [
+        "486676cea32a9348"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "50bd44076468"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/zepterra-kompletno-namesten-odmah-useljiv-id5/5425648069432?kid=1"
+      ],
+      "zgrada": "Zepterra",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 57.0,
+      "sprat": null,
+      "agencija": "PropertyBroker",
+      "naslov": "Zepterra, kompletno namešten, odmah useljiv ID#512",
+      "price_first": 1200.0,
+      "price_current": 1200.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-01T05:03:28.365845+00:00",
+  "updated_at": "2026-12-01T21:46:45.262595+00:00",
   "last_run": {
     "4zida": "2026-11-30",
     "nadjidom": "2026-11-30",

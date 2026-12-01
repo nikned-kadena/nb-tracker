@@ -6804,7 +6804,7 @@
         "4zida"
       ],
       "source_ids": {
-        "halo": "0b023529f2ca",
+        "halo": "3b328b453b98",
         "4zida": "4zida:68da6a40b8059a2f920f8b8f"
       },
       "source_urls": [
@@ -6820,16 +6820,21 @@
       "agencija": "eminent-nekretnine",
       "naslov": "A blok, lux penthouse, dupleks, dve garaže,ID24853",
       "price_first": 525000.0,
-      "price_current": 505000.0,
+      "price_current": 525000.0,
       "price_changes": [
         {
           "date": "2026-12-01",
           "from": 525000.0,
           "to": 505000.0
+        },
+        {
+          "date": "2026-12-01",
+          "from": 505000.0,
+          "to": 525000.0
         }
       ],
       "days_listed": 154,
-      "cena_m2": 3945,
+      "cena_m2": 4102,
       "last_seen_src": {
         "halo": "2026-12-01",
         "4zida": "2026-09-30"
@@ -11534,9 +11539,9 @@
     "677cf8f0c3c5ab7d": {
       "uid": "677cf8f0c3c5ab7d",
       "first_seen": "2026-07-29",
-      "last_seen": "2026-11-29",
-      "is_active": false,
-      "deactivated_at": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "24291ab8e362c11f",
       "fp_strict_all": [
         "b504d9505e6f0dbc",
@@ -11574,7 +11579,7 @@
       "cena_m2": 4375,
       "deactivation_uncertain": true,
       "last_seen_src": {
-        "halo": "2026-11-29"
+        "halo": "2026-12-01"
       },
       "fp_nosprat_all": [
         "37d12945f95a84bf"
@@ -17894,7 +17899,7 @@
     "90effbfaedb5d3b9": {
       "uid": "90effbfaedb5d3b9",
       "first_seen": "2026-09-04",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "562294eccd422843",
@@ -17921,9 +17926,9 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": "m-real-estate",
-      "naslov": "Dvosoban stan na prodaju, Omladinskih Brigada, 340.000€, 83m²",
+      "naslov": "Novi Beograd-Soul 64-83m2-Garaža ID#3340",
       "price_first": 340000.0,
-      "price_current": 340000,
+      "price_current": 325000.0,
       "price_changes": [
         {
           "date": "2026-11-26",
@@ -17934,12 +17939,17 @@
           "date": "2026-11-26",
           "from": 325000.0,
           "to": 340000
+        },
+        {
+          "date": "2026-12-01",
+          "from": 340000,
+          "to": 325000.0
         }
       ],
       "days_listed": 88,
-      "cena_m2": 4096,
+      "cena_m2": 3916,
       "last_seen_src": {
-        "halo": "2026-11-26",
+        "halo": "2026-12-01",
         "4zida": "2026-11-30"
       },
       "fp_nosprat_all": [
@@ -34314,7 +34324,7 @@
     "2a228f33728a78f8": {
       "uid": "2a228f33728a78f8",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "db0314085d106c8a",
@@ -34332,7 +34342,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-11-30"
+        "halo": "2026-12-01"
       },
       "source_ids": {
         "halo": "34a7af305269"
@@ -35247,10 +35257,216 @@
       "price_first": 459000.0,
       "price_current": 459000.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 3762
+    },
+    "468ce10f23ea24c5": {
+      "uid": "468ce10f23ea24c5",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "9931052dca325652",
+      "fp_loose_all": [
+        "9931052dca325652"
+      ],
+      "fp_nosprat": "5bbb9c6ead6342d6",
+      "fp_nosprat_all": [
+        "5bbb9c6ead6342d6"
+      ],
+      "fp_strict_all": [
+        "809bb62d90e2da29"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "139697fc9d59"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/penthouse-u-soul64-terasa-i-basta-iznad-grada/5425648072378?kid=4"
+      ],
+      "zgrada": "Soul 64",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 126.0,
+      "sprat": null,
+      "agencija": "LESTORealty",
+      "naslov": "|Penthouse u Soul64 |Terasa i bašta iznad grada |",
+      "price_first": 620000.0,
+      "price_current": 620000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "6941b3fa26a13aa4": {
+      "uid": "6941b3fa26a13aa4",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "9493f7fc77df8acf",
+      "fp_loose_all": [
+        "9493f7fc77df8acf"
+      ],
+      "fp_nosprat": "a9f3af95509aec68",
+      "fp_nosprat_all": [
+        "a9f3af95509aec68"
+      ],
+      "fp_strict_all": [
+        "498cdf82069863ca"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "406d21ddf926"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/airport-garden-nov-lux-namesten-0-5-stan/5425648072348?kid=4"
+      ],
+      "zgrada": "Airport Garden",
+      "struktura": "garsonjera",
+      "str_label": null,
+      "m2": 32.0,
+      "sprat": null,
+      "agencija": "city-hedonia-agencija-za-nekretnine",
+      "naslov": "Airport Garden, nov, lux, namešten, 0.5 stan",
+      "price_first": 165000.0,
+      "price_current": 165000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "2b59623181b5d13b": {
+      "uid": "2b59623181b5d13b",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "e1edaaf5a03fe445",
+      "fp_loose_all": [
+        "e1edaaf5a03fe445"
+      ],
+      "fp_nosprat": "69bc919b3bfcca7f",
+      "fp_nosprat_all": [
+        "69bc919b3bfcca7f"
+      ],
+      "fp_strict_all": [
+        "16d856023dc14e87"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "5396609c1daa"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-airport-garden-id1670/5425648067477?kid=4"
+      ],
+      "zgrada": "Airport Garden",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 55.0,
+      "sprat": null,
+      "agencija": "bjanca",
+      "naslov": "Novi Beograd-Airport Garden ID#1670",
+      "price_first": 247500.0,
+      "price_current": 247500.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "116a162f7a15db85": {
+      "uid": "116a162f7a15db85",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "2168d3d84ddb45b5",
+      "fp_loose_all": [
+        "2168d3d84ddb45b5"
+      ],
+      "fp_nosprat": "63635bf1a77d1cf4",
+      "fp_nosprat_all": [
+        "63635bf1a77d1cf4"
+      ],
+      "fp_strict_all": [
+        "4e9eeaf017b06b7f"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "f0f929b234fc"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/a-blok-lux-odlicna-pozicija-stana/5425648057339?kid=4"
+      ],
+      "zgrada": "A Blok",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 52.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "A blok, lux, odlična pozicija stana",
+      "price_first": 259000.0,
+      "price_current": 259000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "a7c846f7652f2df0": {
+      "uid": "a7c846f7652f2df0",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "87b088b57f9a36c7",
+      "fp_loose_all": [
+        "87b088b57f9a36c7"
+      ],
+      "fp_nosprat": "c53a2b7aa6144d6a",
+      "fp_nosprat_all": [
+        "c53a2b7aa6144d6a"
+      ],
+      "fp_strict_all": [
+        "0eae2093b43c355b"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-01"
+      },
+      "source_ids": {
+        "halo": "56716ae48a8d"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/wellport-luksuzan-5-soban-stan-165-m/5425648072875?kid=1"
+      ],
+      "zgrada": "Wellport",
+      "struktura": "5.0",
+      "str_label": null,
+      "m2": 165.0,
+      "sprat": null,
+      "agencija": "Exporealestate",
+      "naslov": "Wellport – Luksuzan 5-soban stan 165 m²",
+      "price_first": 790000.0,
+      "price_current": 790000.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-01T05:02:29.357186+00:00",
+  "updated_at": "2026-12-01T21:45:43.901422+00:00",
   "last_run": {
     "4zida": "2026-11-30",
     "nadjidom": "2026-11-30",
