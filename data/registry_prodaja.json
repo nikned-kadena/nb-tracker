@@ -2004,7 +2004,7 @@
       "m2": 99.0,
       "sprat": "3",
       "agencija": "Kredium",
-      "naslov": "Trosoban stan na prodaju, Jurija Gagarina, 410.000€, 99m²",
+      "naslov": "Sakura Park 03 | Podno grejanje | Centralni fan co",
       "price_first": 410000.0,
       "price_current": 410000.0,
       "price_changes": [],
@@ -2196,9 +2196,9 @@
       "m2": 45.0,
       "sprat": null,
       "agencija": "city-hedonia-agencija-za-nekretnine",
-      "naslov": "Dvosoban stan na prodaju, Jurija Gagarina, 225.000€, 45m²",
+      "naslov": "Sakura Park, nov, 2.0, lux, namešten, svetao",
       "price_first": 225000.0,
-      "price_current": 225000,
+      "price_current": 219900.0,
       "price_changes": [
         {
           "date": "2026-10-27",
@@ -2339,10 +2339,15 @@
           "date": "2026-12-03",
           "from": 219900.0,
           "to": 225000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 225000,
+          "to": 219900.0
         }
       ],
       "days_listed": 156,
-      "cena_m2": 5000,
+      "cena_m2": 4887,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -3538,52 +3543,44 @@
     },
     "2fde6642b4a092cf": {
       "uid": "2fde6642b4a092cf",
-      "first_seen": "2026-06-30",
+      "first_seen": "2026-12-03",
       "last_seen": "2026-12-03",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "971270c9a1612ddd",
+      "fp_loose_all": [
+        "971270c9a1612ddd"
+      ],
+      "fp_nosprat": "5d294f637852b660",
+      "fp_nosprat_all": [
+        "5d294f637852b660"
+      ],
       "fp_strict_all": [
         "7b562421ff0f3b70"
       ],
       "sources": [
-        "halo",
-        "nadjidom",
-        "4zida"
+        "halo"
       ],
+      "last_seen_src": {
+        "halo": "2026-12-03"
+      },
       "source_ids": {
-        "halo": "51fefcbaa7d9",
-        "nadjidom": "nadjidom:2371662",
-        "4zida": "4zida:69807efa47618e97b40feffe"
+        "halo": "598b423e2432"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/porodican-stan-u-wellportu/5425647207921?kid=1",
-        "https://www.nadjidom.com/sr/details/2236395/Beograd-Novi+Beograd-Blok+65-Prodaja-Stan.html",
-        "https://www.4zida.rs/prodaja-stanova/blok-65-novi-beograd-beograd/trosoban-stan/69807efa47618e97b40feffe",
-        "https://www.nadjidom.com/sr/details/2371662/Beograd-Novi+Beograd-Blok+65-Prodaja-Stan.html",
-        "https://www.halooglasi.com/nekretnine/prodaja-stanova/wellport-78m2-3-0/5425648076944?kid=1"
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/porodican-stan-u-wellportu/5425647207921?kid=1"
       ],
       "zgrada": "Wellport",
       "struktura": "3.0",
       "str_label": null,
       "m2": 78.0,
-      "sprat": "18",
-      "agencija": "EUROPOLISNEKRETNINE",
-      "naslov": "Trosoban stan na prodaju, Tadije Sondermajera, 425.000€, 78m²",
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Porodičan stan u Wellportu",
       "price_first": 425000.0,
       "price_current": 425000.0,
       "price_changes": [],
-      "days_listed": 156,
-      "cena_m2": 5449,
-      "last_seen_src": {
-        "halo": "2026-12-03",
-        "nadjidom": "2026-12-01",
-        "4zida": "2026-12-03"
-      },
-      "fp_nosprat_all": [
-        "5d294f637852b660"
-      ],
-      "fp_nosprat": "5d294f637852b660"
+      "days_listed": 0
     },
     "0bd9c20724a67e07": {
       "uid": "0bd9c20724a67e07",
@@ -4721,12 +4718,12 @@
       "zgrada": "New Minel",
       "struktura": "4.0",
       "str_label": null,
-      "m2": 84.0,
+      "m2": 84.15,
       "sprat": null,
       "agencija": "PremiumRealEstate",
-      "naslov": "Četvorosoban stan na prodaju, Tošin bunar, 311.500€, 84m²",
+      "naslov": "New Minel, 84m²",
       "price_first": 337000.0,
-      "price_current": 311500,
+      "price_current": 337000.0,
       "price_changes": [
         {
           "date": "2026-09-30",
@@ -5192,10 +5189,15 @@
           "date": "2026-12-03",
           "from": 337000.0,
           "to": 311500
+        },
+        {
+          "date": "2026-12-03",
+          "from": 311500,
+          "to": 337000.0
         }
       ],
       "days_listed": 156,
-      "cena_m2": 3708,
+      "cena_m2": 4005,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -5642,7 +5644,7 @@
       "m2": 172.0,
       "sprat": null,
       "agencija": "eminent-nekretnine",
-      "naslov": "Trosoban stan na prodaju, Omladinskih brigada, 425.000€, 172m²",
+      "naslov": "Soul 64, lux, novogradnja, ID 25107",
       "price_first": 445000.0,
       "price_current": 425000.0,
       "price_changes": [
@@ -6015,7 +6017,7 @@
       "m2": 75.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Trosoban stan na prodaju, Omladinskih Brigada bb, 389.250€, 75m²",
+      "naslov": "Prodaja trosobnog stana u Soul 64, parking mesto",
       "price_first": 399000.0,
       "price_current": 389250.0,
       "price_changes": [
@@ -6832,7 +6834,7 @@
         "4zida"
       ],
       "source_ids": {
-        "halo": "3b328b453b98",
+        "halo": "0b023529f2ca",
         "4zida": "4zida:68da6a40b8059a2f920f8b8f"
       },
       "source_urls": [
@@ -6848,7 +6850,7 @@
       "agencija": "eminent-nekretnine",
       "naslov": "A blok, lux penthouse, dupleks, dve garaže,ID24853",
       "price_first": 525000.0,
-      "price_current": 525000.0,
+      "price_current": 505000.0,
       "price_changes": [
         {
           "date": "2026-12-01",
@@ -6879,10 +6881,15 @@
           "date": "2026-12-03",
           "from": 505000.0,
           "to": 525000.0
+        },
+        {
+          "date": "2026-12-03",
+          "from": 525000.0,
+          "to": 505000.0
         }
       ],
       "days_listed": 156,
-      "cena_m2": 4102,
+      "cena_m2": 3945,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-09-30"
@@ -7103,7 +7110,7 @@
       "m2": 165.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Petosoban stan na prodaju, Tadije Sondermajera, 790.000€, 165m²",
+      "naslov": "Petosoban luksuzan stan u Wellportu, 165m2",
       "price_first": 790000.0,
       "price_current": 790000.0,
       "price_changes": [],
@@ -7694,7 +7701,7 @@
       "m2": 83.0,
       "sprat": "4",
       "agencija": "ARTOPOLIS369",
-      "naslov": "Četvorosoban stan na prodaju, Jurija Gagarina, 380.000€, 83m²",
+      "naslov": "Lux, novogradnja, četvorosoban, retko u ponudi ID#",
       "price_first": 380000.0,
       "price_current": 380000.0,
       "price_changes": [],
@@ -7740,7 +7747,7 @@
       "m2": 54.0,
       "sprat": null,
       "agencija": "avangardanekretnine",
-      "naslov": "Dvosoban stan na prodaju, Đorđa Stanojevića, 248.500€, 54m²",
+      "naslov": "Airport Garden ID#43312",
       "price_first": 248500.0,
       "price_current": 248500.0,
       "price_changes": [],
@@ -7815,7 +7822,7 @@
       "m2": 131.0,
       "sprat": null,
       "agencija": "DomInvestnekretnine",
-      "naslov": "Četvorosoban stan na prodaju, Smolućska, 425.458€, 131m²",
+      "naslov": "Novogradnja, 131m2, 4.0, Lux 51, B.kosa",
       "price_first": 425458.0,
       "price_current": 425458.0,
       "price_changes": [],
@@ -9051,7 +9058,7 @@
       "m2": 106.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Troiposoban stan na prodaju, Tadije Sondermajera, 465.000€, 106m²",
+      "naslov": "Idealan porodičan stan u Wellportu",
       "price_first": 490000.0,
       "price_current": 465000.0,
       "price_changes": [
@@ -11376,7 +11383,7 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Četvorosoban stan na prodaju, Jurija Gagarina, 380.000€, 83m²",
+      "naslov": "Novi B, 4,0. Lastavice,83m2. Vlasnik",
       "price_first": 380000.0,
       "price_current": 380000.0,
       "price_changes": [],
@@ -12898,7 +12905,7 @@
       "m2": 60.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Dvosoban stan na prodaju, Partizanske Avijacije bb, 236.000€, 60m²",
+      "naslov": "Nov 2.0 stan sa garažom u kompleksu Lux 51, 60m2",
       "price_first": 236000.0,
       "price_current": 236000.0,
       "price_changes": [],
@@ -12943,7 +12950,7 @@
       "m2": 170.0,
       "sprat": null,
       "agencija": "Exporealestate",
-      "naslov": "Trosoban stan na prodaju, Omladinskih brigada, 750.000€, 170m²",
+      "naslov": "Belmondo, novogradnja 100m2+70m2",
       "price_first": 870000.0,
       "price_current": 750000.0,
       "price_changes": [
@@ -12997,7 +13004,7 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Četvorosoban stan na prodaju, Jurija Gagarina, 380.000€, 83m²",
+      "naslov": "Nov, useljiv, luksuzan, komforan",
       "price_first": 380000.0,
       "price_current": 380000.0,
       "price_changes": [],
@@ -13447,9 +13454,9 @@
       "m2": 112.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Četvorosoban stan na prodaju, Tošin Bunar, 410.000€, 112m²",
+      "naslov": "Prodaje se nov četvorosoban stan, New Minel 112m2",
       "price_first": 440000.0,
-      "price_current": 410000,
+      "price_current": 380000.0,
       "price_changes": [
         {
           "date": "2026-08-23",
@@ -13810,10 +13817,15 @@
           "date": "2026-12-03",
           "from": 380000.0,
           "to": 410000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 410000,
+          "to": 380000.0
         }
       ],
       "days_listed": 104,
-      "cena_m2": 3661,
+      "cena_m2": 3393,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -14132,7 +14144,7 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": "Leverage",
-      "naslov": "Četvorosoban stan na prodaju, Jurija Gagarina, 380.000€, 83m²",
+      "naslov": "Lastavice, Jurija Gagarina, 83 m2",
       "price_first": 380000.0,
       "price_current": 380000.0,
       "price_changes": [],
@@ -14317,7 +14329,7 @@
       "m2": 78.0,
       "sprat": null,
       "agencija": "BELIGRAD",
-      "naslov": "Trosoban stan na prodaju, Tadije Sondermajera, 425.000€, 78m²",
+      "naslov": "Wellport, Uknjizen, kompletno namesten",
       "price_first": 425000.0,
       "price_current": 425000.0,
       "price_changes": [],
@@ -14663,10 +14675,10 @@
       "str_label": null,
       "m2": 119.0,
       "sprat": "9",
-      "agencija": "ART nekretnine d.o.o. ",
+      "agencija": "art-nekretnine-d-o-o",
       "naslov": "Luksuzan Penthouse 125m2 - West 65 ID#15868",
       "price_first": 530000.0,
-      "price_current": 478000,
+      "price_current": 459000.0,
       "price_changes": [
         {
           "date": "2026-09-23",
@@ -14712,10 +14724,15 @@
           "date": "2026-12-03",
           "from": 459000.0,
           "to": 478000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 478000,
+          "to": 459000.0
         }
       ],
       "days_listed": 104,
-      "cena_m2": 4017,
+      "cena_m2": 3857,
       "last_seen_src": {
         "halo": "2026-12-03",
         "nadjidom": "2026-12-03",
@@ -15468,7 +15485,7 @@
       "m2": 53.0,
       "sprat": null,
       "agencija": "gligoricnekretnine",
-      "naslov": "Dvosoban stan na prodaju, Uroša Martinovića, 339.000€, 53m²",
+      "naslov": "A blok-Lux-izuzetan stan",
       "price_first": 339000.0,
       "price_current": 339000.0,
       "price_changes": [],
@@ -15892,7 +15909,7 @@
       "m2": 176.0,
       "sprat": null,
       "agencija": "Kredium",
-      "naslov": "Četvorosoban stan na prodaju, A Blok - Blok 67a, 770.000€, 176m²",
+      "naslov": "A Blok 12 | Premium | Četvorosoban | Opremljen",
       "price_first": 770000.0,
       "price_current": 770000.0,
       "price_changes": [],
@@ -17109,7 +17126,7 @@
       "m2": 78.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Tadije Sondermajera, 425.000€, 78m²",
+      "naslov": "Wellport - izuzetan pogled",
       "price_first": 425000.0,
       "price_current": 425000.0,
       "price_changes": [],
@@ -18061,9 +18078,9 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": "m-real-estate",
-      "naslov": "Dvosoban stan na prodaju, Omladinskih Brigada, 340.000€, 83m²",
+      "naslov": "Novi Beograd-Soul 64-83m2-Garaža ID#3340",
       "price_first": 340000.0,
-      "price_current": 340000,
+      "price_current": 325000.0,
       "price_changes": [
         {
           "date": "2026-11-26",
@@ -18094,10 +18111,15 @@
           "date": "2026-12-03",
           "from": 325000.0,
           "to": 340000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 340000,
+          "to": 325000.0
         }
       ],
       "days_listed": 90,
-      "cena_m2": 4096,
+      "cena_m2": 3916,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -18334,7 +18356,7 @@
         "4zida"
       ],
       "source_ids": {
-        "halo": "0fe3bd35580e",
+        "halo": "47aabe880f98",
         "4zida": "4zida:68fb8c04db295305e4000f6c"
       },
       "source_urls": [
@@ -20691,7 +20713,7 @@
       "m2": 48.0,
       "sprat": null,
       "agencija": "eminent-nekretnine",
-      "naslov": "Dvosoban stan na prodaju, Uroša Martinovića, 242.000€, 48m²",
+      "naslov": "A blok, lux, funkcionalan stan, ID 26072",
       "price_first": 242000.0,
       "price_current": 242000.0,
       "price_changes": [],
@@ -20782,7 +20804,7 @@
       "m2": 112.0,
       "sprat": null,
       "agencija": "Kredium",
-      "naslov": "Trosoban stan na prodaju, Bulevar heroja sa Košara, 470.400€, 112m²",
+      "naslov": "ZepTerra 05 | West 65 | Terasa | Garaža",
       "price_first": 470400.0,
       "price_current": 470400.0,
       "price_changes": [],
@@ -20870,9 +20892,9 @@
       "m2": 73.0,
       "sprat": null,
       "agencija": "beoagent-doo",
-      "naslov": "Dvoiposoban stan na prodaju, TADIJE SONDERMAJERA, 335.000€, 73m²",
+      "naslov": "West 65-Elixir Garden, stan, 73m2 ",
       "price_first": 335000.0,
-      "price_current": 335000,
+      "price_current": 320000.0,
       "price_changes": [
         {
           "date": "2026-11-15",
@@ -21033,10 +21055,15 @@
           "date": "2026-12-03",
           "from": 320000.0,
           "to": 335000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 335000,
+          "to": 320000.0
         }
       ],
       "days_listed": 71,
-      "cena_m2": 4589,
+      "cena_m2": 4384,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -21111,9 +21138,9 @@
       "m2": 205.0,
       "sprat": null,
       "agencija": "BebaRealEstate",
-      "naslov": "Četvorosoban stan na prodaju, Omladinskih Brigada, 807.000€, 205m²",
+      "naslov": "Penthouse. Terasa 70m². Pogled koji guta nebo.",
       "price_first": 807000.0,
-      "price_current": 807000,
+      "price_current": 890000.0,
       "price_changes": [
         {
           "date": "2026-11-17",
@@ -21274,10 +21301,15 @@
           "date": "2026-12-03",
           "from": 890000.0,
           "to": 807000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 807000,
+          "to": 890000.0
         }
       ],
       "days_listed": 70,
-      "cena_m2": 3937,
+      "cena_m2": 4341,
       "last_seen_src": {
         "halo": "2026-12-03",
         "4zida": "2026-12-03"
@@ -22248,7 +22280,7 @@
       "m2": 60.0,
       "sprat": "7",
       "agencija": "MOJ KVADRAT D.O.O. ",
-      "naslov": "Novi Beograd, Belville - Bulevar Crvene armije, 60m2",
+      "naslov": "Novi Beograd, Belville - Bulevar Crvene armije",
       "price_first": 315000.0,
       "price_current": 315000.0,
       "price_changes": [],
@@ -23514,7 +23546,7 @@
       "m2": 83.0,
       "sprat": "4",
       "agencija": "atase-nekretnine-d-o-o",
-      "naslov": "Četvorosoban stan na prodaju, Jurija Gagarina, 379.725€, 83m²",
+      "naslov": "Delta City na 200m. 2 garažna m. Južna orjentacija",
       "price_first": 390000,
       "price_current": 379725.0,
       "price_changes": [
@@ -23891,8 +23923,8 @@
       "uid": "bb935d939495b586",
       "first_seen": "2026-09-30",
       "last_seen": "2026-11-30",
-      "is_active": true,
-      "deactivated_at": null,
+      "is_active": false,
+      "deactivated_at": "2026-12-03",
       "fp_loose": "2fd1680ffb538108",
       "fp_strict_all": [
         "9fcbbb9f8d6edcd8",
@@ -23964,8 +23996,8 @@
       "uid": "d94155959f6394b4",
       "first_seen": "2026-09-30",
       "last_seen": "2026-11-30",
-      "is_active": true,
-      "deactivated_at": null,
+      "is_active": false,
+      "deactivated_at": "2026-12-03",
       "fp_loose": "517901d69e222cf0",
       "fp_strict_all": [
         "6a0572b994c39246"
@@ -25105,7 +25137,7 @@
       "m2": 165.0,
       "sprat": null,
       "agencija": "eminent-nekretnine",
-      "naslov": "Petosoban stan na prodaju, Tadije Sondermajera bb, 790.000€, 165m²",
+      "naslov": "Wellport, deluxe komforan stan, 2 garaže, ID 24369",
       "price_first": 790000,
       "price_current": 790000,
       "price_changes": [],
@@ -25781,7 +25813,7 @@
       "m2": 49.0,
       "sprat": "2",
       "agencija": "MOJ KVADRAT D.O.O. ",
-      "naslov": "Novi Beograd, Airport City Belgrade - Đorđa Stanojevića, 49m2",
+      "naslov": "Airport City Belgrade - Đorđa Stanojevića",
       "price_first": 225000.0,
       "price_current": 225000.0,
       "price_changes": [],
@@ -27059,7 +27091,7 @@
       "m2": 54.0,
       "sprat": null,
       "agencija": "KADENASothebys",
-      "naslov": "Dvosoban stan na prodaju, Omladinskih Brigada, 275.400€, 54m²",
+      "naslov": "Dvosoban | Soul 64 | Novogradnja",
       "price_first": 275400.0,
       "price_current": 275400.0,
       "price_changes": [],
@@ -28086,12 +28118,12 @@
       "zgrada": "Soul 64",
       "struktura": "4.0",
       "str_label": null,
-      "m2": 143.0,
+      "m2": 143.48,
       "sprat": null,
       "agencija": null,
-      "naslov": "Četvorosoban stan na prodaju, Omladinskih brigada, 535.000€, 143m²",
+      "naslov": "Soul 64 | 4.0, 143 m², terasa 34 m², iznad bazena",
       "price_first": 535000.0,
-      "price_current": 535000,
+      "price_current": 499000.0,
       "price_changes": [
         {
           "date": "2026-11-29",
@@ -28132,10 +28164,15 @@
           "date": "2026-12-03",
           "from": 499000.0,
           "to": 535000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 535000,
+          "to": 499000.0
         }
       ],
       "days_listed": 52,
-      "cena_m2": 3741
+      "cena_m2": 3478
     },
     "15fa209aa26795e5": {
       "uid": "15fa209aa26795e5",
@@ -29883,7 +29920,7 @@
       "m2": 70.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Dvosoban stan na prodaju, Tošin Bunar, 280.000€, 70m²",
+      "naslov": "Nov, useljiv, Savada 3",
       "price_first": 280000.0,
       "price_current": 280000.0,
       "price_changes": [],
@@ -30100,7 +30137,7 @@
       "m2": 143.0,
       "sprat": null,
       "agencija": "Kredium",
-      "naslov": "Četvorosoban stan na prodaju, Omladinskih brigada, 499.000€, 143m²",
+      "naslov": "SOUL 64 I 05 | Omladinskih brigada| Prostran",
       "price_first": 535000.0,
       "price_current": 499000.0,
       "price_changes": [
@@ -30309,12 +30346,12 @@
       "zgrada": "Airport Garden",
       "struktura": "3.0",
       "str_label": null,
-      "m2": 72.0,
+      "m2": 71.29,
       "sprat": null,
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Đorđa Stanojevića, 315.000€, 72m²",
+      "naslov": "Airport Garden - Namesten neuseljivan",
       "price_first": 315000.0,
-      "price_current": 315000,
+      "price_current": 310000.0,
       "price_changes": [
         {
           "date": "2026-11-29",
@@ -30325,10 +30362,15 @@
           "date": "2026-12-03",
           "from": 310000.0,
           "to": 315000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 315000,
+          "to": 310000.0
         }
       ],
       "days_listed": 40,
-      "cena_m2": 4375
+      "cena_m2": 4348
     },
     "72f4d3d65dc9a049": {
       "uid": "72f4d3d65dc9a049",
@@ -30663,7 +30705,7 @@
       "m2": 68.0,
       "sprat": null,
       "agencija": "Milenijumnekretnine",
-      "naslov": "Dvosoban stan na prodaju, Jurija Gagarina, 278.800€, 68m²",
+      "naslov": "Belvil, stan sa otvorenim pogledom i garažnim mest",
       "price_first": 278800.0,
       "price_current": 278800.0,
       "price_changes": [],
@@ -30795,9 +30837,9 @@
       "m2": 165.0,
       "sprat": null,
       "agencija": "divis-nekretnine",
-      "naslov": "Petosoban stan na prodaju, Omladinskih Brigada, 790.000€, 165m²",
+      "naslov": "Petosoban luksuzan stan u Wellportu, 165m2",
       "price_first": 790000,
-      "price_current": 790000,
+      "price_current": 770000.0,
       "price_changes": [
         {
           "date": "2026-11-30",
@@ -30828,10 +30870,15 @@
           "date": "2026-12-03",
           "from": 770000.0,
           "to": 790000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 790000,
+          "to": 770000.0
         }
       ],
       "days_listed": 35,
-      "cena_m2": 4788
+      "cena_m2": 4667
     },
     "c94021cf8966f1ef": {
       "uid": "c94021cf8966f1ef",
@@ -33810,7 +33857,7 @@
       "m2": 83.0,
       "sprat": null,
       "agencija": "Beostil_nekretnine",
-      "naslov": "Dvosoban stan na prodaju, Omladinskih brigada, 390.000€, 83m²",
+      "naslov": "Lux, dvosoban stan - 83m²+garažno mesto, Bel Mondo",
       "price_first": 390000.0,
       "price_current": 390000.0,
       "price_changes": [],
@@ -34163,9 +34210,9 @@
       "m2": 26.0,
       "sprat": "5",
       "agencija": "MOJ KVADRAT D.O.O. ",
-      "naslov": "Novi Beograd - Tošin bunar, 26m2",
+      "naslov": "Novi Beograd - Tošin bunar",
       "price_first": 154000.0,
-      "price_current": 154000,
+      "price_current": 154900.0,
       "price_changes": [
         {
           "date": "2026-11-29",
@@ -34206,10 +34253,15 @@
           "date": "2026-12-03",
           "from": 154900.0,
           "to": 154000
+        },
+        {
+          "date": "2026-12-03",
+          "from": 154000,
+          "to": 154900.0
         }
       ],
       "days_listed": 12,
-      "cena_m2": 5923
+      "cena_m2": 5958
     },
     "c63ea84963cdde27": {
       "uid": "c63ea84963cdde27",
@@ -34417,7 +34469,7 @@
       "m2": 73.0,
       "sprat": null,
       "agencija": "stankovicrelestate",
-      "naslov": "Trosoban stan na prodaju, Bulevar Heroja Sa Košara, 320.000€, 73m²",
+      "naslov": "Namesten,lux,useljiv",
       "price_first": 320000.0,
       "price_current": 320000.0,
       "price_changes": [],
@@ -34506,7 +34558,7 @@
       "m2": 88.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Trosoban stan na prodaju, Jurija Gagarina 21, 419.000€, 88m²",
+      "naslov": "LUX penthouse Lastavice, 88 m², terasa, 10. sprat",
       "price_first": 419000.0,
       "price_current": 419000.0,
       "price_changes": [],
@@ -34579,7 +34631,7 @@
         "halo": "2026-12-03"
       },
       "source_ids": {
-        "halo": "5e7badb7d3a7"
+        "halo": "de748f2e6523"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-trosoban-stan-68-m2-bez-provizij/5425648027932?kid=1",
@@ -35194,7 +35246,7 @@
       "m2": 41.0,
       "sprat": null,
       "agencija": "city-hedonia-agencija-za-nekretnine",
-      "naslov": "Jednoiposoban stan na prodaju, Tošin bunar, 189.000€, 41m²",
+      "naslov": "New Minel, Tošin bunar, nov, lux, 1.5, useljiv",
       "price_first": 189000.0,
       "price_current": 189000.0,
       "price_changes": [],
@@ -35534,7 +35586,7 @@
       "m2": 122.0,
       "sprat": null,
       "agencija": "etagi3",
-      "naslov": "Četvorosoban stan na prodaju, Bulevar Heroja sa Košara, 459.000€, 122m²",
+      "naslov": "Luksuzan četvorosoban stan 122 m² – West 65, Novi ",
       "price_first": 459000.0,
       "price_current": 459000.0,
       "price_changes": [],
@@ -35832,7 +35884,8 @@
       "price_first": 310000.0,
       "price_current": 310000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4306
     },
     "eb1826471759ff32": {
       "uid": "eb1826471759ff32",
@@ -35873,7 +35926,8 @@
       "price_first": 409000.0,
       "price_current": 409000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4574
     },
     "f013c14275a10bc5": {
       "uid": "f013c14275a10bc5",
@@ -35914,7 +35968,8 @@
       "price_first": 251375.0,
       "price_current": 251375.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4850
     },
     "99046ee8a638acf9": {
       "uid": "99046ee8a638acf9",
@@ -35955,7 +36010,8 @@
       "price_first": 358314.0,
       "price_current": 358314.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4101
     },
     "3a6707f36c35bc18": {
       "uid": "3a6707f36c35bc18",
@@ -35996,7 +36052,8 @@
       "price_first": 277000.0,
       "price_current": 277000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4349
     },
     "669927bb4ebb388e": {
       "uid": "669927bb4ebb388e",
@@ -36037,7 +36094,8 @@
       "price_first": 154900.0,
       "price_current": 154900.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5958
     },
     "28cb6b74ce5e8db3": {
       "uid": "28cb6b74ce5e8db3",
@@ -36078,7 +36136,8 @@
       "price_first": 480000.0,
       "price_current": 480000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4983
     },
     "aa9bd553fd0963d5": {
       "uid": "aa9bd553fd0963d5",
@@ -36122,7 +36181,7 @@
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-03T03:02:59.488174+00:00",
+  "updated_at": "2026-12-03T05:01:47.223395+00:00",
   "last_run": {
     "4zida": "2026-12-03",
     "nadjidom": "2026-12-03",
