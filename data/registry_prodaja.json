@@ -1940,7 +1940,7 @@
         "nadjidom"
       ],
       "source_ids": {
-        "halo": "cf1c33b74b30",
+        "halo": "c00024aba8a4",
         "4zida": "4zida:6a3d1fce03f83bf12201d7b6",
         "nadjidom": "nadjidom:2377662"
       },
@@ -6885,6 +6885,16 @@
         },
         {
           "date": "2026-12-03",
+          "from": 525000.0,
+          "to": 505000.0
+        },
+        {
+          "date": "2026-12-04",
+          "from": 505000.0,
+          "to": 525000.0
+        },
+        {
+          "date": "2026-12-04",
           "from": 525000.0,
           "to": 505000.0
         },
@@ -36243,7 +36253,8 @@
       "price_first": 280000.0,
       "price_current": 280000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4746
     },
     "c54f3c4882a360cb": {
       "uid": "c54f3c4882a360cb",
@@ -36284,7 +36295,8 @@
       "price_first": 287000.0,
       "price_current": 287000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5035
     },
     "31f8ee0146dc6a98": {
       "uid": "31f8ee0146dc6a98",
@@ -36325,7 +36337,8 @@
       "price_first": 540000.0,
       "price_current": 540000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 5243
     },
     "f2a0345abfb2f29f": {
       "uid": "f2a0345abfb2f29f",
@@ -36366,10 +36379,11 @@
       "price_first": 446000.0,
       "price_current": 446000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 4055
     }
   },
-  "updated_at": "2026-12-04T04:41:24.568698+00:00",
+  "updated_at": "2026-12-04T05:02:32.378282+00:00",
   "last_run": {
     "4zida": "2026-12-03",
     "nadjidom": "2026-12-03",
