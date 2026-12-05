@@ -1,15 +1,14 @@
 {
   "mode": "renta",
   "source": "4zida",
-  "date": "2026-12-04",
-  "scraped_at": "2026-12-04",
+  "date": "2026-12-05",
+  "scraped_at": "2026-12-05",
   "total_raw": 151,
   "total_unique": 108,
   "total_dups": 43,
   "diff_new": [],
   "diff_removed": [
-    "b347fcd01a6c5498",
-    "b1b0095a184d1713"
+    "c1ce4d9838ba758b"
   ],
   "listings": [
     {
@@ -28,11 +27,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 2500.0,
       "promena_cene_pct": 12.0,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|175.0|2800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -56,11 +55,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|81.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -84,7 +83,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 950.0,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-07-02",
@@ -112,11 +111,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65 Kula|123.0|3000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -141,11 +140,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|176.0|3000.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -170,11 +169,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|168.0|3000.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -198,7 +197,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -226,7 +225,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 900.0,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-07-02",
@@ -254,40 +253,12 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|46.0|1100.0",
-      "zgrada_izvor": "naslov",
-      "agencija_izvor": "scraper",
-      "posrednik": true,
-      "tip_prodaje": null,
-      "cena_m2_sumnjiva": false
-    },
-    {
-      "id": "c1ce4d9838ba758b",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-67914/5425647292084?kid=1",
-      "naslov": "Novi Beograd - Soul 64 #69937",
-      "zgrada": "Soul 64",
-      "agencija": "Beostan",
-      "struktura": "2.0",
-      "str_label": null,
-      "m2": 55.0,
-      "cena": 1300.0,
-      "cena_m2": 24,
-      "sprat": null,
-      "izvori": [
-        "halo",
-        "4zida"
-      ],
-      "dana_na_trzistu": 155,
-      "prva_cena": 1300.0,
-      "promena_cene_pct": null,
-      "first_seen": "2026-07-02",
-      "last_seen": "2026-12-03",
-      "dedup_key": "Soul 64|55.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -310,11 +281,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3500.0,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65 Kula|105.0|3000.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -339,7 +310,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -367,11 +338,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|60.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -395,11 +366,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|137.0|3000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -423,11 +394,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Sakura Park|99.0|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -451,11 +422,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 155,
+      "dana_na_trzistu": 156,
       "prva_cena": 3300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|176.0|3300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -480,11 +451,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 4500.0,
       "promena_cene_pct": -20.0,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -508,7 +479,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 950.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-03",
@@ -537,7 +508,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 153,
+      "dana_na_trzistu": 154,
       "prva_cena": 4500.0,
       "promena_cene_pct": -20.0,
       "first_seen": "2026-07-04",
@@ -565,7 +536,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 145,
+      "dana_na_trzistu": 146,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-12",
@@ -593,7 +564,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 128,
+      "dana_na_trzistu": 129,
       "prva_cena": 700.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
@@ -621,7 +592,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 128,
+      "dana_na_trzistu": 129,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
@@ -649,11 +620,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 128,
+      "dana_na_trzistu": 129,
       "prva_cena": 1600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|89.0|1600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -677,7 +648,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 105,
+      "dana_na_trzistu": 106,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-21",
@@ -705,7 +676,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 105,
+      "dana_na_trzistu": 106,
       "prva_cena": 3600.0,
       "promena_cene_pct": -8.3,
       "first_seen": "2026-08-21",
@@ -733,7 +704,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 105,
+      "dana_na_trzistu": 106,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-21",
@@ -762,7 +733,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 104,
+      "dana_na_trzistu": 105,
       "prva_cena": 3600.0,
       "promena_cene_pct": -16.7,
       "first_seen": "2026-08-22",
@@ -791,11 +762,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 104,
+      "dana_na_trzistu": 105,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -820,11 +791,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -848,7 +819,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 94,
+      "dana_na_trzistu": 95,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-01",
@@ -876,11 +847,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 90,
+      "dana_na_trzistu": 91,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -905,11 +876,11 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 90,
+      "dana_na_trzistu": 91,
       "prva_cena": 1900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Elixir Garden|132.0|1900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -933,11 +904,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 86,
+      "dana_na_trzistu": 87,
       "prva_cena": 2700.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|97.0|2700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -961,7 +932,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 85,
+      "dana_na_trzistu": 86,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-10",
@@ -989,11 +960,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 85,
+      "dana_na_trzistu": 86,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|147.0|3600",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1017,7 +988,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 80,
+      "dana_na_trzistu": 81,
       "prva_cena": 2100.0,
       "promena_cene_pct": -4.8,
       "first_seen": "2026-09-15",
@@ -1045,7 +1016,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 77,
+      "dana_na_trzistu": 78,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-18",
@@ -1074,7 +1045,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 73,
+      "dana_na_trzistu": 74,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-22",
@@ -1102,7 +1073,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 73,
+      "dana_na_trzistu": 74,
       "prva_cena": 680.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-22",
@@ -1130,7 +1101,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2650.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
@@ -1158,7 +1129,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 70,
+      "dana_na_trzistu": 71,
       "prva_cena": 2100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
@@ -1186,7 +1157,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 69,
+      "dana_na_trzistu": 70,
       "prva_cena": 2650.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-26",
@@ -1214,7 +1185,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 68,
+      "dana_na_trzistu": 69,
       "prva_cena": 2800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-27",
@@ -1242,7 +1213,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1270,11 +1241,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|55.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1299,11 +1270,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|56.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1327,7 +1298,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1355,7 +1326,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1382,7 +1353,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1409,7 +1380,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1437,7 +1408,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2650,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1464,7 +1435,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1492,11 +1463,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2650,
       "promena_cene_pct": -1.9,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|161.0|2600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1520,7 +1491,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1547,7 +1518,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2500,
       "promena_cene_pct": 20.0,
       "first_seen": "2026-09-30",
@@ -1575,7 +1546,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1604,11 +1575,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|107.0|2200",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1632,7 +1603,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 65,
+      "dana_na_trzistu": 66,
       "prva_cena": 1000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-09-30",
@@ -1661,11 +1632,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1689,7 +1660,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 60,
+      "dana_na_trzistu": 61,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-05",
@@ -1717,7 +1688,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 58,
+      "dana_na_trzistu": 59,
       "prva_cena": 2650,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
@@ -1746,7 +1717,7 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 58,
+      "dana_na_trzistu": 59,
       "prva_cena": 1100,
       "promena_cene_pct": -9.1,
       "first_seen": "2026-10-07",
@@ -1773,7 +1744,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-08",
@@ -1801,11 +1772,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 2200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Soul 64|117.0|2200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1828,7 +1799,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 1050,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
@@ -1856,7 +1827,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 40,
+      "dana_na_trzistu": 41,
       "prva_cena": 3000.0,
       "promena_cene_pct": -16.7,
       "first_seen": "2026-10-25",
@@ -1884,11 +1855,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 40,
+      "dana_na_trzistu": 41,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|65.0|1300",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1912,7 +1883,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -1939,7 +1910,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -1967,7 +1938,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 34,
+      "dana_na_trzistu": 35,
       "prva_cena": 850.0,
       "promena_cene_pct": -9.4,
       "first_seen": "2026-10-31",
@@ -1995,11 +1966,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 34,
+      "dana_na_trzistu": 35,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2023,7 +1994,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 34,
+      "dana_na_trzistu": 35,
       "prva_cena": 2600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
@@ -2051,7 +2022,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-01",
@@ -2078,7 +2049,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 2600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-01",
@@ -2106,7 +2077,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 31,
+      "dana_na_trzistu": 32,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -2134,11 +2105,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Belvil|69.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2162,11 +2133,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1000.0,
       "promena_cene_pct": 10.0,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "The One|42.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2190,7 +2161,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -2217,7 +2188,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -2244,7 +2215,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -2271,7 +2242,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -2300,7 +2271,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
@@ -2328,11 +2299,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 800.0,
       "promena_cene_pct": -12.5,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|34.0|700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2356,11 +2327,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|68.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2384,11 +2355,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2411,7 +2382,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-08",
@@ -2420,6 +2391,34 @@
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": null,
       "posrednik": null,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "892a3dd84af71647",
+      "url": "https://www.4zida.rs/izdavanje-stanova/a-blok-blok-67a-novi-beograd-beograd/dvosoban-stan/6aef9ae2c0d4d805e20787a8",
+      "naslov": "Dvosoban stan sa garažnim mestom - A blok, Novi Be",
+      "zgrada": "A Blok",
+      "agencija": "Art Nekretnine",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 50.0,
+      "cena": 1000.0,
+      "cena_m2": 20,
+      "sprat": null,
+      "izvori": [
+        "4zida",
+        "halo"
+      ],
+      "dana_na_trzistu": 27,
+      "prva_cena": 950,
+      "promena_cene_pct": 5.3,
+      "first_seen": "2026-11-08",
+      "last_seen": "2026-12-05",
+      "dedup_key": "A Blok|50.0|1000.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     },
@@ -2439,11 +2438,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 24,
+      "dana_na_trzistu": 25,
       "prva_cena": 2000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|95.0|2000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2467,7 +2466,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
@@ -2495,11 +2494,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Lux 51|71.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2523,7 +2522,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
@@ -2551,11 +2550,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2579,7 +2578,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-12",
@@ -2607,11 +2606,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2634,7 +2633,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-12",
@@ -2662,11 +2661,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 21,
+      "dana_na_trzistu": 22,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|55.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2690,11 +2689,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 21,
+      "dana_na_trzistu": 22,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65 Kula|68.0|1800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2718,11 +2717,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65 Kula|96.0|2000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -2745,7 +2744,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
@@ -2774,7 +2773,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -2802,11 +2801,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600",
       "zgrada_izvor": "opis",
       "agencija_izvor": "opis_kanon",
@@ -2829,7 +2828,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -2856,7 +2855,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -2884,11 +2883,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Soul 64|53.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -2911,7 +2910,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
@@ -2939,11 +2938,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 15,
+      "dana_na_trzistu": 16,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|71.0|1250.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2967,7 +2966,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-20",
@@ -2995,11 +2994,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 2200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Soul 64|115.0|2200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3022,7 +3021,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-11-20",
@@ -3049,7 +3048,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-21",
@@ -3076,7 +3075,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-22",
@@ -3104,7 +3103,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -3133,11 +3132,11 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|97.5|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3161,11 +3160,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|77.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3189,7 +3188,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 850.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -3217,7 +3216,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -3245,11 +3244,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|70.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3272,7 +3271,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -3299,7 +3298,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -3327,11 +3326,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Wellport|86.0|1900",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -3355,11 +3354,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1050,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Soul 64|30.47|1050",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3382,7 +3381,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 700,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -3409,7 +3408,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -3437,11 +3436,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Belvil|61.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3464,7 +3463,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
@@ -3491,7 +3490,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
@@ -3519,7 +3518,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1350.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
@@ -3547,11 +3546,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|148.0|3600",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3575,11 +3574,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|63.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -3603,11 +3602,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 860.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Elixir Garden|53.0|860.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3631,11 +3630,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1050.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|50.0|1050.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3659,11 +3658,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|63.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3687,11 +3686,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|63.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3715,11 +3714,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Airport Garden|46.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3742,7 +3741,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -3769,7 +3768,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -3797,11 +3796,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|63.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3825,11 +3824,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Savada|65.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3853,11 +3852,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1150.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "The One|81.0|1150.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3881,11 +3880,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "West 65|63.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3909,11 +3908,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Zepterra|57.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3936,7 +3935,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -3963,7 +3962,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -3990,7 +3989,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -4017,7 +4016,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -4044,7 +4043,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 650,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -4072,11 +4071,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "Savada|58.0|900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4100,11 +4099,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "dedup_key": "A Blok|58.0|900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4127,7 +4126,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -4154,7 +4153,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -4181,7 +4180,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -4208,7 +4207,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
