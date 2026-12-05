@@ -41760,7 +41760,7 @@
         "halo": "2026-12-05"
       },
       "source_ids": {
-        "halo": "66f7ec2059df"
+        "halo": "1765b35a3613"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---bel-mondo-west-65-69704/5425647949561?kid=4",
@@ -48633,7 +48633,7 @@
         "4zida": "2026-12-03"
       },
       "source_ids": {
-        "halo": "8f64aa1efe55",
+        "halo": "618a2b640e9f",
         "4zida": "4zida:6b1080888f74017a3b09348b"
       },
       "source_urls": [
@@ -49221,7 +49221,7 @@
         "halo": "2026-12-05"
       },
       "source_ids": {
-        "halo": "4c98e55cd3bc"
+        "halo": "47b09a56febc"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---new-minel-69969/5425648079896?kid=1",
@@ -49363,7 +49363,8 @@
       "price_first": 1200.0,
       "price_current": 1200.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 25
     },
     "5e3451059d1dff06": {
       "uid": "5e3451059d1dff06",
@@ -49404,7 +49405,8 @@
       "price_first": 950.0,
       "price_current": 950.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "108a0cc59bce2564": {
       "uid": "108a0cc59bce2564",
@@ -49445,7 +49447,8 @@
       "price_first": 1000.0,
       "price_current": 1000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 22
     },
     "71b19c3c45c4e8b1": {
       "uid": "71b19c3c45c4e8b1",
@@ -49486,7 +49489,8 @@
       "price_first": 1500.0,
       "price_current": 1500.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "c9dedde38a709d05": {
       "uid": "c9dedde38a709d05",
@@ -49527,7 +49531,8 @@
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 16
     },
     "95eccfb0c2a174fc": {
       "uid": "95eccfb0c2a174fc",
@@ -49568,7 +49573,8 @@
       "price_first": 1000.0,
       "price_current": 1000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 29
     },
     "fc3b86fd34f488b9": {
       "uid": "fc3b86fd34f488b9",
@@ -49609,7 +49615,8 @@
       "price_first": 1800.0,
       "price_current": 1800.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 25
     },
     "4e2804b0fe050e4a": {
       "uid": "4e2804b0fe050e4a",
@@ -49650,10 +49657,52 @@
       "price_first": 800.0,
       "price_current": 800.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 18
+    },
+    "257c6b00050aba0c": {
+      "uid": "257c6b00050aba0c",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "82029074222bd1cd",
+      "fp_loose_all": [
+        "82029074222bd1cd"
+      ],
+      "fp_nosprat": "9a4ebcd4bb0fd68c",
+      "fp_nosprat_all": [
+        "9a4ebcd4bb0fd68c"
+      ],
+      "fp_strict_all": [
+        "e31d63f3ce372ffd"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-05"
+      },
+      "source_ids": {
+        "halo": "96efb1722644"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-69993/5425648089771?kid=1"
+      ],
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 78.0,
+      "sprat": null,
+      "agencija": "beostan",
+      "naslov": "Novi Beograd - Soul 64 #69993",
+      "price_first": 1200.0,
+      "price_current": 1200.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-05T05:03:58.067572+00:00",
+  "updated_at": "2026-12-05T12:25:25.490554+00:00",
   "last_run": {
     "4zida": "2026-12-03",
     "nadjidom": "2026-12-03",

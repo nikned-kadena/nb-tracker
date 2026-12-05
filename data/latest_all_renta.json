@@ -3,8 +3,8 @@
   "source": "all",
   "date": "2026-12-05",
   "scraped_at": "2026-12-05",
-  "total_raw": 266,
-  "total_unique": 190,
+  "total_raw": 267,
+  "total_unique": 191,
   "total_dups": 76,
   "diff_new": [
     "e132943308b95b2d",
@@ -14,7 +14,8 @@
     "c9dedde38a709d05",
     "95eccfb0c2a174fc",
     "fc3b86fd34f488b9",
-    "4e2804b0fe050e4a"
+    "4e2804b0fe050e4a",
+    "257c6b00050aba0c"
   ],
   "diff_removed": [
     "c1ce4d9838ba758b",
@@ -7333,6 +7334,33 @@
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "dedup_key": "Belvil|45.0|800.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "257c6b00050aba0c",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---soul-64-69993/5425648089771?kid=1",
+      "naslov": "Novi Beograd - Soul 64 #69993",
+      "zgrada": "Soul 64",
+      "agencija": "Beostan",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 78.0,
+      "cena": 1200.0,
+      "cena_m2": 15,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1200.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "dedup_key": "Soul 64|78.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
