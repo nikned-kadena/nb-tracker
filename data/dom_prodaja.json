@@ -3,14 +3,14 @@
   "generated": "2026-12-06",
   "pocetak_pracenja": "2026-06-29",
   "ukupno": {
-    "n_zavrseni": 492,
-    "n_aktivni": 289,
+    "n_zavrseni": 491,
+    "n_aktivni": 290,
     "dom_medijana": 53,
     "metod": "kaplan-meier",
     "pouzdano": true,
     "naivna_medijana_samo_skinuti": 23,
     "starost_aktivnih_medijana": 67,
-    "udeo_jos_u_ponudi": 0.183,
+    "udeo_jos_u_ponudi": 0.1875,
     "udeo_aktivnih_pct": 37,
     "skinuti_p25": 9,
     "skinuti_p75": 56,
@@ -1742,18 +1742,18 @@
       ]
     },
     "West 65 Kula": {
-      "n_zavrseni": 37,
-      "n_aktivni": 12,
+      "n_zavrseni": 36,
+      "n_aktivni": 13,
       "dom_medijana": 52,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 38,
-      "starost_aktivnih_medijana": 98,
-      "udeo_jos_u_ponudi": 0.1177,
-      "udeo_aktivnih_pct": 24,
+      "naivna_medijana_samo_skinuti": 34,
+      "starost_aktivnih_medijana": 130,
+      "udeo_jos_u_ponudi": 0.1569,
+      "udeo_aktivnih_pct": 27,
       "skinuti_p25": 14,
       "skinuti_p75": 83,
-      "brzo_do_30d": 46,
+      "brzo_do_30d": 47,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1875,10 +1875,6 @@
         {
           "dan": 156,
           "preziveli": 0.1569
-        },
-        {
-          "dan": 159,
-          "preziveli": 0.1177
         }
       ]
     },
@@ -2144,14 +2140,14 @@
       ]
     },
     "nepoznato": {
-      "n_zavrseni": 440,
-      "n_aktivni": 246,
+      "n_zavrseni": 439,
+      "n_aktivni": 247,
       "dom_medijana": 52,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 23,
       "starost_aktivnih_medijana": 67,
-      "udeo_jos_u_ponudi": 0.1866,
+      "udeo_jos_u_ponudi": 0.1912,
       "udeo_aktivnih_pct": 36,
       "skinuti_p25": 9,
       "skinuti_p75": 56,
@@ -2385,10 +2381,6 @@
         {
           "dan": 156,
           "preziveli": 0.1959
-        },
-        {
-          "dan": 159,
-          "preziveli": 0.1866
         }
       ]
     },
@@ -2460,33 +2452,33 @@
   "cena_vs_dom": [
     {
       "kvartil": "najjeftiniji 25%",
-      "n": 123,
-      "cena_medijana": 184000,
+      "n": 122,
+      "cena_medijana": 183950,
       "dom_medijana": 16
     },
     {
       "kvartil": "25-50%",
-      "n": 123,
-      "cena_medijana": 275400,
+      "n": 122,
+      "cena_medijana": 275000,
       "dom_medijana": 24
     },
     {
       "kvartil": "50-75%",
-      "n": 123,
+      "n": 122,
       "cena_medijana": 380000,
-      "dom_medijana": 23
+      "dom_medijana": 22
     },
     {
       "kvartil": "najskuplji 25%",
-      "n": 123,
-      "cena_medijana": 549990,
+      "n": 125,
+      "cena_medijana": 540000,
       "dom_medijana": 31
     }
   ],
   "cene": {
     "oglasa_sa_promenom": 184,
-    "ukupno_snizenja": 604,
-    "prosecno_snizenje_pct": 4.0
+    "ukupno_snizenja": 610,
+    "prosecno_snizenje_pct": 4.1
   },
   "izvori": {
     "halo": 703,
