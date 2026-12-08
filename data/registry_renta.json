@@ -10660,9 +10660,9 @@
     "c20ba65c2433f1e5": {
       "uid": "c20ba65c2433f1e5",
       "first_seen": "2026-07-07",
-      "last_seen": "2026-07-13",
-      "is_active": false,
-      "deactivated_at": "2026-07-29",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "cfb417341d0338b5",
       "fp_strict_all": [
         "0e2691649ed4e6f5"
@@ -10686,9 +10686,16 @@
       "price_first": 1200.0,
       "price_current": 1200.0,
       "price_changes": [],
-      "days_listed": 22,
+      "days_listed": 154,
       "cena_m2": 22,
-      "deactivation_uncertain": true
+      "deactivation_uncertain": true,
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "fp_nosprat_all": [
+        "13b33425338db41b"
+      ],
+      "fp_nosprat": "13b33425338db41b"
     },
     "1a8fb402d2bf0e77": {
       "uid": "1a8fb402d2bf0e77",
@@ -30092,9 +30099,9 @@
     "a35e34e62194efe1": {
       "uid": "a35e34e62194efe1",
       "first_seen": "2026-10-03",
-      "last_seen": "2026-10-19",
-      "is_active": false,
-      "deactivated_at": "2026-10-21",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "0c6ac36ead38aa52",
       "fp_loose_all": [
         "0c6ac36ead38aa52"
@@ -30104,21 +30111,24 @@
         "6ed4f1615ccd7ae4"
       ],
       "fp_strict_all": [
-        "fc93be733829010c"
+        "fc93be733829010c",
+        "409108c4d77ff859"
       ],
       "sources": [
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-10-19"
+        "halo": "2026-12-08"
       },
       "source_ids": {
-        "halo": "a27b575286a7"
+        "halo": "efd64eb7b91b"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4977/5425647758860?kid=4",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4977/5425647758860?kid=1",
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4997/5425647792289?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4997/5425647792289?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id5154/5425648106402?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id5154/5425648106402?kid=1"
       ],
       "zgrada": "Soul 64",
       "struktura": "2.0",
@@ -30126,12 +30136,18 @@
       "m2": 55.0,
       "sprat": null,
       "agencija": "PropertyBroker",
-      "naslov": "Soul 64, premium, odmah useljiv ID#4997",
+      "naslov": "Soul 64, premium, odmah useljiv ID#5154",
       "price_first": 1300.0,
-      "price_current": 1300.0,
-      "price_changes": [],
-      "days_listed": 18,
-      "cena_m2": 24
+      "price_current": 1250.0,
+      "price_changes": [
+        {
+          "date": "2026-12-08",
+          "from": 1300.0,
+          "to": 1250.0
+        }
+      ],
+      "days_listed": 66,
+      "cena_m2": 23
     },
     "d013939ef3c9c1df": {
       "uid": "d013939ef3c9c1df",
@@ -48694,7 +48710,7 @@
     "f9bb9fd911819cba": {
       "uid": "f9bb9fd911819cba",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "d30b4d9a4cfe2f84",
@@ -48709,24 +48725,28 @@
         "486676cea32a9348"
       ],
       "sources": [
-        "4zida"
+        "4zida",
+        "halo"
       ],
       "last_seen_src": {
-        "4zida": "2026-12-07"
+        "4zida": "2026-12-07",
+        "halo": "2026-12-08"
       },
       "source_ids": {
-        "4zida": "4zida:6b0e8ebcf82efe4f3f0066f3"
+        "4zida": "4zida:6b0e8ebcf82efe4f3f0066f3",
+        "halo": "65f0bd29917b"
       },
       "source_urls": [
-        "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6b0e8ebcf82efe4f3f0066f3"
+        "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6b0e8ebcf82efe4f3f0066f3",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/noviji-airport-city-2-0-zepterra-57m2-lux-gar/5425648103958?kid=4"
       ],
       "zgrada": "Zepterra",
       "struktura": "2.0",
       "str_label": "Dvosoban",
       "m2": 57.0,
       "sprat": null,
-      "agencija": null,
-      "naslov": "Dvosoban stan za izdavanje, Tadije Sondermajera, 1.200€, 57m²",
+      "agencija": "danos",
+      "naslov": "Noviji Airport City, 2.0,Zepterra 57m2, Lux,Garaža",
       "price_first": 1200,
       "price_current": 1200,
       "price_changes": [],
@@ -49951,7 +49971,8 @@
         "cd10396e118eeaa3"
       ],
       "fp_strict_all": [
-        "2824e3af401841c9"
+        "2824e3af401841c9",
+        "35c44b2685eb3a6a"
       ],
       "sources": [
         "halo",
@@ -49977,10 +49998,16 @@
       "agencija": "profitim",
       "naslov": "Belvil, 1,5, 45m2, VII, sređen i opremljen",
       "price_first": 800.0,
-      "price_current": 800.0,
-      "price_changes": [],
+      "price_current": 700.0,
+      "price_changes": [
+        {
+          "date": "2026-12-08",
+          "from": 800.0,
+          "to": 700.0
+        }
+      ],
       "days_listed": 3,
-      "cena_m2": 18
+      "cena_m2": 16
     },
     "257c6b00050aba0c": {
       "uid": "257c6b00050aba0c",
@@ -50747,7 +50774,8 @@
       "price_first": 1200.0,
       "price_current": 1200.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 16
     },
     "f95e5e19285d9299": {
       "uid": "f95e5e19285d9299",
@@ -50788,10 +50816,95 @@
       "price_first": 1100.0,
       "price_current": 1100.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 26
+    },
+    "bc8836d608b7ffbd": {
+      "uid": "bc8836d608b7ffbd",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "0c6ac36ead38aa52",
+      "fp_loose_all": [
+        "0c6ac36ead38aa52"
+      ],
+      "fp_nosprat": "6ed4f1615ccd7ae4",
+      "fp_nosprat_all": [
+        "6ed4f1615ccd7ae4"
+      ],
+      "fp_strict_all": [
+        "266dcfe173683eba"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "4f9bb880b49c"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id5153/5425648106403?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id5153/5425648106403?kid=1"
+      ],
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 55.0,
+      "sprat": null,
+      "agencija": "PropertyBroker",
+      "naslov": "Soul 64, premium, odmah useljiv ID#5153",
+      "price_first": 1200.0,
+      "price_current": 1200.0,
+      "price_changes": [],
+      "cena_m2": 22,
+      "days_listed": 0
+    },
+    "b7feb0c09caba374": {
+      "uid": "b7feb0c09caba374",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "e1edaaf5a03fe445",
+      "fp_loose_all": [
+        "e1edaaf5a03fe445"
+      ],
+      "fp_nosprat": "69bc919b3bfcca7f",
+      "fp_nosprat_all": [
+        "69bc919b3bfcca7f"
+      ],
+      "fp_strict_all": [
+        "fe589a8e53efea58"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "c05a3e6a0971"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/55-m-za-zivot-ili-pp-fleksibilni-uslovi/5425647237674?kid=3"
+      ],
+      "zgrada": "Airport Garden",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 55.0,
+      "sprat": null,
+      "agencija": "Premiumproperties",
+      "naslov": "55 m² za život ili PP fleksibilni uslovi ",
+      "price_first": 850.0,
+      "price_current": 850.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-08T05:03:41.063538+00:00",
+  "updated_at": "2026-12-08T14:48:24.946302+00:00",
   "last_run": {
     "4zida": "2026-12-07",
     "nadjidom": "2026-12-07",

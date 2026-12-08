@@ -32259,9 +32259,9 @@
     "f916000d89983d8e": {
       "uid": "f916000d89983d8e",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-06",
-      "is_active": false,
-      "deactivated_at": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "15c0849306c90eed",
       "fp_loose_all": [
         "15c0849306c90eed"
@@ -32279,10 +32279,10 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-06"
+        "halo": "2026-12-08"
       },
       "source_ids": {
-        "halo": "18fa60423ce7"
+        "halo": "a0aba1a664a4"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/odlican-trosoban-stan--elixir-garden--west-65/5425647931351?kid=4",
@@ -37139,9 +37139,132 @@
       "price_current": 534700,
       "price_changes": [],
       "days_listed": 1
+    },
+    "b3b205c1ef8dd6da": {
+      "uid": "b3b205c1ef8dd6da",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "6d84511726f612cb",
+      "fp_loose_all": [
+        "6d84511726f612cb"
+      ],
+      "fp_nosprat": "101b54849b506d54",
+      "fp_nosprat_all": [
+        "101b54849b506d54"
+      ],
+      "fp_strict_all": [
+        "dda5e756688cb495"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "e46366275fea"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/tosin-bunar-novi-beogard-new-minel-67m2-nov/5425648028210"
+      ],
+      "zgrada": "New Minel",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 67.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Tošin Bunar, Novi Beogard, NEW MINEL 67m2 nov",
+      "price_first": 247900.0,
+      "price_current": 247900.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "3f0aa078824135d1": {
+      "uid": "3f0aa078824135d1",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "dc876001d2b3ffec",
+      "fp_loose_all": [
+        "dc876001d2b3ffec"
+      ],
+      "fp_nosprat": "9cfe6f6a3bc83fe9",
+      "fp_nosprat_all": [
+        "9cfe6f6a3bc83fe9"
+      ],
+      "fp_strict_all": [
+        "05e442915b859f65"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "3cbbf11d1904"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/nov-west-65-zeptera-penthouse-122m2/5425647933978?kid=4"
+      ],
+      "zgrada": "Zepterra",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 122.0,
+      "sprat": null,
+      "agencija": null,
+      "naslov": "Nov, West 65 Zeptera Penthouse 122m2",
+      "price_first": 454000.0,
+      "price_current": 454000.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "26f92317e00a6f16": {
+      "uid": "26f92317e00a6f16",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "5e5d7614cad3fb7d",
+      "fp_loose_all": [
+        "5e5d7614cad3fb7d"
+      ],
+      "fp_nosprat": "40e6ad89a0100563",
+      "fp_nosprat_all": [
+        "40e6ad89a0100563"
+      ],
+      "fp_strict_all": [
+        "76921f098169d761"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-08"
+      },
+      "source_ids": {
+        "halo": "14f7a6cf48d7"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/trosoban-stan-90-m-u-kompleksu-west-65-novi-b/5425648106385?kid=1"
+      ],
+      "zgrada": "West 65",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 90.0,
+      "sprat": null,
+      "agencija": "SBSproperties",
+      "naslov": "Trosoban stan 90 m² u kompleksu West 65, Novi Beog",
+      "price_first": 450000.0,
+      "price_current": 450000.0,
+      "price_changes": [],
+      "days_listed": 0
     }
   },
-  "updated_at": "2026-12-08T05:02:35.404136+00:00",
+  "updated_at": "2026-12-08T14:46:54.888706+00:00",
   "last_run": {
     "4zida": "2026-12-07",
     "nadjidom": "2026-12-07",
