@@ -1,21 +1,21 @@
 {
   "mode": "renta",
   "source": "all",
-  "date": "2026-12-13",
-  "scraped_at": "2026-12-13",
-  "total_raw": 276,
-  "total_unique": 188,
-  "total_dups": 88,
+  "date": "2026-12-14",
+  "scraped_at": "2026-12-14",
+  "total_raw": 283,
+  "total_unique": 194,
+  "total_dups": 89,
   "diff_new": [
-    "85d30552079f209f",
-    "57310142a8d9f72a",
-    "ad6404b25eab4606"
+    "6f80025ccf11ebfb",
+    "2866880a777e742c",
+    "a80a04af735fe5de",
+    "4b80c698804615c7",
+    "6a19e3cca6d9d4df"
   ],
   "diff_removed": [
-    "6f0bfc7b384687bf",
-    "61dd6b6372353097",
-    "fc44275ecaf75799",
-    "060e4b3a6e6ca06e"
+    "e8d48ab976c818fc",
+    "9fe9339ea104cac8"
   ],
   "listings": [
     {
@@ -34,11 +34,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 2500.0,
       "promena_cene_pct": 12.0,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|175.0|2800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -62,11 +62,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|81.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -90,7 +90,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 950.0,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-07-02",
@@ -105,7 +105,7 @@
     {
       "id": "f4f37eeac9f92d76",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-tower-izdavanje-nov-lux-prostran-4-0-sta/5425645291321?kid=3",
-      "naslov": "Četvorosoban stan za izdavanje, Omladinskih brigada, 3.000€, 123m²",
+      "naslov": "West Tower, izdavanje, nov, lux, prostran 4.0 stan",
       "zgrada": "West 65 Kula",
       "agencija": "Hedonia",
       "struktura": "4.0",
@@ -118,13 +118,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|123.0|3000.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -145,11 +145,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 2000.0,
       "promena_cene_pct": -17.5,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|75.0|1650.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -172,11 +172,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|60.0|800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -201,7 +201,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -230,11 +230,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|168.0|3000.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -258,7 +258,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -286,7 +286,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 900.0,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-07-02",
@@ -301,7 +301,7 @@
     {
       "id": "a9a3ae289237094d",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-2-0/5425646915108?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Đorđa Stanojevića, 1.100€, 46m²",
+      "naslov": "Airport garden 2.0",
       "zgrada": "Airport Garden",
       "agencija": "Etagi",
       "struktura": "2.0",
@@ -314,13 +314,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|46.0|1100.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -342,7 +342,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3500.0,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-07-02",
@@ -371,7 +371,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -399,7 +399,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -427,7 +427,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -454,7 +454,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -482,7 +482,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
@@ -510,11 +510,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 164,
+      "dana_na_trzistu": 165,
       "prva_cena": 3300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|176.0|3300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -525,7 +525,7 @@
     {
       "id": "ca20cc9e14f74d40",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-duplex-penthaus-garaza-id-22505/5425644503858?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Jurija Gagarina, 3.600€, 148m²",
+      "naslov": "A blok, duplex, penthaus, garaža, ID 22505",
       "zgrada": "A Blok",
       "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
@@ -539,13 +539,13 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 163,
+      "dana_na_trzistu": 164,
       "prva_cena": 4500.0,
       "promena_cene_pct": -20.0,
       "first_seen": "2026-07-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|148.0|3600.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -567,7 +567,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 163,
+      "dana_na_trzistu": 164,
       "prva_cena": 950.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-03",
@@ -596,7 +596,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 162,
+      "dana_na_trzistu": 163,
       "prva_cena": 4500.0,
       "promena_cene_pct": -20.0,
       "first_seen": "2026-07-04",
@@ -623,11 +623,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 159,
+      "dana_na_trzistu": 160,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|55.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -650,11 +650,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 157,
+      "dana_na_trzistu": 158,
       "prva_cena": 1500.0,
       "promena_cene_pct": -6.7,
       "first_seen": "2026-07-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|81.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -678,7 +678,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 154,
+      "dana_na_trzistu": 155,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-12",
@@ -706,7 +706,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 137,
+      "dana_na_trzistu": 138,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
@@ -733,11 +733,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 137,
+      "dana_na_trzistu": 138,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-07-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|124.0|3000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -761,7 +761,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 114,
+      "dana_na_trzistu": 115,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-21",
@@ -788,11 +788,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 114,
+      "dana_na_trzistu": 115,
       "prva_cena": 1200.0,
       "promena_cene_pct": -8.3,
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Zepterra|60.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -816,7 +816,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 114,
+      "dana_na_trzistu": 115,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-21",
@@ -844,7 +844,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 114,
+      "dana_na_trzistu": 115,
       "prva_cena": 3600.0,
       "promena_cene_pct": -8.3,
       "first_seen": "2026-08-21",
@@ -872,7 +872,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 114,
+      "dana_na_trzistu": 115,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-21",
@@ -887,27 +887,27 @@
     {
       "id": "d835fb27b6d2f93c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---airport-garden-68672/5425647558575?kid=1",
-      "naslov": "Izdavanje, Stan, Tošin bunar",
+      "naslov": "Novi Beograd - Airport Garden #69712",
       "zgrada": "Airport Garden",
-      "agencija": "Alfa Sistem Nekretnine",
+      "agencija": "Beostan",
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
-      "cena_m2": 18,
+      "cena": 1350.0,
+      "cena_m2": 19,
       "sprat": "7",
       "izvori": [
         "halo",
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 113,
+      "dana_na_trzistu": 114,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 8.0,
       "first_seen": "2026-08-22",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1350.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -928,11 +928,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 112,
+      "dana_na_trzistu": 113,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|53.86|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -949,20 +949,20 @@
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
-      "cena_m2": 18,
+      "cena": 1350.0,
+      "cena_m2": 19,
       "sprat": "7",
       "izvori": [
         "halo",
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 108,
+      "dana_na_trzistu": 109,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 8.0,
       "first_seen": "2026-08-27",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -984,11 +984,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 106,
+      "dana_na_trzistu": 107,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-08-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1012,7 +1012,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 106,
+      "dana_na_trzistu": 107,
       "prva_cena": 2200.0,
       "promena_cene_pct": 4.5,
       "first_seen": "2026-08-29",
@@ -1040,7 +1040,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 103,
+      "dana_na_trzistu": 104,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-01",
@@ -1068,7 +1068,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 103,
+      "dana_na_trzistu": 104,
       "prva_cena": 1350.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-01",
@@ -1083,7 +1083,7 @@
     {
       "id": "886e40bdd38d7849",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-airport-garden-djordja-stanojevi/5425647590357?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Đorđa Stanojevića, 1.250€, 71m²",
+      "naslov": "Novi Beograd, Airport Garden, Đorđa Stanojevića, 7",
       "zgrada": "Airport Garden",
       "agencija": "Atase Nekretnine",
       "struktura": "3.0",
@@ -1096,13 +1096,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|71.0|1250.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1113,7 +1113,7 @@
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/elixir-garden-4-0-130m2-v-sredjen-i-opremljen/5425647626791?kid=1",
       "naslov": "Elixir garden, 4,0, 130m2, V, sređen i opremljen",
       "zgrada": "Elixir Garden",
-      "agencija": "Profitim Nekretnine",
+      "agencija": "Profitim",
       "struktura": "4.0",
       "str_label": null,
       "m2": 132.0,
@@ -1125,11 +1125,11 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 99,
+      "dana_na_trzistu": 100,
       "prva_cena": 1900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Elixir Garden|132.0|1900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1153,11 +1153,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 95,
+      "dana_na_trzistu": 96,
       "prva_cena": 2900.0,
       "promena_cene_pct": -6.9,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|194.0|2700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1181,11 +1181,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 95,
+      "dana_na_trzistu": 96,
       "prva_cena": 2700.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|97.0|2700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1208,11 +1208,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 94,
+      "dana_na_trzistu": 95,
       "prva_cena": 4000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|213.0|4000.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
@@ -1236,7 +1236,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 94,
+      "dana_na_trzistu": 95,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-10",
@@ -1251,7 +1251,7 @@
     {
       "id": "9858e1d0f48297a9",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-vrhunski-penthouse-2-garaze-id4905/5425647651486?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Jurija Gagarina, 3.600€, 147m²",
+      "naslov": "A blok, vrhunski penthouse, 2 garaže ID#4905",
       "zgrada": "A Blok",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -1264,13 +1264,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 94,
+      "dana_na_trzistu": 95,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|147.0|3600",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1292,7 +1292,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 89,
+      "dana_na_trzistu": 90,
       "prva_cena": 2100.0,
       "promena_cene_pct": -4.8,
       "first_seen": "2026-09-15",
@@ -1319,11 +1319,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 88,
+      "dana_na_trzistu": 89,
       "prva_cena": 3600.0,
       "promena_cene_pct": -8.3,
       "first_seen": "2026-09-16",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|205.0|3300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1347,7 +1347,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 86,
+      "dana_na_trzistu": 87,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-18",
@@ -1376,7 +1376,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 82,
+      "dana_na_trzistu": 83,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-22",
@@ -1391,7 +1391,7 @@
     {
       "id": "7c5042b69324b1e3",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4951/5425647719269?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih brigada, 1.200€, 55m²",
+      "naslov": "Soul 64, premium, odmah useljiv ID#5153",
       "zgrada": "Soul 64",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -1404,13 +1404,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 80,
+      "dana_na_trzistu": 81,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1200.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1432,7 +1432,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 79,
+      "dana_na_trzistu": 80,
       "prva_cena": 2650.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
@@ -1460,7 +1460,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 79,
+      "dana_na_trzistu": 80,
       "prva_cena": 2100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
@@ -1487,11 +1487,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 79,
+      "dana_na_trzistu": 80,
       "prva_cena": 3000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|100.0|3000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1515,7 +1515,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 78,
+      "dana_na_trzistu": 79,
       "prva_cena": 2650.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-26",
@@ -1543,7 +1543,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 77,
+      "dana_na_trzistu": 78,
       "prva_cena": 2800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-27",
@@ -1570,11 +1570,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|88.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1597,11 +1597,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1625,7 +1625,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 900.0,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-09-30",
@@ -1653,11 +1653,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|55.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -1680,7 +1680,7 @@
       "izvori": [
         "nadjidom"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2400,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1695,7 +1695,7 @@
     {
       "id": "fb5baa1207edc3a5",
       "url": "https://www.nadjidom.com/sr/details/2328893/Beograd-Novi+Beograd-Blok+67a-Izdavanje-Stan.html",
-      "naslov": "Dvosoban stan za izdavanje, Jurija Gagarina, 1.000€, 56m²",
+      "naslov": "Novi Beograd - A blok #69916",
       "zgrada": "A Blok",
       "agencija": "Beostan",
       "struktura": "2.0",
@@ -1709,13 +1709,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|56.0|1000",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -1737,7 +1737,7 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1765,7 +1765,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1792,7 +1792,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1820,7 +1820,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2650,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1847,7 +1847,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1875,7 +1875,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2650,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1903,7 +1903,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1400,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-09-30",
@@ -1930,7 +1930,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2500,
       "promena_cene_pct": 20.0,
       "first_seen": "2026-09-30",
@@ -1959,7 +1959,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
@@ -1988,11 +1988,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|107.0|2200",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2016,7 +2016,7 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 74,
+      "dana_na_trzistu": 75,
       "prva_cena": 1000,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-09-30",
@@ -2031,7 +2031,7 @@
     {
       "id": "a35e34e62194efe1",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-odmah-useljiv-id4977/5425647758860?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih brigada, 1.250€, 55m²",
+      "naslov": "Soul 64, premium, odmah useljiv ID#5154",
       "zgrada": "Soul 64",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -2044,13 +2044,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 71,
+      "dana_na_trzistu": 72,
       "prva_cena": 1300.0,
       "promena_cene_pct": -3.8,
       "first_seen": "2026-10-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1250.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -2059,9 +2059,9 @@
     {
       "id": "f8171857503ef0e4",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/ekskluzivan-3-0-duplex-od-148m2-a-blok/5425647264776?kid=1",
-      "naslov": "A BLOK | Ekskluzivan dupleks penthaus | 148 m² | Dve terase",
+      "naslov": "Ekskluzivan 3.0 duplex od 148m2, A Blok",
       "zgrada": "A Blok",
-      "agencija": "Ambijent Nekretnine",
+      "agencija": "Sonata Properties",
       "struktura": "3.0",
       "str_label": null,
       "m2": 148.0,
@@ -2073,11 +2073,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|148.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2101,7 +2101,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 69,
+      "dana_na_trzistu": 70,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-05",
@@ -2129,11 +2129,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 68,
+      "dana_na_trzistu": 69,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|106.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2156,11 +2156,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 67,
+      "dana_na_trzistu": 68,
       "prva_cena": 680.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|39.0|680.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -2183,7 +2183,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 66,
+      "dana_na_trzistu": 67,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-08",
@@ -2210,11 +2210,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 64,
+      "dana_na_trzistu": 65,
       "prva_cena": 2000.0,
       "promena_cene_pct": -10.0,
       "first_seen": "2026-10-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|82.0|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2237,11 +2237,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 61,
+      "dana_na_trzistu": 62,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2264,11 +2264,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 61,
+      "dana_na_trzistu": 62,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|66.0|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2291,11 +2291,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 58,
+      "dana_na_trzistu": 59,
       "prva_cena": 1500.0,
       "promena_cene_pct": -6.7,
       "first_seen": "2026-10-16",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|71.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2318,7 +2318,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 900.0,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-10-17",
@@ -2345,11 +2345,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 1600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "New Minel|76.0|1600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2372,11 +2372,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 57,
+      "dana_na_trzistu": 58,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-17",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|89.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2399,39 +2399,12 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 56,
+      "dana_na_trzistu": 57,
       "prva_cena": 3500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-18",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|125.0|3500.0",
-      "zgrada_izvor": "naslov",
-      "agencija_izvor": "scraper",
-      "posrednik": true,
-      "tip_prodaje": null,
-      "cena_m2_sumnjiva": false
-    },
-    {
-      "id": "e8d48ab976c818fc",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---wellport-69456/5425647853962?kid=3",
-      "naslov": "Novi Beograd - Wellport #69456",
-      "zgrada": "Wellport",
-      "agencija": "Beostan",
-      "struktura": "2.0",
-      "str_label": null,
-      "m2": 63.0,
-      "cena": 1500.0,
-      "cena_m2": 24,
-      "sprat": null,
-      "izvori": [
-        "halo"
-      ],
-      "dana_na_trzistu": 53,
-      "prva_cena": 1500.0,
-      "promena_cene_pct": null,
-      "first_seen": "2026-10-21",
-      "last_seen": "2026-12-12",
-      "dedup_key": "Wellport|63.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -2453,11 +2426,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 53,
+      "dana_na_trzistu": 54,
       "prva_cena": 1460.0,
       "promena_cene_pct": -7.5,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|55.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2468,9 +2441,9 @@
     {
       "id": "4b1c64cdaed64475",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-ekskluzivan-stan-za-izdavanje/5425645643407?kid=1",
-      "naslov": "A Blok , 4.0 lux duplex ID#16968",
+      "naslov": "A blok,ekskluzivan stan za izdavanje",
       "zgrada": "A Blok",
-      "agencija": "Art Nekretnine",
+      "agencija": "Codex Nekretnine",
       "struktura": "4.0",
       "str_label": null,
       "m2": 147.0,
@@ -2481,11 +2454,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 53,
+      "dana_na_trzistu": 54,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|147.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2508,11 +2481,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 51,
+      "dana_na_trzistu": 52,
       "prva_cena": 2380.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Bel Mondo|119.0|2380.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -2535,7 +2508,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 50,
+      "dana_na_trzistu": 51,
       "prva_cena": 1050,
       "promena_cene_pct": null,
       "first_seen": "2026-10-24",
@@ -2563,7 +2536,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 3000.0,
       "promena_cene_pct": -16.7,
       "first_seen": "2026-10-25",
@@ -2591,11 +2564,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 49,
+      "dana_na_trzistu": 50,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|65.0|1300",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2618,11 +2591,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 46,
+      "dana_na_trzistu": 47,
       "prva_cena": 1400.0,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Savada|80.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -2645,11 +2618,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 45,
+      "dana_na_trzistu": 46,
       "prva_cena": 850.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|45.0|850.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -2672,7 +2645,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 45,
+      "dana_na_trzistu": 46,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-29",
@@ -2700,7 +2673,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 44,
+      "dana_na_trzistu": 45,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -2727,7 +2700,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 44,
+      "dana_na_trzistu": 45,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-10-30",
@@ -2755,7 +2728,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 850.0,
       "promena_cene_pct": -9.4,
       "first_seen": "2026-10-31",
@@ -2770,7 +2743,7 @@
     {
       "id": "1145c53e7aa56858",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---a-blok-69567/5425647900595?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Jurija Gagarina, 3.600€, 148m²",
+      "naslov": "Novi Beograd - A blok #69567",
       "zgrada": "A Blok",
       "agencija": "Beostan",
       "struktura": "3.0",
@@ -2783,13 +2756,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|148.0|3600.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -2811,7 +2784,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 2600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
@@ -2838,11 +2811,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 43,
+      "dana_na_trzistu": 44,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-10-31",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2866,7 +2839,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 42,
+      "dana_na_trzistu": 43,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-01",
@@ -2893,11 +2866,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 900.0,
       "promena_cene_pct": -11.1,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|31.0|800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2920,11 +2893,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 3000.0,
       "promena_cene_pct": -16.7,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|135.0|2500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2947,11 +2920,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 41,
+      "dana_na_trzistu": 42,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-02",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|55.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -2975,7 +2948,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 40,
+      "dana_na_trzistu": 41,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-03",
@@ -3002,7 +2975,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 39,
+      "dana_na_trzistu": 40,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-04",
@@ -3017,7 +2990,7 @@
     {
       "id": "f2a55b435423ce24",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/belvil-novogradnja-garaza-id-20767/5425643462331?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Bulevar Crvene Armije, 1.000€, 69m²",
+      "naslov": "Belvil, novogradnja, garaža, ID 20767",
       "zgrada": "Belvil",
       "agencija": "Eminent Nekretnine",
       "struktura": "2.0",
@@ -3030,13 +3003,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 39,
+      "dana_na_trzistu": 40,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|69.0|1000.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3045,7 +3018,7 @@
     {
       "id": "e3def6d5435242fd",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-novogradnja-garaza-id-25729/5425647225284?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih brigada, 1.100€, 42m²",
+      "naslov": "The One, novogradnja, garaža, ID 25729",
       "zgrada": "The One",
       "agencija": "Eminent Nekretnine",
       "struktura": "2.0",
@@ -3058,13 +3031,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 39,
+      "dana_na_trzistu": 40,
       "prva_cena": 1000.0,
       "promena_cene_pct": 10.0,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "The One|42.0|1100.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3085,11 +3058,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 38,
+      "dana_na_trzistu": 39,
       "prva_cena": 2600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|165.0|2600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3113,7 +3086,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 38,
+      "dana_na_trzistu": 39,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -3140,7 +3113,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 38,
+      "dana_na_trzistu": 39,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -3167,7 +3140,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 38,
+      "dana_na_trzistu": 39,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -3194,7 +3167,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 38,
+      "dana_na_trzistu": 39,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-11-05",
@@ -3223,7 +3196,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1400.0,
       "promena_cene_pct": -3.6,
       "first_seen": "2026-11-06",
@@ -3250,11 +3223,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Savada|142.0|1400.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -3278,7 +3251,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 800.0,
       "promena_cene_pct": -12.5,
       "first_seen": "2026-11-06",
@@ -3293,7 +3266,7 @@
     {
       "id": "b37918896f678add",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69647/5425647853905?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih Brigada, 1.300€, 68m²",
+      "naslov": "Novi Beograd - West 65 #69647",
       "zgrada": "West 65",
       "agencija": "Beostan",
       "struktura": "2.0",
@@ -3306,13 +3279,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|68.0|1300.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3333,11 +3306,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1450.0,
       "promena_cene_pct": -6.9,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3360,11 +3333,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 37,
+      "dana_na_trzistu": 38,
       "prva_cena": 1400.0,
       "promena_cene_pct": -14.3,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|56.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -3388,7 +3361,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 36,
+      "dana_na_trzistu": 37,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-07",
@@ -3416,11 +3389,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 950.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Savada|50.0|950.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3443,11 +3416,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|28.0|800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3470,7 +3443,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-08",
@@ -3485,7 +3458,7 @@
     {
       "id": "892a3dd84af71647",
       "url": "https://www.4zida.rs/izdavanje-stanova/a-blok-blok-67a-novi-beograd-beograd/dvosoban-stan/6aef9ae2c0d4d805e20787a8",
-      "naslov": "Dvosoban stan sa garažnim mestom - A blok, Novi Beograd ID#17218",
+      "naslov": "Dvosoban stan sa garažnim mestom - A blok, Novi Be",
       "zgrada": "A Blok",
       "agencija": "Art Nekretnine",
       "struktura": "2.0",
@@ -3499,11 +3472,11 @@
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 35,
+      "dana_na_trzistu": 36,
       "prva_cena": 950,
       "promena_cene_pct": 5.3,
       "first_seen": "2026-11-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|50.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3526,11 +3499,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 34,
+      "dana_na_trzistu": 35,
       "prva_cena": 2500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|100.0|2500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3541,7 +3514,7 @@
     {
       "id": "a1e91706b65b7aa2",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-za-izdavanje-a-blok-95m2-2-parking-mesta/5425647951583?kid=4",
-      "naslov": "Troiposoban stan za izdavanje, A Blok - Blok 67a, 1.700€, 95m²",
+      "naslov": "Stan za izdavanje, A blok, 95m2, 2 parking mesta",
       "zgrada": "A Blok",
       "agencija": "Jblconceptre",
       "struktura": "3.5",
@@ -3554,11 +3527,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 2000.0,
       "promena_cene_pct": -15.0,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|95.0|1700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3581,11 +3554,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 33,
+      "dana_na_trzistu": 34,
       "prva_cena": 3600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|147.0|3600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3609,7 +3582,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 1250.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
@@ -3636,11 +3609,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 1650.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|71.26|1650.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3651,26 +3624,26 @@
     {
       "id": "709beb71ce7b6e0f",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---bel-mondo-west-65-69704/5425647949561?kid=4",
-      "naslov": "Jednosoban stan za izdavanje, Bulevar Milutina Milankovića, 1.000€, 35m²",
+      "naslov": "Novi Beograd - Bel Mondo West 65 #69704",
       "zgrada": "Bel Mondo",
       "agencija": "Beostan",
       "struktura": "1.0",
       "str_label": null,
       "m2": 35.0,
-      "cena": 1000,
-      "cena_m2": 29,
+      "cena": 800.0,
+      "cena_m2": 23,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 1000.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -20.0,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Bel Mondo|35.0|1000",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Bel Mondo|35.0|800.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3679,7 +3652,7 @@
     {
       "id": "bbc365720ed9046e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-51-nov-i-reprezentativan-poslovni-prostor/5425647962358?kid=1",
-      "naslov": "Dvoiposoban stan za izdavanje, Partizanske avijacije, 1.200€, 71m²",
+      "naslov": "Lux 51, Nov i reprezentativan poslovni prostor ID#",
       "zgrada": "Lux 51",
       "agencija": "Superstan1701002",
       "struktura": "2.5",
@@ -3692,13 +3665,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 32,
+      "dana_na_trzistu": 33,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Lux 51|71.0|1200.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3707,26 +3680,26 @@
     {
       "id": "f0edfd0850ef3f09",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-05-moderan-trosoban-stan/5425647968265?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Đorđa Stanojevića, 1.250€, 71m²",
+      "naslov": "Airport Garden 05 | Moderan trosoban stan",
       "zgrada": "Airport Garden",
       "agencija": "Kredium",
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
-      "cena_m2": 18,
+      "cena": 1350.0,
+      "cena_m2": 19,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 31,
+      "dana_na_trzistu": 32,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 8.0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1350.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3735,26 +3708,26 @@
     {
       "id": "1632582de239993e",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-3-0-sa-garaznim-mestom/5425647965541?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Đorđa Stanojevića, 1.250€, 71m²",
+      "naslov": "Airport Garden | 3.0 sa garaznim mestom",
       "zgrada": "Airport Garden",
       "agencija": "Expo Real Estate",
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
-      "cena_m2": 18,
+      "cena": 1350.0,
+      "cena_m2": 19,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 31,
+      "dana_na_trzistu": 32,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 8.0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1350.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3763,26 +3736,26 @@
     {
       "id": "ed7c0a86cb3f7a4b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-airport-garden-71m2-3-0-4657/5425647968282",
-      "naslov": "Trosoban stan za izdavanje, Đorđa Stanojevića, 1.250€, 71m²",
+      "naslov": "N.Bgd,Airport Garden,71m2,3.0-sve novo #4657",
       "zgrada": "Airport Garden",
       "agencija": "Rajicnekretnine",
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
+      "cena": 1300.0,
       "cena_m2": 18,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 31,
+      "dana_na_trzistu": 32,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 4.0,
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1300.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -3804,11 +3777,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|55.0|1000",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3819,7 +3792,7 @@
     {
       "id": "bdbe67f7dd4efa8a",
       "url": "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6af5ac77c10f5f5575078d93",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih Brigada West 65 Tower, 1.800€, 68m²",
+      "naslov": "West 65 Tower-Dvosoban lux stan,garaza",
       "zgrada": "West 65 Kula",
       "agencija": "Elite Nekretnine",
       "struktura": "2.0",
@@ -3832,11 +3805,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 30,
+      "dana_na_trzistu": 31,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-11-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|68.0|1800",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -3845,36 +3818,36 @@
       "cena_m2_sumnjiva": false
     },
     {
-      "id": "9fe9339ea104cac8",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-tower-95m2-3-0/5425647976585?kid=1",
-      "naslov": "West 65 Tower 95m2 3.0",
-      "zgrada": "West 65 Kula",
-      "agencija": null,
+      "id": "65128a44706d23c4",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-lux-novogradnja-garaza-id-17262/5425644191829?kid=4",
+      "naslov": "West 65, lux, novogradnja, garaža, ID 17262",
+      "zgrada": "West 65",
+      "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
       "str_label": null,
-      "m2": 95.0,
-      "cena": 1900.0,
-      "cena_m2": 20,
+      "m2": 96.0,
+      "cena": 2000.0,
+      "cena_m2": 21,
       "sprat": null,
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 29,
-      "prva_cena": 1900.0,
+      "dana_na_trzistu": 30,
+      "prva_cena": 2000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-12",
-      "dedup_key": "West 65 Kula|95.0|1900.0",
+      "last_seen": "2026-12-14",
+      "dedup_key": "West 65|96.0|2000.0",
       "zgrada_izvor": "naslov",
-      "agencija_izvor": null,
-      "posrednik": null,
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     },
     {
       "id": "673e58205ad95105",
       "url": "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/trosoban-stan/6af750a0aa0a77b7e00921d4",
-      "naslov": "Trosoban stan za izdavanje, Omladinskih brigada, 2.000€, 96m²",
+      "naslov": "WEST 65 TOWER-Ekskluzivan Poslovni prostor,garaza",
       "zgrada": "West 65 Kula",
       "agencija": null,
       "struktura": "3.0",
@@ -3887,13 +3860,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 29,
+      "dana_na_trzistu": 30,
       "prva_cena": 2000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-14",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|96.0|2000",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": true,
       "tip_prodaje": null,
@@ -3915,7 +3888,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -3943,11 +3916,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|148.0|3600",
       "zgrada_izvor": "opis",
       "agencija_izvor": "opis_kanon",
@@ -3970,7 +3943,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -3997,7 +3970,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 28,
+      "dana_na_trzistu": 29,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-11-15",
@@ -4012,7 +3985,7 @@
     {
       "id": "56e5dc71da45adb6",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-dvosoban-stan-sa-terasom-od-24-72-m/5425647987293?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih Brigada 100, 1.400€, 53m²",
+      "naslov": "Soul 64 |Dvosoban stan sa terasom od 24,72 m²",
       "zgrada": "Soul 64",
       "agencija": null,
       "struktura": "2.0",
@@ -4025,13 +3998,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 27,
+      "dana_na_trzistu": 28,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|53.0|1400.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": null,
       "tip_prodaje": null,
@@ -4052,11 +4025,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 26,
+      "dana_na_trzistu": 27,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|68.0|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4079,11 +4052,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 25,
+      "dana_na_trzistu": 26,
       "prva_cena": 1350.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|102.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -4106,7 +4079,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 25,
+      "dana_na_trzistu": 26,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-11-18",
@@ -4121,26 +4094,26 @@
     {
       "id": "3e0f44a1ae8a281a",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-luksuzan-stan-za-izdavanje-71m/5425648003680?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Ðorďja Stanojevića, 1.250€, 71m²",
+      "naslov": "Airport garden – Luksuzan stan za izdavanje, 71m² ",
       "zgrada": "Airport Garden",
       "agencija": "Beostil Nekretnine",
       "struktura": "3.0",
       "str_label": null,
       "m2": 71.0,
-      "cena": 1250,
-      "cena_m2": 18,
+      "cena": 1350.0,
+      "cena_m2": 19,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 24,
+      "dana_na_trzistu": 25,
       "prva_cena": 1250.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": 8.0,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Airport Garden|71.0|1250",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|71.0|1350.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4161,11 +4134,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 24,
+      "dana_na_trzistu": 25,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "The One|61.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4189,11 +4162,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 2200.0,
       "promena_cene_pct": -4.5,
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|115.0|2100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4216,7 +4189,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 23,
+      "dana_na_trzistu": 24,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-11-20",
@@ -4243,11 +4216,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4270,11 +4243,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 22,
+      "dana_na_trzistu": 23,
       "prva_cena": 1250.0,
       "promena_cene_pct": 8.0,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|71.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4297,7 +4270,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 21,
+      "dana_na_trzistu": 22,
       "prva_cena": 3000,
       "promena_cene_pct": null,
       "first_seen": "2026-11-22",
@@ -4312,7 +4285,7 @@
     {
       "id": "34b9114e0513fe73",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/najbolji-penthaus-na-novom-beogradu/5425648025191?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Đorđa Stanojevića, 2.500€, 134m²",
+      "naslov": "Novi Beograd 4.0 penthouse",
       "zgrada": "Airport Garden",
       "agencija": "Maxis Group",
       "struktura": "4.0",
@@ -4325,11 +4298,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 2500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|134.0|2500.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -4352,11 +4325,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 20,
+      "dana_na_trzistu": 21,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "The One|61.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4380,7 +4353,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -4407,11 +4380,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|90.0|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4422,26 +4395,26 @@
     {
       "id": "fce4627ab8380ae0",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---belville-69836/5425648031149?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Jurija Gagarina, 1.200€, 60m²",
+      "naslov": "Novi Beograd - Belville #69836",
       "zgrada": "Belvil",
       "agencija": "Beostan",
       "struktura": "2.0",
       "str_label": null,
       "m2": 60.0,
-      "cena": 1200,
-      "cena_m2": 20,
+      "cena": 1100.0,
+      "cena_m2": 18,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1200.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -8.3,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Belvil|60.0|1200",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Belvil|60.0|1100.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -4455,7 +4428,7 @@
       "agencija": "Art Nekretnine",
       "struktura": "3.0",
       "str_label": null,
-      "m2": 98.0,
+      "m2": 97.5,
       "cena": 1800.0,
       "cena_m2": 18,
       "sprat": "16",
@@ -4464,12 +4437,12 @@
         "nadjidom",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Wellport|98.0|1800.0",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Wellport|97.5|1800.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
@@ -4491,11 +4464,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1200.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
@@ -4506,7 +4479,7 @@
     {
       "id": "464b183a8632c734",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/stan-za-izdavanje-a-blok-77m2-garaza/5425648028939",
-      "naslov": "Trosoban stan za izdavanje, A Blok - Blok 67a, 1.500€, 77m²",
+      "naslov": "Stan za izdavanje A blok, 77m2, garaža",
       "zgrada": "A Blok",
       "agencija": "Jblconceptre",
       "struktura": "3.0",
@@ -4519,11 +4492,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|77.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4546,11 +4519,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 770.0,
       "promena_cene_pct": -2.6,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|39.0|750.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -4574,7 +4547,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -4601,11 +4574,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 2500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|134.0|2500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4628,11 +4601,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 2000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|98.0|2000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4655,11 +4628,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1150.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "The One|80.0|1150.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4682,11 +4655,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|89.0|1600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4709,11 +4682,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 850.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|45.0|850.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4736,7 +4709,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -4763,7 +4736,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 19,
+      "dana_na_trzistu": 20,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-24",
@@ -4790,11 +4763,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|70.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -4817,11 +4790,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 2500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|135.0|2500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4844,11 +4817,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|58.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4871,11 +4844,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 2500.0,
       "promena_cene_pct": 4.0,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|135.0|2600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -4898,11 +4871,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4926,7 +4899,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1900,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -4954,11 +4927,11 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1050,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|30.47|1050",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -4981,7 +4954,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 700,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -5008,7 +4981,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 18,
+      "dana_na_trzistu": 19,
       "prva_cena": 1450,
       "promena_cene_pct": null,
       "first_seen": "2026-11-25",
@@ -5035,11 +5008,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|61.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5056,24 +5029,24 @@
       "struktura": "3.0",
       "str_label": null,
       "m2": 115.0,
-      "cena": 1800,
-      "cena_m2": 16,
+      "cena": 1700.0,
+      "cena_m2": 15,
       "sprat": "4",
       "izvori": [
         "halo",
         "nadjidom"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 1800.0,
-      "promena_cene_pct": null,
+      "promena_cene_pct": -5.6,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Bel Mondo|115.0|1800",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Bel Mondo|115.0|1700.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
-      "cena_m2_sumnjiva": true
+      "cena_m2_sumnjiva": false
     },
     {
       "id": "ebf48288603c3a70",
@@ -5090,11 +5063,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|70.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5117,7 +5090,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
@@ -5144,7 +5117,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 17,
+      "dana_na_trzistu": 18,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-11-26",
@@ -5159,7 +5132,7 @@
     {
       "id": "179256d0668ac49c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-3-0-nov-prvo-rentiranje-bez-bu/5425648047404?kid=4",
-      "naslov": "Četvorosoban stan za izdavanje, Đorđa Stanojevića, 2.500€, 134m²",
+      "naslov": "Airport Garden,4.0,Nov,Prvo rentiranje,Penthouse",
       "zgrada": "Airport Garden",
       "agencija": "Danos",
       "struktura": "3.0",
@@ -5172,13 +5145,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 1350.0,
       "promena_cene_pct": 85.2,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|134.0|2500",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5199,11 +5172,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 2500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|134.0|2500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5226,11 +5199,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 900.0,
       "promena_cene_pct": -5.6,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|850.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5241,7 +5214,7 @@
     {
       "id": "fbb9aec7c63999c7",
       "url": "https://www.4zida.rs/izdavanje-stanova/blok-1-fontana-novi-beograd-beograd/trosoban-stan/6b0943210e0c2c54a0071e1f",
-      "naslov": "Trosoban stan za izdavanje, Blok 1 - Fontana, 3.600€, 148m²",
+      "naslov": "A Blok | Ekskluzivan dupleks penthaus | 148 m² | D",
       "zgrada": "A Blok",
       "agencija": "Ambijent Nekretnine",
       "struktura": "3.0",
@@ -5254,13 +5227,40 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 16,
+      "dana_na_trzistu": 17,
       "prva_cena": 3600,
       "promena_cene_pct": null,
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|148.0|3600",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "5018fc48402dc360",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/wellport-lux-novogradnja-garaza-id-25426/5425648051489?kid=4",
+      "naslov": "Wellport, lux, novogradnja, garaža, ID 25426",
+      "zgrada": "Wellport",
+      "agencija": "Eminent Nekretnine",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 98.0,
+      "cena": 1800.0,
+      "cena_m2": 18,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 16,
+      "prva_cena": 2000.0,
+      "promena_cene_pct": -10.0,
+      "first_seen": "2026-11-28",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Wellport|98.0|1800.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5282,7 +5282,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-29",
@@ -5309,11 +5309,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 14,
+      "dana_na_trzistu": 15,
       "prva_cena": 1500.0,
       "promena_cene_pct": -6.7,
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|78.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5336,11 +5336,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|56.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5351,26 +5351,26 @@
     {
       "id": "96f771ac148e2adc",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-lux-novogradnja-id-19021/5425641764418?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih brigada, 1.100€, 50m²",
+      "naslov": "West 65, lux, novogradnja, ID 19021",
       "zgrada": "West 65",
       "agencija": "Eminent Nekretnine",
       "struktura": "2.0",
       "str_label": null,
       "m2": 50.0,
-      "cena": 1100,
-      "cena_m2": 22,
+      "cena": 1050.0,
+      "cena_m2": 21,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1050.0,
-      "promena_cene_pct": 4.8,
+      "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-13",
-      "dedup_key": "West 65|50.0|1100",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "West 65|50.0|1050.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5392,7 +5392,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -5407,7 +5407,7 @@
     {
       "id": "8822482ee027ec48",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-odmah-useljiv-opremljen-id5125/5425648064251?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Omladinskih Brigada, 1.300€, 63m²",
+      "naslov": "West 65, odmah useljiv, opremljen ID#5125",
       "zgrada": "West 65",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -5420,13 +5420,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65|63.0|1300.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5435,7 +5435,7 @@
     {
       "id": "b54297bbe9294b01",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/namesten-stan-46-m-u-kompleksu-airport-garden/5425648066185?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Đorđa Stanojevića, 1.000€, 46m²",
+      "naslov": "Namešten stan 46 m² u kompleksu Airport Garden",
       "zgrada": "Airport Garden",
       "agencija": "Divis Nekretnine",
       "struktura": "2.0",
@@ -5448,13 +5448,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|46.0|1000.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5475,11 +5475,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -5502,7 +5502,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -5529,7 +5529,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 13,
+      "dana_na_trzistu": 14,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-11-30",
@@ -5556,11 +5556,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1150.0,
       "promena_cene_pct": 4.3,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5583,11 +5583,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1400.0,
       "promena_cene_pct": -3.6,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|71.0|1350.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -5610,11 +5610,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|54.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -5625,7 +5625,7 @@
     {
       "id": "7900bbca5270b1a9",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd--belville---2-0-s-60-m2-lux-ured/5425648067606?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Jurija Gagarina 14, 1.100€, 60m²",
+      "naslov": "Novi Beograd- Belville - 2,0 s, 60 m2, lux uredjen",
       "zgrada": "Belvil",
       "agencija": null,
       "struktura": "2.0",
@@ -5638,13 +5638,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1100.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": null,
       "tip_prodaje": null,
@@ -5653,7 +5653,7 @@
     {
       "id": "1d78ef0ac726854c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savada-3-novogradnja-garaza-id-17807/5425643429424?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Tošin bunar, 1.200€, 65m²",
+      "naslov": "Savada 3, novogradnja, garaža, ID 17807",
       "zgrada": "Savada",
       "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
@@ -5666,13 +5666,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Savada|65.0|1200.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5693,11 +5693,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Zepterra|60.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5708,7 +5708,7 @@
     {
       "id": "a5e67063fdfc276c",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-lux-novogradnja-garaza-pp-id-19530/5425643811301?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Omladinskih brigada, 1.150€, 81m²",
+      "naslov": "The One, lux, novogradnja, garaža, PP, ID 19530",
       "zgrada": "The One",
       "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
@@ -5721,13 +5721,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1150.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "The One|81.0|1150.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5749,7 +5749,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -5776,11 +5776,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Bel Mondo|35.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -5804,7 +5804,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -5819,7 +5819,7 @@
     {
       "id": "23e253f3d0ad1c29",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/zepterra-kompletno-namesten-odmah-useljiv-id5/5425648069432?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Tadije Sondermajera Zepterra, 1.200€, 57m²",
+      "naslov": "Zepterra, kompletno namešten, odmah useljiv ID#512",
       "zgrada": "Zepterra",
       "agencija": "Property Broker",
       "struktura": "2.0",
@@ -5832,11 +5832,11 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Zepterra|57.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5859,7 +5859,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -5887,7 +5887,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -5902,7 +5902,7 @@
     {
       "id": "f9bb9fd911819cba",
       "url": "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/dvosoban-stan/6b0e8ebcf82efe4f3f0066f3",
-      "naslov": "Dvosoban stan za izdavanje, Tadije Sondermajera, 1.200€, 57m²",
+      "naslov": "Noviji Airport City, 2.0,Zepterra 57m2, Lux,Garaža",
       "zgrada": "Zepterra",
       "agencija": "Danos",
       "struktura": "2.0",
@@ -5915,13 +5915,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Zepterra|57.0|1200",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -5942,7 +5942,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 12,
+      "dana_na_trzistu": 13,
       "prva_cena": 650,
       "promena_cene_pct": null,
       "first_seen": "2026-12-01",
@@ -5969,11 +5969,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Lux 51|59.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -5996,7 +5996,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -6023,7 +6023,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -6050,7 +6050,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 10,
+      "dana_na_trzistu": 11,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-03",
@@ -6077,11 +6077,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "West 65 Kula|61.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6092,7 +6092,7 @@
     {
       "id": "5e6f1de3d6b593fa",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/new-minel/5425648083051?kid=4",
-      "naslov": "Dvosoban stan za izdavanje, Tošin bunar, 950€, 41m²",
+      "naslov": "New Minel",
       "zgrada": "New Minel",
       "agencija": null,
       "struktura": "2.0",
@@ -6105,13 +6105,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 950.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "New Minel|41.0|950.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": true,
       "tip_prodaje": null,
@@ -6132,11 +6132,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 2000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Bel Mondo|81.0|2000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -6159,11 +6159,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1500.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "New Minel|120.0|1500.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6174,26 +6174,26 @@
     {
       "id": "9b98135546fa09e1",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/belville-prelep-pet-friendly-stan/5425648077268?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Đorđa Stanojevića, 1.000€, 60m²",
+      "naslov": "Belville – Prelep, pet friendly stan",
       "zgrada": "Belvil",
       "agencija": "Etagi",
       "struktura": "2.0",
       "str_label": null,
       "m2": 60.0,
-      "cena": 1000,
-      "cena_m2": 17,
+      "cena": 950.0,
+      "cena_m2": 16,
       "sprat": null,
       "izvori": [
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 950.0,
-      "promena_cene_pct": 5.3,
+      "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
-      "dedup_key": "Belvil|60.0|1000",
-      "zgrada_izvor": "opis",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Belvil|60.0|950.0",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6214,15 +6214,42 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 9,
+      "dana_na_trzistu": 10,
       "prva_cena": 1900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|103.0|1900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
       "posrednik": null,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "e132943308b95b2d",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-lux-novogradnja-garaza-id-26347/5425648087698?kid=4",
+      "naslov": "A blok, lux, novogradnja, garaža, ID 26347",
+      "zgrada": "A Blok",
+      "agencija": "Eminent Nekretnine",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 48.0,
+      "cena": 1200.0,
+      "cena_m2": 25,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 9,
+      "prva_cena": 1200.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-14",
+      "dedup_key": "A Blok|48.0|1200.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     },
@@ -6241,11 +6268,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 950.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "New Minel|42.0|950.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6268,11 +6295,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Lastavica|81.88|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6295,11 +6322,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Bel Mondo|35.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6310,7 +6337,7 @@
     {
       "id": "fc3b86fd34f488b9",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-premium-sa-garaznim-mestom-id5143/5425648086990?kid=1",
-      "naslov": "Trosoban stan za izdavanje, Omladinskih brigada, 1.800€, 71m²",
+      "naslov": "Soul 64, premium, sa garažnim mestom ID#5143",
       "zgrada": "Soul 64",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -6323,13 +6350,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|71.0|1800.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6351,7 +6378,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 800.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6378,11 +6405,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|78.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6405,7 +6432,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6432,7 +6459,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6459,7 +6486,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6486,7 +6513,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6513,7 +6540,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6540,7 +6567,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 1500,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6567,7 +6594,7 @@
       "izvori": [
         "nadjidom"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 900,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6594,7 +6621,7 @@
       "izvori": [
         "nadjidom"
       ],
-      "dana_na_trzistu": 8,
+      "dana_na_trzistu": 9,
       "prva_cena": 800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-05",
@@ -6621,11 +6648,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1600.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|75.0|1600.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -6636,7 +6663,7 @@
     {
       "id": "00b2b18685a7a435",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/moderan-stan-101m2-u-belvilu-zgrada-jorgovan/5425648089806?kid=1",
-      "naslov": "Moderan stan 101m2 u Belvilu, zgrada Jorgovan ID#17224",
+      "naslov": "Moderan stan 101m2 u Belvilu, zgrada Jorgovan ID#1",
       "zgrada": "Belvil",
       "agencija": "Art Nekretnine",
       "struktura": "3.0",
@@ -6650,11 +6677,11 @@
         "4zida",
         "nadjidom"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1350.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|101.0|1350.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -6677,7 +6704,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 7,
+      "dana_na_trzistu": 8,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-06",
@@ -6704,7 +6731,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 730.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-07",
@@ -6719,7 +6746,7 @@
     {
       "id": "97f0a64eb40dd8cc",
       "url": "https://www.4zida.rs/izdavanje-stanova/blok-67-belville-novi-beograd-beograd/troiposoban-stan/6b16b5a704743bbf8902a3da",
-      "naslov": "Troiposoban stan za izdavanje, Đorđa Stanojevića, 1.800€, 95m²",
+      "naslov": "Belville, Odličan stan mereno 102m2 ID#17231",
       "zgrada": "Belvil",
       "agencija": "Art Nekretnine",
       "struktura": "3.5",
@@ -6732,13 +6759,13 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|95.0|1800",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6759,7 +6786,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 6,
+      "dana_na_trzistu": 7,
       "prva_cena": 730,
       "promena_cene_pct": null,
       "first_seen": "2026-12-07",
@@ -6786,7 +6813,7 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -6813,11 +6840,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Sakura Park|43.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6840,11 +6867,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|55.0|1200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -6867,13 +6894,41 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 850.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|55.0|850.0",
       "zgrada_izvor": "opis",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "060e4b3a6e6ca06e",
+      "url": "https://www.4zida.rs/izdavanje-stanova/a-blok-blok-67a-novi-beograd-beograd/dvosoban-stan/6b16f4bec6e260ef2d042998",
+      "naslov": "A blok, lux, novogradnja, garaža, ID 10040",
+      "zgrada": "A Blok",
+      "agencija": "Eminent Nekretnine",
+      "struktura": "2.0",
+      "str_label": "Dvosoban",
+      "m2": 55.0,
+      "cena": 1000,
+      "cena_m2": 18,
+      "sprat": null,
+      "izvori": [
+        "4zida",
+        "halo"
+      ],
+      "dana_na_trzistu": 6,
+      "prva_cena": 1000,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-14",
+      "dedup_key": "A Blok|55.0|1000",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -6894,7 +6949,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -6921,7 +6976,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 2200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -6948,7 +7003,7 @@
       "izvori": [
         "nadjidom"
       ],
-      "dana_na_trzistu": 5,
+      "dana_na_trzistu": 6,
       "prva_cena": 1800,
       "promena_cene_pct": null,
       "first_seen": "2026-12-08",
@@ -6975,11 +7030,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Wellport|86.0|1900.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": null,
@@ -6990,7 +7045,7 @@
     {
       "id": "c80822072e944364",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64kompletno-opremljen-trosoban-stan-id51/5425648109859?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Omladinskih brigada, 1.700€, 72m²",
+      "naslov": "Soul 64┃Kompletno opremljen trosoban stan ID#5155",
       "zgrada": "Soul 64",
       "agencija": "Property Broker",
       "struktura": "3.0",
@@ -7003,13 +7058,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1700.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|72.0|1700.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7030,11 +7085,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|46.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7057,7 +7112,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 3300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7084,7 +7139,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7112,7 +7167,7 @@
         "4zida",
         "halo"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7139,7 +7194,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1300,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7166,7 +7221,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1100,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7193,7 +7248,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 4,
+      "dana_na_trzistu": 5,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-09",
@@ -7208,7 +7263,7 @@
     {
       "id": "ffeee094c4c632bc",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-vrlo-luksuzan-stan-garaza-id-19652/5425642774898?kid=4",
-      "naslov": "Trosoban stan za izdavanje, Jurija Gagarina, 1.400€, 75m²",
+      "naslov": "A blok, vrlo luksuzan stan, garaža, ID 19652",
       "zgrada": "A Blok",
       "agencija": "Eminent Nekretnine",
       "struktura": "3.0",
@@ -7221,13 +7276,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|75.0|1400.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7249,7 +7304,7 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 900.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -7276,11 +7331,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7303,11 +7358,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1400.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "A Blok|74.0|1400.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7318,7 +7373,7 @@
     {
       "id": "b4cf5bb39c8c5df3",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/belville-dvosoban-lux-sa-garazom-id19680/5425648112928?kid=1",
-      "naslov": "Dvosoban stan za izdavanje, Jurija Gagarina, 1.100€, 60m²",
+      "naslov": "Belville,dvosoban,lux,sa garažom ID#19680",
       "zgrada": "Belvil",
       "agencija": "Bilding Nekretnine",
       "struktura": "2.0",
@@ -7331,13 +7386,13 @@
         "halo",
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1100.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -7358,7 +7413,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1400,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -7385,7 +7440,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 3,
+      "dana_na_trzistu": 4,
       "prva_cena": 1000,
       "promena_cene_pct": null,
       "first_seen": "2026-12-10",
@@ -7412,11 +7467,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 2200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|86.0|2200.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7439,11 +7494,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1300.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Soul 64|53.0|1300.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7466,11 +7521,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1350.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Airport Garden|71.0|1350.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -7493,11 +7548,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|47.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7520,7 +7575,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 2,
+      "dana_na_trzistu": 3,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-11",
@@ -7547,11 +7602,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 1,
+      "dana_na_trzistu": 2,
       "prva_cena": 1200.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1200.0",
       "zgrada_izvor": "opis",
       "agencija_izvor": "scraper",
@@ -7574,11 +7629,11 @@
       "izvori": [
         "halo"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 1100.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "dedup_key": "Belvil|60.0|1100.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7601,7 +7656,7 @@
       "izvori": [
         "4zida"
       ],
-      "dana_na_trzistu": 0,
+      "dana_na_trzistu": 1,
       "prva_cena": 1200,
       "promena_cene_pct": null,
       "first_seen": "2026-12-13",
@@ -7609,6 +7664,141 @@
       "dedup_key": "Belvil|61.0|1200",
       "zgrada_izvor": "opis_agenta",
       "agencija_izvor": null,
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "6f80025ccf11ebfb",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-nov-namesten-dvosoban-stan-sa-garazni/5425648134489?kid=4",
+      "naslov": "SOUL 64 – Nov, namesten dvosoban stan sa garažnim ",
+      "zgrada": "Soul 64",
+      "agencija": "Nekretnine Obradovic",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 54.0,
+      "cena": 1100.0,
+      "cena_m2": 20,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1100.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Soul 64|54.0|1100.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "2866880a777e742c",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/sakura-park-lux-novogradnja-garaza-id-17612/5425644993272?kid=4",
+      "naslov": "Sakura Park, lux, novogradnja, garaža, ID 17612",
+      "zgrada": "Sakura Park",
+      "agencija": "Eminent Nekretnine",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 86.0,
+      "cena": 1500.0,
+      "cena_m2": 17,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1500.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Sakura Park|86.0|1500.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "a80a04af735fe5de",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---wellport-70068/5425648136578?kid=1",
+      "naslov": "Novi Beograd - Wellport #70068",
+      "zgrada": "Wellport",
+      "agencija": "Beostan",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 56.0,
+      "cena": 1200.0,
+      "cena_m2": 21,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1200.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Wellport|56.0|1200.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "4b80c698804615c7",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/luksuzan-penthouse-u-airport-gardenu-panorams/5425648136490?kid=1",
+      "naslov": "Luksuzan penthouse u Airport Gardenu – Panoramski ",
+      "zgrada": "Airport Garden",
+      "agencija": "Nekretnine Gavrilovic",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 134.0,
+      "cena": 2500.0,
+      "cena_m2": 19,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 2500.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Airport Garden|134.0|2500.0",
+      "zgrada_izvor": "opis",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "6a19e3cca6d9d4df",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/moderan-stan-3-spavace-i-garaza-belvil-id-252/5425644454526?kid=1",
+      "naslov": "Moderan stan,3 spavaće i garaža, Belvil,ID 2522",
+      "zgrada": "Belvil",
+      "agencija": "Symbol Properties Doo Beograd",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 95.0,
+      "cena": 1600.0,
+      "cena_m2": 17,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 1600.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "dedup_key": "Belvil|95.0|1600.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
