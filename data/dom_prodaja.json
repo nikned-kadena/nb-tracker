@@ -3,14 +3,14 @@
   "generated": "2026-12-20",
   "pocetak_pracenja": "2026-06-29",
   "ukupno": {
-    "n_zavrseni": 563,
-    "n_aktivni": 289,
+    "n_zavrseni": 561,
+    "n_aktivni": 293,
     "dom_medijana": 53,
     "metod": "kaplan-meier",
     "pouzdano": true,
     "naivna_medijana_samo_skinuti": 28,
     "starost_aktivnih_medijana": 67,
-    "udeo_jos_u_ponudi": 0.1372,
+    "udeo_jos_u_ponudi": 0.142,
     "udeo_aktivnih_pct": 34,
     "skinuti_p25": 9,
     "skinuti_p75": 66,
@@ -99,120 +99,120 @@
       },
       {
         "dan": 65,
-        "preziveli": 0.4519
+        "preziveli": 0.4534
       },
       {
         "dan": 68,
-        "preziveli": 0.4379
+        "preziveli": 0.4395
       },
       {
         "dan": 71,
-        "preziveli": 0.4235
+        "preziveli": 0.4251
       },
       {
         "dan": 74,
-        "preziveli": 0.4104
+        "preziveli": 0.412
       },
       {
         "dan": 77,
-        "preziveli": 0.4002
+        "preziveli": 0.4017
       },
       {
         "dan": 80,
-        "preziveli": 0.388
+        "preziveli": 0.3896
       },
       {
         "dan": 85,
-        "preziveli": 0.3825
+        "preziveli": 0.3822
       },
       {
         "dan": 90,
-        "preziveli": 0.3706
+        "preziveli": 0.3704
       },
       {
         "dan": 94,
-        "preziveli": 0.3526
+        "preziveli": 0.3524
       },
       {
         "dan": 100,
-        "preziveli": 0.3282
+        "preziveli": 0.328
       },
       {
         "dan": 103,
-        "preziveli": 0.3138
+        "preziveli": 0.3136
       },
       {
         "dan": 106,
-        "preziveli": 0.2949
+        "preziveli": 0.2947
       },
       {
         "dan": 112,
-        "preziveli": 0.2841
+        "preziveli": 0.2839
       },
       {
         "dan": 117,
-        "preziveli": 0.2687
+        "preziveli": 0.2685
       },
       {
         "dan": 121,
-        "preziveli": 0.262
+        "preziveli": 0.2618
       },
       {
         "dan": 124,
-        "preziveli": 0.2543
+        "preziveli": 0.2541
       },
       {
         "dan": 128,
-        "preziveli": 0.2389
+        "preziveli": 0.2413
       },
       {
         "dan": 132,
-        "preziveli": 0.2286
+        "preziveli": 0.231
       },
       {
         "dan": 137,
-        "preziveli": 0.2209
+        "preziveli": 0.2233
       },
       {
         "dan": 141,
-        "preziveli": 0.2081
+        "preziveli": 0.2105
       },
       {
         "dan": 145,
-        "preziveli": 0.1999
+        "preziveli": 0.2023
       },
       {
         "dan": 155,
-        "preziveli": 0.1847
+        "preziveli": 0.187
       },
       {
-        "dan": 160,
-        "preziveli": 0.1726
+        "dan": 161,
+        "preziveli": 0.1747
       },
       {
-        "dan": 164,
-        "preziveli": 0.1605
+        "dan": 165,
+        "preziveli": 0.1592
       },
       {
-        "dan": 169,
-        "preziveli": 0.1442
+        "dan": 172,
+        "preziveli": 0.142
       }
     ]
   },
   "po_zgradi": {
     "A Blok": {
-      "n_zavrseni": 61,
-      "n_aktivni": 22,
+      "n_zavrseni": 60,
+      "n_aktivni": 23,
       "dom_medijana": 21,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 10,
       "starost_aktivnih_medijana": 81,
-      "udeo_jos_u_ponudi": 0.1685,
-      "udeo_aktivnih_pct": 27,
+      "udeo_jos_u_ponudi": 0.1771,
+      "udeo_aktivnih_pct": 28,
       "skinuti_p25": 7,
       "skinuti_p75": 31,
-      "brzo_do_30d": 72,
+      "brzo_do_30d": 73,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -297,54 +297,54 @@
         },
         {
           "dan": 64,
-          "preziveli": 0.3569
+          "preziveli": 0.3706
         },
         {
           "dan": 66,
-          "preziveli": 0.3426
+          "preziveli": 0.3564
         },
         {
           "dan": 70,
-          "preziveli": 0.3271
+          "preziveli": 0.3409
         },
         {
           "dan": 72,
-          "preziveli": 0.3107
+          "preziveli": 0.3246
         },
         {
           "dan": 77,
-          "preziveli": 0.2943
+          "preziveli": 0.3084
         },
         {
           "dan": 80,
-          "preziveli": 0.278
+          "preziveli": 0.2922
         },
         {
           "dan": 94,
-          "preziveli": 0.2527
+          "preziveli": 0.2656
         },
         {
           "dan": 105,
-          "preziveli": 0.2022
+          "preziveli": 0.2125
         },
         {
           "dan": 142,
-          "preziveli": 0.1685
+          "preziveli": 0.1771
         }
       ]
     },
     "Airport Garden": {
-      "n_zavrseni": 74,
-      "n_aktivni": 33,
+      "n_zavrseni": 73,
+      "n_aktivni": 34,
       "dom_medijana": 67,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 44,
-      "starost_aktivnih_medijana": 79,
-      "udeo_jos_u_ponudi": 0.1529,
-      "udeo_aktivnih_pct": 31,
+      "naivna_medijana_samo_skinuti": 43,
+      "starost_aktivnih_medijana": 80,
+      "udeo_jos_u_ponudi": 0.1638,
+      "udeo_aktivnih_pct": 32,
       "skinuti_p25": 10,
-      "skinuti_p75": 85,
+      "skinuti_p75": 72,
       "brzo_do_30d": 42,
       "sporo_preko_180d": 0,
       "kriva": [
@@ -518,31 +518,31 @@
         },
         {
           "dan": 127,
-          "preziveli": 0.2594
+          "preziveli": 0.2746
         },
         {
           "dan": 128,
-          "preziveli": 0.2441
+          "preziveli": 0.2594
         },
         {
           "dan": 137,
-          "preziveli": 0.2289
+          "preziveli": 0.2441
         },
         {
           "dan": 139,
-          "preziveli": 0.2136
+          "preziveli": 0.2289
         },
         {
           "dan": 156,
-          "preziveli": 0.1942
+          "preziveli": 0.2081
         },
         {
           "dan": 165,
-          "preziveli": 0.1748
+          "preziveli": 0.1873
         },
         {
           "dan": 168,
-          "preziveli": 0.1529
+          "preziveli": 0.1638
         }
       ]
     },
@@ -913,18 +913,18 @@
       ]
     },
     "Lux 51": {
-      "n_zavrseni": 28,
-      "n_aktivni": 7,
+      "n_zavrseni": 29,
+      "n_aktivni": 6,
       "dom_medijana": 59,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 40,
-      "starost_aktivnih_medijana": 81,
-      "udeo_jos_u_ponudi": 0.1059,
-      "udeo_aktivnih_pct": 20,
+      "naivna_medijana_samo_skinuti": 41,
+      "starost_aktivnih_medijana": 106,
+      "udeo_jos_u_ponudi": 0.0963,
+      "udeo_aktivnih_pct": 17,
       "skinuti_p25": 12,
-      "skinuti_p75": 86,
-      "brzo_do_30d": 46,
+      "skinuti_p75": 81,
+      "brzo_do_30d": 45,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -992,28 +992,32 @@
           "preziveli": 0.3531
         },
         {
+          "dan": 81,
+          "preziveli": 0.321
+        },
+        {
           "dan": 86,
-          "preziveli": 0.3178
+          "preziveli": 0.2889
         },
         {
           "dan": 105,
-          "preziveli": 0.2825
+          "preziveli": 0.2568
         },
         {
           "dan": 139,
-          "preziveli": 0.2472
+          "preziveli": 0.2247
         },
         {
           "dan": 152,
-          "preziveli": 0.2119
+          "preziveli": 0.1926
         },
         {
           "dan": 161,
-          "preziveli": 0.1766
+          "preziveli": 0.1605
         },
         {
           "dan": 162,
-          "preziveli": 0.1059
+          "preziveli": 0.0963
         }
       ]
     },
@@ -1274,18 +1278,18 @@
       ]
     },
     "Savada": {
-      "n_zavrseni": 11,
-      "n_aktivni": 8,
+      "n_zavrseni": 10,
+      "n_aktivni": 9,
       "dom_medijana": 66,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 24,
-      "starost_aktivnih_medijana": 40,
-      "udeo_jos_u_ponudi": 0.1353,
-      "udeo_aktivnih_pct": 42,
+      "starost_aktivnih_medijana": 50,
+      "udeo_jos_u_ponudi": 0.2707,
+      "udeo_aktivnih_pct": 47,
       "skinuti_p25": 10,
-      "skinuti_p75": 66,
-      "brzo_do_30d": 64,
+      "skinuti_p75": 51,
+      "brzo_do_30d": 70,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -1323,10 +1327,6 @@
         {
           "dan": 96,
           "preziveli": 0.2707
-        },
-        {
-          "dan": 158,
-          "preziveli": 0.1353
         }
       ]
     },
@@ -1723,14 +1723,14 @@
     },
     "West 65": {
       "n_zavrseni": 61,
-      "n_aktivni": 34,
+      "n_aktivni": 36,
       "dom_medijana": 56,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 29,
-      "starost_aktivnih_medijana": 45,
+      "starost_aktivnih_medijana": 42,
       "udeo_jos_u_ponudi": 0.1308,
-      "udeo_aktivnih_pct": 36,
+      "udeo_aktivnih_pct": 37,
       "skinuti_p25": 12,
       "skinuti_p75": 71,
       "brzo_do_30d": 52,
@@ -2137,14 +2137,14 @@
     },
     "Dvosoban": {
       "n_zavrseni": 10,
-      "n_aktivni": 14,
+      "n_aktivni": 15,
       "dom_medijana": 32,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 12,
-      "starost_aktivnih_medijana": 21,
+      "starost_aktivnih_medijana": 19,
       "udeo_jos_u_ponudi": 0.4,
-      "udeo_aktivnih_pct": 58,
+      "udeo_aktivnih_pct": 60,
       "skinuti_p25": 7,
       "skinuti_p75": 15,
       "brzo_do_30d": 80,
@@ -2272,18 +2272,18 @@
       ]
     },
     "Trosoban": {
-      "n_zavrseni": 25,
-      "n_aktivni": 14,
-      "dom_medijana": 64,
+      "n_zavrseni": 24,
+      "n_aktivni": 16,
+      "dom_medijana": 66,
       "metod": "kaplan-meier",
       "pouzdano": true,
-      "naivna_medijana_samo_skinuti": 31,
+      "naivna_medijana_samo_skinuti": 28,
       "starost_aktivnih_medijana": 69,
-      "udeo_jos_u_ponudi": 0.2473,
-      "udeo_aktivnih_pct": 36,
+      "udeo_jos_u_ponudi": 0.2821,
+      "udeo_aktivnih_pct": 40,
       "skinuti_p25": 7,
-      "skinuti_p75": 64,
-      "brzo_do_30d": 48,
+      "skinuti_p75": 66,
+      "brzo_do_30d": 50,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -2335,44 +2335,40 @@
           "preziveli": 0.5138
         },
         {
-          "dan": 64,
+          "dan": 66,
           "preziveli": 0.4836
         },
         {
-          "dan": 66,
-          "preziveli": 0.4534
-        },
-        {
           "dan": 71,
-          "preziveli": 0.4121
+          "preziveli": 0.4433
         },
         {
           "dan": 72,
-          "preziveli": 0.3297
+          "preziveli": 0.3627
         },
         {
           "dan": 73,
-          "preziveli": 0.2885
+          "preziveli": 0.3224
         },
         {
           "dan": 74,
-          "preziveli": 0.2473
+          "preziveli": 0.2821
         }
       ]
     },
     "nepoznato": {
-      "n_zavrseni": 499,
-      "n_aktivni": 244,
+      "n_zavrseni": 497,
+      "n_aktivni": 246,
       "dom_medijana": 52,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 28,
-      "starost_aktivnih_medijana": 66,
-      "udeo_jos_u_ponudi": 0.1427,
+      "starost_aktivnih_medijana": 69,
+      "udeo_jos_u_ponudi": 0.1477,
       "udeo_aktivnih_pct": 33,
       "skinuti_p25": 9,
-      "skinuti_p75": 67,
-      "brzo_do_30d": 55,
+      "skinuti_p75": 66,
+      "brzo_do_30d": 56,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -2517,39 +2513,35 @@
         },
         {
           "dan": 130,
-          "preziveli": 0.2431
+          "preziveli": 0.2458
         },
         {
           "dan": 134,
-          "preziveli": 0.2351
+          "preziveli": 0.2377
         },
         {
           "dan": 139,
-          "preziveli": 0.2217
+          "preziveli": 0.2244
         },
         {
           "dan": 142,
-          "preziveli": 0.2137
+          "preziveli": 0.2164
         },
         {
           "dan": 152,
-          "preziveli": 0.2047
+          "preziveli": 0.2073
         },
         {
           "dan": 156,
-          "preziveli": 0.1858
+          "preziveli": 0.1882
         },
         {
-          "dan": 161,
-          "preziveli": 0.1764
+          "dan": 162,
+          "preziveli": 0.1754
         },
         {
-          "dan": 165,
-          "preziveli": 0.1605
-        },
-        {
-          "dan": 172,
-          "preziveli": 0.1427
+          "dan": 168,
+          "preziveli": 0.1586
         }
       ]
     },
@@ -2565,18 +2557,18 @@
       "udeo_aktivnih_pct": 100
     },
     "Četvorosoban": {
-      "n_zavrseni": 12,
-      "n_aktivni": 9,
+      "n_zavrseni": 13,
+      "n_aktivni": 8,
       "dom_medijana": 70,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 58,
       "starost_aktivnih_medijana": 81,
-      "udeo_jos_u_ponudi": 0.3564,
-      "udeo_aktivnih_pct": 43,
+      "udeo_jos_u_ponudi": 0.297,
+      "udeo_aktivnih_pct": 38,
       "skinuti_p25": 31,
       "skinuti_p75": 70,
-      "brzo_do_30d": 25,
+      "brzo_do_30d": 23,
       "sporo_preko_180d": 0,
       "kriva": [
         {
@@ -2626,6 +2618,10 @@
         {
           "dan": 78,
           "preziveli": 0.3564
+        },
+        {
+          "dan": 81,
+          "preziveli": 0.297
         }
       ]
     }
@@ -2646,25 +2642,25 @@
     {
       "kvartil": "50-75%",
       "n": 140,
-      "cena_medijana": 382622,
+      "cena_medijana": 386500,
       "dom_medijana": 28
     },
     {
       "kvartil": "najskuplji 25%",
-      "n": 142,
+      "n": 140,
       "cena_medijana": 539500,
       "dom_medijana": 38
     }
   ],
   "cene": {
     "oglasa_sa_promenom": 210,
-    "ukupno_snizenja": 743,
+    "ukupno_snizenja": 746,
     "prosecno_snizenje_pct": 4.0
   },
   "izvori": {
     "halo": 751,
     "nadjidom": 89,
-    "4zida": 274
+    "4zida": 276
   },
   "napomena": "dom_medijana je Kaplan-Meier procena i JEDINI broj koji se citira kao trajanje oglasa. Aktivni oglasi ulaze u racun kao cenzurisana opazanja (trajali su BAR toliko), umesto da se izbace. naivna_medijana_samo_skinuti je kontrolni broj koji gleda samo zatvorene oglase i sistematski je POTCENJEN — na NB prodaji je davao 13 dana naspram stvarnih 29. Ne citirati ga. starost_aktivnih_medijana je koliko vec stoje oglasi koji su jos u ponudi; to je donja granica, ne trajanje. Medijana se prikazuje tek od 5 oglasa u grupi."
 }
