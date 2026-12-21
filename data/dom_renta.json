@@ -4,7 +4,7 @@
   "pocetak_pracenja": "2026-06-29",
   "ukupno": {
     "n_zavrseni": 1041,
-    "n_aktivni": 275,
+    "n_aktivni": 276,
     "dom_medijana": 23,
     "metod": "kaplan-meier",
     "pouzdano": true,
@@ -713,7 +713,7 @@
     },
     "Belvil": {
       "n_zavrseni": 121,
-      "n_aktivni": 36,
+      "n_aktivni": 37,
       "dom_medijana": 16,
       "metod": "kaplan-meier",
       "pouzdano": true,
@@ -2647,14 +2647,14 @@
     },
     "Trosoban": {
       "n_zavrseni": 13,
-      "n_aktivni": 14,
+      "n_aktivni": 15,
       "dom_medijana": 36,
       "metod": "kaplan-meier",
       "pouzdano": true,
       "naivna_medijana_samo_skinuti": 10,
-      "starost_aktivnih_medijana": 32,
+      "starost_aktivnih_medijana": 27,
       "udeo_jos_u_ponudi": 0.393,
-      "udeo_aktivnih_pct": 52,
+      "udeo_aktivnih_pct": 54,
       "skinuti_p25": 7,
       "skinuti_p75": 15,
       "brzo_do_30d": 77,
@@ -3001,12 +3001,12 @@
   ],
   "cene": {
     "oglasa_sa_promenom": 152,
-    "ukupno_snizenja": 499,
+    "ukupno_snizenja": 501,
     "prosecno_snizenje_pct": 9.4
   },
   "izvori": {
     "halo": 1163,
-    "4zida": 392,
+    "4zida": 393,
     "nadjidom": 71
   },
   "napomena": "dom_medijana je Kaplan-Meier procena i JEDINI broj koji se citira kao trajanje oglasa. Aktivni oglasi ulaze u racun kao cenzurisana opazanja (trajali su BAR toliko), umesto da se izbace. naivna_medijana_samo_skinuti je kontrolni broj koji gleda samo zatvorene oglase i sistematski je POTCENJEN — na NB prodaji je davao 13 dana naspram stvarnih 29. Ne citirati ga. starost_aktivnih_medijana je koliko vec stoje oglasi koji su jos u ponudi; to je donja granica, ne trajanje. Medijana se prikazuje tek od 5 oglasa u grupi."
