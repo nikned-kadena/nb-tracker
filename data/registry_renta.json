@@ -9481,7 +9481,7 @@
     "c3bd8ebdfed90a73": {
       "uid": "c3bd8ebdfed90a73",
       "first_seen": "2026-07-04",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "709c8305f8622526",
@@ -9508,9 +9508,9 @@
       "m2": 42.0,
       "sprat": null,
       "agencija": null,
-      "naslov": "Jednoiposoban stan za izdavanje, Tošin Bunar, 900€, 42m²",
+      "naslov": "New Minel 42m2 ",
       "price_first": 700.0,
-      "price_current": 900,
+      "price_current": 800.0,
       "price_changes": [
         {
           "date": "2026-12-15",
@@ -9576,12 +9576,17 @@
           "date": "2026-12-21",
           "from": 800.0,
           "to": 900
+        },
+        {
+          "date": "2026-12-22",
+          "from": 900,
+          "to": 800.0
         }
       ],
       "days_listed": 171,
-      "cena_m2": 21,
+      "cena_m2": 19,
       "last_seen_src": {
-        "halo": "2026-12-21",
+        "halo": "2026-12-22",
         "4zida": "2026-12-21"
       },
       "fp_nosprat_all": [
@@ -26844,7 +26849,7 @@
         "halo": "2026-12-22"
       },
       "source_ids": {
-        "halo": "71fea0bfb0b2"
+        "halo": "69b24457c8af"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/wellport-id43290/5425647744355?kid=4",
@@ -56360,7 +56365,8 @@
       "price_first": 800.0,
       "price_current": 800.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 23
     },
     "d9f52d3c16b9d050": {
       "uid": "d9f52d3c16b9d050",
@@ -56401,7 +56407,8 @@
       "price_first": 3600.0,
       "price_current": 3600.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 24
     },
     "c9a1f3e77abf1447": {
       "uid": "c9a1f3e77abf1447",
@@ -56442,10 +56449,52 @@
       "price_first": 900.0,
       "price_current": 900.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 19
+    },
+    "7925e604b5d005d1": {
+      "uid": "7925e604b5d005d1",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "fe94c7b153595bfb",
+      "fp_loose_all": [
+        "fe94c7b153595bfb"
+      ],
+      "fp_nosprat": "096d3bf0c848d522",
+      "fp_nosprat_all": [
+        "096d3bf0c848d522"
+      ],
+      "fp_strict_all": [
+        "bd6c12ee4b8bd545"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-22"
+      },
+      "source_ids": {
+        "halo": "3d1dad4b59a9"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---the-one-70166/5425648172870?kid=1"
+      ],
+      "zgrada": "The One",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 60.0,
+      "sprat": null,
+      "agencija": "beostan",
+      "naslov": "Novi Beograd - The one #70166",
+      "price_first": 1000.0,
+      "price_current": 1000.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-22T05:04:00.154085+00:00",
+  "updated_at": "2026-12-22T10:39:29.757216+00:00",
   "last_run": {
     "4zida": "2026-12-21",
     "nadjidom": "2026-12-21",
