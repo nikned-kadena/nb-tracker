@@ -56906,7 +56906,8 @@
       "price_first": 1600.0,
       "price_current": 1600.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 21
     },
     "d72cb1e8f0cb0116": {
       "uid": "d72cb1e8f0cb0116",
@@ -56947,10 +56948,136 @@
       "price_first": 1100.0,
       "price_current": 1100.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 22
+    },
+    "cb52025d767f8a7d": {
+      "uid": "cb52025d767f8a7d",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "c02a538b45e2294d",
+      "fp_loose_all": [
+        "c02a538b45e2294d"
+      ],
+      "fp_nosprat": "b4e245297730817c",
+      "fp_nosprat_all": [
+        "b4e245297730817c"
+      ],
+      "fp_strict_all": [
+        "b20f93391abfa35e"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "source_ids": {
+        "halo": "90bb5ac980f7"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-lux-51/5425648179608?kid=4",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-lux-51/5425648179512?kid=4"
+      ],
+      "zgrada": "Lux 51",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 104.0,
+      "sprat": null,
+      "agencija": "Beopro",
+      "naslov": "Novi Beograd, Lux 51",
+      "price_first": 2000.0,
+      "price_current": 2000.0,
+      "price_changes": [],
+      "cena_m2": 19,
+      "days_listed": 0
+    },
+    "22e909b94740d047": {
+      "uid": "22e909b94740d047",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "1320b9ec37821804",
+      "fp_loose_all": [
+        "1320b9ec37821804"
+      ],
+      "fp_nosprat": "5286a56a22c72bf3",
+      "fp_nosprat_all": [
+        "5286a56a22c72bf3"
+      ],
+      "fp_strict_all": [
+        "dcb93434c350f0a1"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "source_ids": {
+        "halo": "1b1de239549e"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bel-mondo-nov-stan-sa-garazom-polunamesten-id/5425648177829?kid=1"
+      ],
+      "zgrada": "Bel Mondo",
+      "struktura": "garsonjera",
+      "str_label": null,
+      "m2": 34.0,
+      "sprat": null,
+      "agencija": "PropertyBroker",
+      "naslov": "Bel Mondo, nov stan sa garažom, polunamešten ID#51",
+      "price_first": 800.0,
+      "price_current": 800.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "79489c49b90c0f8c": {
+      "uid": "79489c49b90c0f8c",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "bf67b4500202b5f3",
+      "fp_loose_all": [
+        "bf67b4500202b5f3"
+      ],
+      "fp_nosprat": "190051195c5d24f0",
+      "fp_nosprat_all": [
+        "190051195c5d24f0"
+      ],
+      "fp_strict_all": [
+        "006e4e4479d942cc"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-23"
+      },
+      "source_ids": {
+        "halo": "5059273c07f5"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bel-mondo-novogradnja-lux-garaza-id-26400/5425648178617?kid=1"
+      ],
+      "zgrada": "Bel Mondo",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 81.0,
+      "sprat": null,
+      "agencija": "eminent-nekretnine",
+      "naslov": "Bel Mondo, novogradnja, lux, garaža, ID 26400",
+      "price_first": 2000.0,
+      "price_current": 2000.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-23T05:03:38.978794+00:00",
+  "updated_at": "2026-12-23T10:40:21.946093+00:00",
   "last_run": {
     "4zida": "2026-12-22",
     "nadjidom": "2026-12-21",
