@@ -35065,9 +35065,9 @@
     "3b731a5f545a4969": {
       "uid": "3b731a5f545a4969",
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-21",
-      "is_active": false,
-      "deactivated_at": "2026-12-23",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "e1edaaf5a03fe445",
       "fp_loose_all": [
         "e1edaaf5a03fe445"
@@ -35085,7 +35085,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-21"
+        "halo": "2026-12-24"
       },
       "source_ids": {
         "halo": "7a2d4d6b18a5"
@@ -35119,7 +35119,7 @@
           "to": 1350.0
         }
       ],
-      "days_listed": 63,
+      "days_listed": 64,
       "cena_m2": 25
     },
     "2b2742f52277320f": {
@@ -41759,7 +41759,8 @@
         "f6278116c161094d"
       ],
       "fp_strict_all": [
-        "a7c00ade6d7b61c6"
+        "a7c00ade6d7b61c6",
+        "c33ca78c23b646ea"
       ],
       "sources": [
         "halo",
@@ -41785,10 +41786,16 @@
       "agencija": "Benefit",
       "naslov": "Savada, lux stan od 50m2 sa parking mestom",
       "price_first": 950.0,
-      "price_current": 950.0,
-      "price_changes": [],
+      "price_current": 850.0,
+      "price_changes": [
+        {
+          "date": "2026-12-24",
+          "from": 950.0,
+          "to": 850.0
+        }
+      ],
       "days_listed": 46,
-      "cena_m2": 19
+      "cena_m2": 17
     },
     "16dd949523c30fcf": {
       "uid": "16dd949523c30fcf",
@@ -46147,7 +46154,7 @@
         "4zida": "2026-12-03"
       },
       "source_ids": {
-        "halo": "ce394253b947",
+        "halo": "a9fc4667bc11",
         "4zida": "4zida:6b001c47bb3b69d29e0d5261"
       },
       "source_urls": [
@@ -48058,10 +48065,11 @@
         "halo": "2026-12-24"
       },
       "source_ids": {
-        "halo": "149d4da36e6e"
+        "halo": "2299071d6a32"
       },
       "source_urls": [
-        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-luksuzan-penthouse-odmah-uselj/5425648037762?kid=1"
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-luksuzan-penthouse-odmah-uselj/5425648037762?kid=1",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-luksuzan-penthouse-odmah-uselj/5425648037762?kid=4"
       ],
       "zgrada": "Airport Garden",
       "struktura": "4.0",
@@ -52777,9 +52785,9 @@
     "f95e5e19285d9299": {
       "uid": "f95e5e19285d9299",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "is_active": false,
-      "deactivated_at": "2026-12-18",
+      "last_seen": "2026-12-24",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "b2449813c56c23c5",
       "fp_loose_all": [
         "b2449813c56c23c5"
@@ -52789,13 +52797,14 @@
         "c654149ffcb2347f"
       ],
       "fp_strict_all": [
-        "99f36e56ffd2ed4f"
+        "99f36e56ffd2ed4f",
+        "3335d74f04f3c092"
       ],
       "sources": [
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-16"
+        "halo": "2026-12-24"
       },
       "source_ids": {
         "halo": "fa7c5b89f1b1"
@@ -52811,10 +52820,16 @@
       "agencija": "SonataProperties",
       "naslov": "Lux 2.0 stan od 43m2, Sakura Park",
       "price_first": 1100.0,
-      "price_current": 1100.0,
-      "price_changes": [],
-      "days_listed": 10,
-      "cena_m2": 26
+      "price_current": 1000.0,
+      "price_changes": [
+        {
+          "date": "2026-12-24",
+          "from": 1100.0,
+          "to": 1000.0
+        }
+      ],
+      "days_listed": 16,
+      "cena_m2": 23
     },
     "bc8836d608b7ffbd": {
       "uid": "bc8836d608b7ffbd",
@@ -57356,10 +57371,11 @@
       "price_first": 1000.0,
       "price_current": 1000.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 18
     }
   },
-  "updated_at": "2026-12-24T05:04:06.579673+00:00",
+  "updated_at": "2026-12-24T10:49:08.581433+00:00",
   "last_run": {
     "4zida": "2026-12-23",
     "nadjidom": "2026-12-21",
