@@ -46964,7 +46964,7 @@
         "halo": "2026-12-25"
       },
       "source_ids": {
-        "halo": "63e9f230d76a"
+        "halo": "3b8187f94cd9"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---wellport-67606/5425648028945?kid=4",
@@ -48217,7 +48217,7 @@
     "879af8f80d196135": {
       "uid": "879af8f80d196135",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-24",
+      "last_seen": "2026-12-25",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "d865f41d549cb7ec",
@@ -48235,7 +48235,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-24"
+        "halo": "2026-12-25"
       },
       "source_ids": {
         "halo": "a23ad29d593d"
@@ -54077,9 +54077,9 @@
     "45ec3e619cc35822": {
       "uid": "45ec3e619cc35822",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18",
-      "is_active": false,
-      "deactivated_at": "2026-12-20",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "0a8eaa61f25dfae7",
       "fp_loose_all": [
         "0a8eaa61f25dfae7"
@@ -54095,7 +54095,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-18"
+        "halo": "2026-12-25"
       },
       "source_ids": {
         "halo": "cbebc277472b"
@@ -54113,7 +54113,7 @@
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
-      "days_listed": 9,
+      "days_listed": 14,
       "cena_m2": 25
     },
     "3336212a21a9b646": {
@@ -54173,7 +54173,8 @@
         "6e20c28226fa5396"
       ],
       "fp_strict_all": [
-        "273a686fef79bd77"
+        "273a686fef79bd77",
+        "641ca0c4e5a46842"
       ],
       "sources": [
         "halo"
@@ -54196,10 +54197,16 @@
       "agencija": "DukatNekretnine",
       "naslov": "BELVIL-namešten stan",
       "price_first": 1000.0,
-      "price_current": 1000.0,
-      "price_changes": [],
+      "price_current": 900.0,
+      "price_changes": [
+        {
+          "date": "2026-12-25",
+          "from": 1000.0,
+          "to": 900.0
+        }
+      ],
       "days_listed": 14,
-      "cena_m2": 21
+      "cena_m2": 19
     },
     "7546a8b036bfe9d4": {
       "uid": "7546a8b036bfe9d4",
@@ -57565,7 +57572,8 @@
       "price_first": 1300.0,
       "price_current": 1300.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 29
     },
     "4aa4e4914e5700d3": {
       "uid": "4aa4e4914e5700d3",
@@ -57606,7 +57614,8 @@
       "price_first": 650.0,
       "price_current": 650.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 13
     },
     "3c6491351bdbfe00": {
       "uid": "3c6491351bdbfe00",
@@ -57647,10 +57656,93 @@
       "price_first": 1400.0,
       "price_current": 1400.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 26
+    },
+    "332d834194d121e8": {
+      "uid": "332d834194d121e8",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "14c4e09589810084",
+      "fp_loose_all": [
+        "14c4e09589810084"
+      ],
+      "fp_nosprat": "5c8d7b917153cbdf",
+      "fp_nosprat_all": [
+        "5c8d7b917153cbdf"
+      ],
+      "fp_strict_all": [
+        "9e79fe0f7343ca8e"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-25"
+      },
+      "source_ids": {
+        "halo": "f580b5af1c92"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-luksuzan-penthouse-134-m/5425648188759?kid=1"
+      ],
+      "zgrada": "Airport Garden",
+      "struktura": "4.0",
+      "str_label": null,
+      "m2": 134.0,
+      "sprat": null,
+      "agencija": "Exporealestate",
+      "naslov": "Airport Garden | Luksuzan penthouse, 134 m²",
+      "price_first": 2600.0,
+      "price_current": 2600.0,
+      "price_changes": [],
+      "days_listed": 0
+    },
+    "5028cb2a318a0809": {
+      "uid": "5028cb2a318a0809",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "f5c403933286937b",
+      "fp_loose_all": [
+        "f5c403933286937b"
+      ],
+      "fp_nosprat": "92bfea9c1eec0f7a",
+      "fp_nosprat_all": [
+        "92bfea9c1eec0f7a"
+      ],
+      "fp_strict_all": [
+        "8ff0369adde32b9e"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-25"
+      },
+      "source_ids": {
+        "halo": "05467a5a445e"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/bel-mondo-lll-77m2-2-0-lux-parking-novogradn/5425648186384?kid=4"
+      ],
+      "zgrada": "Bel Mondo",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 77.0,
+      "sprat": null,
+      "agencija": "kvadratic.doo",
+      "naslov": "Bel Mondo, lll, 77m2, 2.0, LUX, Parking, Novogradn",
+      "price_first": 1850.0,
+      "price_current": 1850.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-25T05:03:58.335245+00:00",
+  "updated_at": "2026-12-25T10:58:43.052774+00:00",
   "last_run": {
     "4zida": "2026-12-24",
     "nadjidom": "2026-12-21",
