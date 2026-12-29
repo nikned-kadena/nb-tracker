@@ -1,25 +1,44 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "mode": "renta",
   "source": "halo",
-  "total_raw": 170,
-  "total_unique": 121,
+  "total_raw": 172,
+  "total_unique": 124,
   "diff_new": [
-    "c637daa84a0e",
-    "55ee7561d3bf",
-    "873f1c6417f5",
-    "9f5d8abcc765",
-    "2b3f613f753a"
+    "2b6ccd50814b",
+    "a1b5dd7fb95f",
+    "86be15cbd19d",
+    "dc0d7927430b",
+    "8e1150ca0bd2",
+    "a15c7165e960",
+    "2fa60febb8ce",
+    "55612d11967f",
+    "89bff852b82d",
+    "bb3331530563"
   ],
   "diff_removed": [
-    "85c7bcbd63ce",
-    "737f845cbda3",
-    "1ddde968467f",
-    "9519070c31d9",
-    "64c6d9a93d55",
-    "fa7c5b89f1b1"
+    "2b3f613f753a",
+    "e0e5afb1768c",
+    "6af2a76ba48d",
+    "8a55237d0260",
+    "3e18287d150a",
+    "2e10266163b5",
+    "75583ab2272f"
   ],
   "listings": [
+    {
+      "id": "41ba8d1367b8",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-70155/5425648170582?kid=4",
+      "naslov": "Novi Beograd - West 65 #70155",
+      "opis": "50% od prve mesečne zakupnine",
+      "zgrada": "West 65",
+      "struktura": "2.0",
+      "cena": 1200.0,
+      "m2": 68.0,
+      "cena_m2": 18,
+      "agencija": "beostan",
+      "izvor": "halo"
+    },
     {
       "id": "e899ce996605",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/belville-maslacak-namesten-odmah-useljiv-id51/5425648156599?kid=4",
@@ -31,6 +50,32 @@
       "m2": 61.0,
       "cena_m2": 18,
       "agencija": "PropertyBroker",
+      "izvor": "halo"
+    },
+    {
+      "id": "2b6ccd50814b",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-namesten-dvosoban-stan-sa-terasom-70/5425648039520?kid=4",
+      "naslov": "West 65 | Namešten dvosoban stan sa terasom, 70 m²",
+      "opis": "Izdaje se moderno namešten dvosoban stan površine 70 m², na petom spratu kompleksa West 65 na Novom Beogradu, sa pogledom na unutrašnje dvorište i fontanu. Stan se sastoji od prostranog dnevnog boravka sa trpezarijskim delom, kuhinje otvorenog koncepta, odvojene spavaće sobe, kupatila i terase. Kuhinja je kompletno opremljena, a enterijer karakterišu savremen dizajn, neutralni tonovi i pažljivo odabrani detalji. Velike staklene površine doprinose osvetljenosti prostora. West 65 je moderan stambeno-poslovni kompleks koji objedinjuje stanovanje, poslovne sadržaje i West 65 Mall, sa prodajnim i ugostiteljskim objektima. Lokacija na Novom Beogradu pruža pristup brojnim sadržajima i dobru povezanost sa ostalim delovima grada. Garažno mesto na prvom nivou garaže dostupno je uz doplatu od 100 € mesečno. Depozit iznosi dve mesečne zakupnine. Kućni ljubimci nisu dozvoljeni. Stan je dostupan od 1. januara 2027. godine.",
+      "zgrada": "West 65",
+      "struktura": "2.0",
+      "cena": 1300.0,
+      "m2": 70.0,
+      "cena_m2": 19,
+      "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "c637daa84a0e",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-2-0-stan-od-43m2-sakura-park/5425648102007?kid=4",
+      "naslov": "Lux 2.0 stan od 43m2, Sakura Park",
+      "opis": "Lux 2.0 stan od 43m2, Sakura Park Odličan dvosoban stan površine 43m2 na Novom Beogradu, u novoizgrađenom kompleksu Sakura Park, u ulici Jurija Gagarina na 4. spratu, u neposrednoj blizini Delta City-a i reke. Sastoji se od ulaznog hodnika, dnevnog boravka, kuhinje sa trpezarijom, spavaće sobe, kupatila i terase. Odlično je pozicioniran i moderno namešten. Grejanje je podno (toplotne pumpe) po utrošku, a prostor se može dodatno zagrejati ili rashladiti uz pomoć fan coil uređaja. Mogućost zakupa garažnog mesta uz doplatu od 100 evra. Za sve informacijhe pozovite. Agencijska provizija iznosi 50% od cene prve mesečne zakupnine.",
+      "zgrada": "Sakura Park",
+      "struktura": "2.0",
+      "cena": 900.0,
+      "m2": 43.0,
+      "cena_m2": 21,
+      "agencija": "SonataProperties",
       "izvor": "halo"
     },
     {
@@ -82,19 +127,6 @@
       "cena": 1400.0,
       "m2": 54.0,
       "cena_m2": 26,
-      "agencija": "astranowa",
-      "izvor": "halo"
-    },
-    {
-      "id": "8a55237d0260",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-polunamesten-3-0-stan-sa-garazom/5425648191908?kid=4",
-      "naslov": "Soul 64-Polunamešten 3.0 stan sa garažom",
-      "opis": "Soul 64, polunamešten stan sa opcijom zakupa garažnog mesta uz doplatu 100 evra Sastoji se od dnevnog boravka, zasebne kuhinje i ostave, predsoblja, tehničke sobe , dve spavaće sobe sa plakarima, dva kupatila i terase. Ag. provizija 50%. - 8943",
-      "zgrada": "Soul 64",
-      "struktura": "3.0",
-      "cena": 1500.0,
-      "m2": 85.0,
-      "cena_m2": 18,
       "agencija": "astranowa",
       "izvor": "halo"
     },
@@ -333,19 +365,6 @@
       "izvor": "halo"
     },
     {
-      "id": "75583ab2272f",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65-lux-novogradnja-garaza-id-25478/5425646940749?kid=4",
-      "naslov": "West 65, lux, novogradnja, garaža, ID 25478",
-      "opis": "Veoma komforan, lepo sređen stan u luksuznom naselju West 65, potpuno opremljen, poseduje odvojenu spavaću sobu, grejanje je na gas, centralna klimatizacija. Uz stan se izdaje i garažno mesto uz doplatu 100 eur. Useljiv je od 01. januara 2027. godine Ukoliko ovaj stan odgovara Vašim željama, biće nam zadovoljstvo da Vam ga predstavimo uživo! Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
-      "zgrada": "West 65",
-      "struktura": "2.0",
-      "cena": 1300.0,
-      "m2": 70.0,
-      "cena_m2": 19,
-      "agencija": "eminent-nekretnine",
-      "izvor": "halo"
-    },
-    {
       "id": "9635f685ddf3",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-nov-dvosoban-stan-sa-garaznim/5425648180903?kid=4",
       "naslov": "Airport Garden | Nov, dvosoban stan sa garažnim me",
@@ -395,19 +414,6 @@
       "m2": 110.0,
       "cena_m2": 18,
       "agencija": "m-real-estate",
-      "izvor": "halo"
-    },
-    {
-      "id": "e0e5afb1768c",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-lux-51-2-garazna-mesta/5425648179512?kid=4",
-      "naslov": "Novi Beograd, Lux 51,2 garazna mesta ",
-      "opis": "Nov cetvorosoban stan u naselju Lux 51,veoma komforan I svetao, 2 kupatila, terasa, 2 garazna mesta, mogucnost opremanja kuhinje,za svaku preporuku.&nbsp;",
-      "zgrada": "Lux 51",
-      "struktura": "4.0",
-      "cena": 2000.0,
-      "m2": 104.0,
-      "cena_m2": 19,
-      "agencija": "Beopro",
       "izvor": "halo"
     },
     {
@@ -495,9 +501,9 @@
       "opis": "Izdajem potpuno namešten stan na Novom Beogradu u naselju New Minel. Stan je odmah useljiv.",
       "zgrada": "New Minel",
       "struktura": "1.5",
-      "cena": 750.0,
+      "cena": 700.0,
       "m2": 42.0,
-      "cena_m2": 18,
+      "cena_m2": 17,
       "agencija": null,
       "izvor": "halo"
     },
@@ -538,32 +544,6 @@
       "m2": 73.0,
       "cena_m2": 16,
       "agencija": "beostan",
-      "izvor": "halo"
-    },
-    {
-      "id": "41ba8d1367b8",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-70155/5425648170582?kid=4",
-      "naslov": "Novi Beograd - West 65 #70155",
-      "opis": "50% od prve mesečne zakupnine",
-      "zgrada": "West 65",
-      "struktura": "2.0",
-      "cena": 1200.0,
-      "m2": 68.0,
-      "cena_m2": 18,
-      "agencija": "beostan",
-      "izvor": "halo"
-    },
-    {
-      "id": "3e18287d150a",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-4-0-nov-prvo-rentiranje-pentho/5425648086687?kid=4",
-      "naslov": "Airport Garden,4.0,Nov,Prvo rentiranje,Penthouse",
-      "opis": "Nov, Lux, Penthouse, komotan, bez buke, moderan 4.0 stan, otvorenog pogleda,u prestižnom novom stambeno-poslovnom kompleksu Airport Garden. Stan je sa ukusom opremljen kvalitetnim nameštajem, tehnikom i uređajima, odlično saobraćajno povezan, brz pristup na velike bulevare, mostove, aerodrum 15 min, Veliki broj linija javnog prevoza u okruženju(autobus, mini bus, voz). Neposredna blizina Airport city, West 65, ruske škole, Lidla, Rode, Ideje, Maxi., na pešačkoj udajenosti od Delta City, savskog šetališta, doma zdravlja, pijace.... Sastoji se od dnevne sobe spojene sa kuhinjom , spavaće sobe, 2 dečije-radne sobe, 2 kupatila, toaleta, terase pogodne za sedenje i uživanje. Sve sove imaju ugradne ormane. Grejanje je po potrošnji( mali računi) toplotne pumpe. Garažno mesto u ceni. A brand-new, luxury, spacious, and quiet 4-room penthouse with an open view, located in the prestigious new residential and commercial complex, Airport Garden. The apartment is tastefully furnished with high-quality furniture, appliances, and electronics. It boasts excellent transport links, offering quick access to major boulevards and bridges; the airport is just 15 minutes away. The area is well-served by n",
-      "zgrada": "Airport Garden",
-      "struktura": "4.0",
-      "cena": 2500.0,
-      "m2": 134.0,
-      "cena_m2": 19,
-      "agencija": "danos",
       "izvor": "halo"
     },
     {
@@ -671,6 +651,19 @@
       "izvor": "halo"
     },
     {
+      "id": "55ee7561d3bf",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64---lux-namesten-id43413/5425647972216?kid=1",
+      "naslov": "Soul 64 - Lux-Namesten ID#43413",
+      "opis": "Stan je useljiv od 5. decembra, biće putpuno namešten. Garazno mesto uz doplatu od 100e. Kontakt 064 11 32 100 Agencijska provizija 50%",
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "cena": 1200.0,
+      "m2": 55.0,
+      "cena_m2": 22,
+      "agencija": "avangardanekretnine",
+      "izvor": "halo"
+    },
+    {
       "id": "0346e88e43e0",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---belville-69836/5425648198701?kid=1",
       "naslov": "Novi Beograd - Belville #69836",
@@ -680,19 +673,6 @@
       "cena": 1100.0,
       "m2": 60.0,
       "cena_m2": 18,
-      "agencija": "beostan",
-      "izvor": "halo"
-    },
-    {
-      "id": "2e10266163b5",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---belmondo-west-65-70112/5425648154019?kid=1",
-      "naslov": "Novi Beograd - Belmondo west 65 #70112",
-      "opis": "50% od prve mesečne zakupnine",
-      "zgrada": "Bel Mondo",
-      "struktura": "1.0",
-      "cena": 800.0,
-      "m2": 35.0,
-      "cena_m2": 23,
       "agencija": "beostan",
       "izvor": "halo"
     },
@@ -720,19 +700,6 @@
       "m2": 100.0,
       "cena_m2": 30,
       "agencija": "JDPropertiesandConsultingdoo",
-      "izvor": "halo"
-    },
-    {
-      "id": "6af2a76ba48d",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-69647/5425648032260?kid=1",
-      "naslov": "Novi Beograd - West 65 #69647",
-      "opis": "50% od prve mesečne zakupnine",
-      "zgrada": "West 65",
-      "struktura": "2.0",
-      "cena": 1300.0,
-      "m2": 68.0,
-      "cena_m2": 19,
-      "agencija": "beostan",
       "izvor": "halo"
     },
     {
@@ -785,6 +752,19 @@
       "m2": 50.0,
       "cena_m2": 13,
       "agencija": "AG3NCIJA",
+      "izvor": "halo"
+    },
+    {
+      "id": "2fa60febb8ce",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-07-penthouse-prvoklasan/5425648035130?kid=1",
+      "naslov": "Airport Garden 07 | Penthouse | Prvoklasan",
+      "opis": "Izdaje se prostran penthouse u kompleksu Airport Garden na Novom Beogradu , smešten u mirnijem, povučenom delu kompleksa, udaljenom od gradske buke. &nbsp; Stan se nalazi na 12. spratu, ujedno i poslednjem spratu zgrade , što mu pruža dodatnu privatnost, mir i nesmetan pogled u daljinu. Visina plafona od 3 metra dodatno doprinosi osećaju prostranosti, prirodnoj osvetljenosti i prozračnosti enterijera. &nbsp; Stan je funkcionalno organizovan i obuhvata prostranu dnevnu sobu sa trpezarijom, kuhinju, tri spavaće sobe, dva kupatila, dodatni toalet, garderober, vešernicu, ostavu i veliku terasu . Pažljivo osmišljen raspored prostorija pruža visok nivo komfora i jasno odvaja dnevnu od privatne zone stana. &nbsp; Stan se izdaje opremljen , sa kuhinjom, garniturom u dnevnom boravku, opremljenom spavaćom sobom, kao i ugradnim plakarima u hodniku i spavaćoj sobi. &nbsp; Uz stan je na raspolaganju jedno garažno mesto , dok zgrada poseduje četiri lifta, što omogućava brz i jednostavan pristup stanu. &nbsp; Airport Garden je savremen stambeno-poslovni kompleks na Novom Beogradu, pozicioniran u blizini brojnih sadržaja neophodnih za svakodnevni život. U okviru samog kompleksa planirani su restor",
+      "zgrada": "Airport Garden",
+      "struktura": "4.0",
+      "cena": 2500.0,
+      "m2": 134.0,
+      "cena_m2": 19,
+      "agencija": "Kredium",
       "izvor": "halo"
     },
     {
@@ -1110,6 +1090,19 @@
       "m2": 50.0,
       "cena_m2": 22,
       "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "dc0d7927430b",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---bel-mondo-west-65-69704/5425648130218?kid=1",
+      "naslov": "Novi Beograd - Bel Mondo West 65 #69704",
+      "opis": "50% od prve mesečne zakupnine garaza 150e+",
+      "zgrada": "Bel Mondo",
+      "struktura": "1.0",
+      "cena": 800.0,
+      "m2": 35.0,
+      "cena_m2": 23,
+      "agencija": "beostan",
       "izvor": "halo"
     },
     {
@@ -1555,9 +1548,35 @@
       "izvor": "halo"
     },
     {
-      "id": "2b3f613f753a",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-new-minel-garaza/5425648193142?kid=4",
-      "naslov": "Novi Beograd, New Minel,garaza ",
+      "id": "89bff852b82d",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/the-one-premium-enterijer/5425647820252?kid=4",
+      "naslov": "The One, Premium Enterijer",
+      "opis": "Izdajemo luksuzno opremljen stan površine 76 m² u prestižnom kompleksu The One, na Novom Beogradu, koji predstavlja spoj sofisticiranog enterijera, funkcionalnosti i visokog standarda savremenog stanovanja. Stan je pažljivo osmišljen i opremljen premium nameštajem i kvalitetnim materijalima, sa posebnim akcentom na estetiku, komfor i svaki detalj. Enterijer odiše elegancijom i pruža savršen balans između savremenog dizajna i prijatnog ambijenta za svakodnevni život. Po strukturi, stan poseduje dve komforne spavaće sobe, prostranu dnevnu zonu sa kuhinjom i trpezarijom, jedno kupatilo, dodatni toalet i terasu koja upotpunjuje životni prostor. Posebnu vrednost ovoj nekretnini daju premium enterijer, savremena arhitektura kompleksa i atraktivna lokacija na Novom Beogradu. Uz stan se izdaje i garažno parking mesto, koje je uključeno u cenu zakupa. Za sve informacije pozovite. Agencijska provizija iznosi 50% od cene prve mesecne zakupnine.",
+      "zgrada": "The One",
+      "struktura": "3.0",
+      "cena": 2100.0,
+      "m2": 76.0,
+      "cena_m2": 28,
+      "agencija": "SonataProperties",
+      "izvor": "halo"
+    },
+    {
+      "id": "bb3331530563",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/new-minel/5425648083051?kid=4",
+      "naslov": "New Minel",
+      "opis": "Izdajem nov stan(dnevna i spavaca soba 41m2.) u New Minelu-Tosin Bunar.Drugi sprat,opremljen,grijanje, klima, garazno mjesto.",
+      "zgrada": "New Minel",
+      "struktura": "2.0",
+      "cena": 950.0,
+      "m2": 41.0,
+      "cena_m2": 23,
+      "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "55612d11967f",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-new-minel-2-0-garaza/5425648193142?kid=4",
+      "naslov": "Novi Beograd-New Minel 2.0,garaza ",
       "opis": "Moderan stan u novogradnji New Minel, kompletno namesten, odvojena spavaca soba, klima, terasa,ostava, garazno mesto u zgradi, idealan za poslovne ljude ili par. 0693755500",
       "zgrada": "New Minel",
       "struktura": "2.0",
@@ -1568,29 +1587,55 @@
       "izvor": "halo"
     },
     {
-      "id": "c637daa84a0e",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lux-2-0-stan-od-43m2-sakura-park/5425648102007?kid=4",
-      "naslov": "Lux 2.0 stan od 43m2, Sakura Park",
-      "opis": "Lux 2.0 stan od 43m2, Sakura Park Odličan dvosoban stan površine 43m2 na Novom Beogradu, u novoizgrađenom kompleksu Sakura Park, u ulici Jurija Gagarina na 4. spratu, u neposrednoj blizini Delta City-a i reke. Sastoji se od ulaznog hodnika, dnevnog boravka, kuhinje sa trpezarijom, spavaće sobe, kupatila i terase. Odlično je pozicioniran i moderno namešten. Grejanje je podno (toplotne pumpe) po utrošku, a prostor se može dodatno zagrejati ili rashladiti uz pomoć fan coil uređaja. Mogućost zakupa garažnog mesta uz doplatu od 100 evra. Za sve informacijhe pozovite. Agencijska provizija iznosi 50% od cene prve mesečne zakupnine.",
-      "zgrada": "Sakura Park",
-      "struktura": "2.0",
-      "cena": 900.0,
-      "m2": 43.0,
-      "cena_m2": 21,
-      "agencija": "SonataProperties",
+      "id": "8e1150ca0bd2",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---west-65-tower-70245/5425648205799?kid=4",
+      "naslov": "Novi Beograd - West 65 tower #70245",
+      "opis": "50% od prve mesečne zakupnine",
+      "zgrada": "West 65 Kula",
+      "struktura": "1.5",
+      "cena": 1000.0,
+      "m2": 38.0,
+      "cena_m2": 26,
+      "agencija": "beostan",
       "izvor": "halo"
     },
     {
-      "id": "55ee7561d3bf",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64---lux-namesten-id43413/5425647972216?kid=1",
-      "naslov": "Soul 64 - Lux-Namesten ID#43413",
-      "opis": "Stan je useljiv od 5. decembra, biće putpuno namešten. Garazno mesto uz doplatu od 100e. Kontakt 064 11 32 100 Agencijska provizija 50%",
+      "id": "86be15cbd19d",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd--lux-51-2-garazna-mesta/5425648179512?kid=4",
+      "naslov": "Novi Beograd- Lux 51,2 garazna mesta ",
+      "opis": "Nov cetvorosoban stan u naselju Lux 51,veoma komforan I svetao, 2 kupatila, terasa, 2 garazna mesta, mogucnost opremanja kuhinje,za svaku preporuku.&nbsp;",
+      "zgrada": "Lux 51",
+      "struktura": "4.0",
+      "cena": 2000.0,
+      "m2": 104.0,
+      "cena_m2": 19,
+      "agencija": "Beopro",
+      "izvor": "halo"
+    },
+    {
+      "id": "a15c7165e960",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-savada/5425644143131?kid=1",
+      "naslov": "A Blok Savada",
+      "opis": "Stan je na odlicnoj lokaciji,renoviran,tehnika je nova,kuhinja,plakar itd,.Mali troskovi,stan je ususkan,lep pogled.Stan se izdaje na duzi vremenski period.Stan je useljiv od 01.01.2027",
+      "zgrada": "A Blok",
+      "struktura": "1.0",
+      "cena": 750.0,
+      "m2": 35.0,
+      "cena_m2": 21,
+      "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "a1b5dd7fb95f",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-luksuzno-opremljen-2-0-55m/5425647615526?kid=3",
+      "naslov": "Soul 64 | Luksuzno opremljen 2.0 | 55m²",
+      "opis": "Lepo i moderno opremljen 2.0 stan površine 55 m² u atraktivnom kompleksu Soul 64. Stan je funkcionalnog rasporeda, sa prostranim dnevnim boravkom sa kuhinjom i trpezarijom, spavaćom sobom, kupatilom i terasom. Kompletno je namešten i spreman za useljenje, bez dodatnih ulaganja. Soul 64 pruža visok nivo komfora i kvalitetan koncept stanovanja, uz recepciju, bazen, fitness i wellness sadržaje. Garažno mesto je dostupno uz stan i nije uračunato u cenu.",
       "zgrada": "Soul 64",
       "struktura": "2.0",
-      "cena": 1200.0,
+      "cena": 1100.0,
       "m2": 55.0,
-      "cena_m2": 22,
-      "agencija": "avangardanekretnine",
+      "cena_m2": 20,
+      "agencija": "OrvasRealty",
       "izvor": "halo"
     }
   ]
