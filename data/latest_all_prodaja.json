@@ -3,10 +3,12 @@
   "source": "all",
   "date": "2026-12-29",
   "scraped_at": "2026-12-29",
-  "total_raw": 298,
-  "total_unique": 225,
+  "total_raw": 299,
+  "total_unique": 226,
   "total_dups": 73,
-  "diff_new": [],
+  "diff_new": [
+    "466bf05d1d40583a"
+  ],
   "diff_removed": [
     "c0ed6db4c70bf071",
     "ed0ddff19dfa35ca",
@@ -3080,7 +3082,7 @@
     {
       "id": "f27508329a44ac31",
       "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/novi-beograd-belville---bulevar-crvene-armije/5425647746786?kid=1",
-      "naslov": "Dvosoban stan na prodaju, Bulevar Crvene Armije, 315.000€, 60m²",
+      "naslov": "Novi Beograd, Belville - Bulevar Crvene armije",
       "zgrada": "Belvil",
       "agencija": "MOJ Kvadrat",
       "struktura": "2.0",
@@ -3098,9 +3100,9 @@
       "prva_cena": 315000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "dedup_key": "Belvil|60.0|315000.0",
-      "zgrada_izvor": "opis",
+      "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
       "tip_prodaje": null,
@@ -8221,6 +8223,33 @@
       "zgrada_izvor": "opis",
       "agencija_izvor": null,
       "posrednik": null,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "466bf05d1d40583a",
+      "url": "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-ekskluzivan-lux-opremljen-trosoban-st/5425648208514?kid=4",
+      "naslov": "West 65, ekskluzivan, lux opremljen trosoban stan",
+      "zgrada": "West 65",
+      "agencija": "Supermarket",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 98.0,
+      "cena": 580000.0,
+      "cena_m2": 5918,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 580000.0,
+      "promena_cene_pct": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "dedup_key": "West 65|98.0|580000.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
       "tip_prodaje": null,
       "cena_m2_sumnjiva": false
     }

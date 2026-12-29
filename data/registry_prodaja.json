@@ -23677,7 +23677,7 @@
     "f27508329a44ac31": {
       "uid": "f27508329a44ac31",
       "first_seen": "2026-09-29",
-      "last_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "80ccf3a5b8b067a7",
@@ -23705,14 +23705,14 @@
       "m2": 60.0,
       "sprat": "7",
       "agencija": "MOJ KVADRAT D.O.O. ",
-      "naslov": "Dvosoban stan na prodaju, Bulevar Crvene Armije, 315.000€, 60m²",
+      "naslov": "Novi Beograd, Belville - Bulevar Crvene armije",
       "price_first": 315000.0,
       "price_current": 315000.0,
       "price_changes": [],
       "days_listed": 91,
       "cena_m2": 5250,
       "last_seen_src": {
-        "halo": "2026-12-27",
+        "halo": "2026-12-29",
         "nadjidom": "2026-12-22",
         "4zida": "2026-12-28"
       },
@@ -23736,7 +23736,7 @@
         "halo"
       ],
       "source_ids": {
-        "halo": "6947641b4809"
+        "halo": "2520efed0730"
       },
       "source_urls": [
         "https://www.halooglasi.com/nekretnine/prodaja-stanova/lux-namesten-wellport/5425647745362?kid=1",
@@ -43297,9 +43297,50 @@
       "price_changes": [],
       "days_listed": 1,
       "cena_m2": 3757
+    },
+    "466bf05d1d40583a": {
+      "uid": "466bf05d1d40583a",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "f6d93ca61a9bd435",
+      "fp_loose_all": [
+        "f6d93ca61a9bd435"
+      ],
+      "fp_nosprat": "08873a4ff90d5608",
+      "fp_nosprat_all": [
+        "08873a4ff90d5608"
+      ],
+      "fp_strict_all": [
+        "44aeec08bed31f85"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-29"
+      },
+      "source_ids": {
+        "halo": "a9ebddcb9087"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/prodaja-stanova/west-65-ekskluzivan-lux-opremljen-trosoban-st/5425648208514?kid=4"
+      ],
+      "zgrada": "West 65",
+      "struktura": "3.0",
+      "str_label": null,
+      "m2": 98.0,
+      "sprat": null,
+      "agencija": "Supermarket",
+      "naslov": "West 65, ekskluzivan, lux opremljen trosoban stan",
+      "price_first": 580000.0,
+      "price_current": 580000.0,
+      "price_changes": [],
+      "days_listed": 0
     }
   },
-  "updated_at": "2026-12-29T05:02:41.774415+00:00",
+  "updated_at": "2026-12-29T11:29:28.934849+00:00",
   "last_run": {
     "4zida": "2026-12-28",
     "nadjidom": "2026-12-22",
