@@ -40806,9 +40806,9 @@
     "ee9a1ac565e7cb35": {
       "uid": "ee9a1ac565e7cb35",
       "first_seen": "2026-11-05",
-      "last_seen": "2026-12-26",
-      "is_active": false,
-      "deactivated_at": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "is_active": true,
+      "deactivated_at": null,
       "fp_loose": "87b088b57f9a36c7",
       "fp_loose_all": [
         "87b088b57f9a36c7"
@@ -40824,7 +40824,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2026-12-26"
+        "halo": "2026-12-30"
       },
       "source_ids": {
         "halo": "9c862ce6580d"
@@ -40842,7 +40842,7 @@
       "price_first": 2600.0,
       "price_current": 2600.0,
       "price_changes": [],
-      "days_listed": 53,
+      "days_listed": 55,
       "cena_m2": 16
     },
     "8b8f0e977b8416bb": {
@@ -42091,7 +42091,7 @@
       },
       "source_ids": {
         "4zida": "4zida:6aef9ae2c0d4d805e20787a8",
-        "halo": "58b9d3e0b122",
+        "halo": "a19fce5dd19d",
         "nadjidom": "nadjidom:2387346"
       },
       "source_urls": [
@@ -49256,7 +49256,7 @@
     "179256d0668ac49c": {
       "uid": "179256d0668ac49c",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-30",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "a290696c5cd00d75",
@@ -49277,11 +49277,11 @@
         "4zida"
       ],
       "last_seen_src": {
-        "halo": "2026-12-28",
+        "halo": "2026-12-30",
         "4zida": "2026-12-29"
       },
       "source_ids": {
-        "halo": "3e18287d150a",
+        "halo": "97b3dde2822f",
         "4zida": "4zida:6b084beb277e8eb303018b11"
       },
       "source_urls": [
@@ -49289,7 +49289,8 @@
         "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/trosoban-stan/6b084beb277e8eb303018b11",
         "https://www.4zida.rs/izdavanje-stanova/blok-65-novi-beograd-beograd/cetvorosoban-stan/6b084beb277e8eb303018b11",
         "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-4-0-nov-prvo-rentiranje-pentho/5425648086687?kid=4",
-        "https://www.4zida.rs/izdavanje-stanova/blok-64-novi-beograd-beograd/cetvorosoban-stan/6b084beb277e8eb303018b11"
+        "https://www.4zida.rs/izdavanje-stanova/blok-64-novi-beograd-beograd/cetvorosoban-stan/6b084beb277e8eb303018b11",
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/airport-garden-4-0-nov-prvo-rentiranje-pentho/5425648086687?kid=1"
       ],
       "zgrada": "Airport Garden",
       "struktura": "3.0",
@@ -49297,7 +49298,7 @@
       "m2": 134.0,
       "sprat": null,
       "agencija": "danos",
-      "naslov": "Četvorosoban stan za izdavanje, Đorđa Stanojevića, 2.500€, 134m²",
+      "naslov": "Airport Garden,4.0,Nov,Prvo rentiranje,Penthouse",
       "price_first": 1350.0,
       "price_current": 2500,
       "price_changes": [
@@ -59658,7 +59659,8 @@
       "price_first": 750.0,
       "price_current": 750.0,
       "price_changes": [],
-      "days_listed": 0
+      "days_listed": 0,
+      "cena_m2": 17
     },
     "e8341c9ec0701558": {
       "uid": "e8341c9ec0701558",
@@ -59699,10 +59701,52 @@
       "price_first": 1850.0,
       "price_current": 1850.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 21
+    },
+    "0b1773c3d6f510d7": {
+      "uid": "0b1773c3d6f510d7",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "039cbf70caf5dad0",
+      "fp_loose_all": [
+        "039cbf70caf5dad0"
+      ],
+      "fp_nosprat": "baf3737ced00c4c7",
+      "fp_nosprat_all": [
+        "baf3737ced00c4c7"
+      ],
+      "fp_strict_all": [
+        "bcdbdbafea258b11"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2026-12-30"
+      },
+      "source_ids": {
+        "halo": "74ca2ea7aaa2"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/soul-64-lux-2-0-stan-namesten-id3427/5425648212998?kid=1"
+      ],
+      "zgrada": "Soul 64",
+      "struktura": "2.0",
+      "str_label": null,
+      "m2": 54.0,
+      "sprat": null,
+      "agencija": "nekretninegavrilovic",
+      "naslov": "Soul 64, lux 2.0 stan, namešten ID#3427",
+      "price_first": 1400.0,
+      "price_current": 1400.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2026-12-30T05:02:57.250300+00:00",
+  "updated_at": "2026-12-30T11:05:01.636200+00:00",
   "last_run": {
     "4zida": "2026-12-29",
     "nadjidom": "2026-12-21",
