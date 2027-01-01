@@ -1,35 +1,33 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "mode": "renta",
   "source": "halo",
-  "total_raw": 162,
-  "total_unique": 122,
+  "total_raw": 158,
+  "total_unique": 120,
   "diff_new": [
-    "97b3dde2822f",
-    "d14a5cad3bdc",
-    "8166b55d5e27",
-    "7ccdf89fdd7d",
-    "4ee0d5d43e08",
-    "7b28badd1712",
-    "d5e6caa34aff",
-    "ce394253b947",
-    "149d4da36e6e"
+    "3b8187f94cd9",
+    "c01ed9473531"
   ],
   "diff_removed": [
-    "9ed6de20d7e1",
-    "a9fc4667bc11",
-    "74a9b46daa6e",
-    "8569d258bfed",
-    "0346e88e43e0",
-    "b9f445a581db",
-    "890667b21a12",
-    "18510b06c345",
-    "2299071d6a32",
-    "2fa60febb8ce",
-    "5dfed86cb47a",
-    "290a34c2862a"
+    "ca60b1c64a45",
+    "b5bd81dd4d58",
+    "63e9f230d76a",
+    "9f32ce93d160"
   ],
   "listings": [
+    {
+      "id": "7ccdf89fdd7d",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/namesten-dvosoban-stan-new-minel-od-11-januar/5425648218818?kid=4",
+      "naslov": "Namešten dvosoban stan, New Minel, od 11. januara",
+      "opis": "Izdajem namešten dvosoban apartman u kompleksu New Minel, Tošin bunar, Novi Beograd. 48 m2, drugi sprat, lift. Ulica i zgrada su mirne. Dnevna soba, kuhinja, odvojena spavaća soba, kupatilo i terasa. Nameštaj i bela tehnika su kompletni. Posteljina i posuđe nisu uključeni. Useljiv od 11. januara 2027. Kirija: 750 € mesečno Režije: 120 € mesečno, fiksno cele godine (struja, voda, Infostan i internet) Depozit: 1500 € Zakup: 12 meseci, uz ugovor i zapisnik o primopredaji Najviše dve osobe. Pušenje samo na terasi. Ljubimac po dogovoru, uz poseban depozit. Moguć je i zakup na firmu, uz fakturu. Direktno od vlasnika, bez agencijske provizije. Napišite u poruci ko bi stanovao, od kog datuma i na koliko dugo. ENGLISH: Furnished one-bedroom apartment in New Minel, 48 m2, 2nd floor, lift, terrace. Available from 11 January 2027. Rent EUR 750 + EUR 120 fixed utilities (electricity, water, heating and building charges, internet). Deposit EUR 1500. 12-month lease, maximum two people, smoking on the terrace only. Company lease possible. No agency fee.",
+      "zgrada": "New Minel",
+      "struktura": "2.0",
+      "cena": 750.0,
+      "m2": 48.0,
+      "cena_m2": 16,
+      "agencija": null,
+      "izvor": "halo"
+    },
     {
       "id": "dd922f91d505",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---a-blok-69916/5425648066647?kid=4",
@@ -41,6 +39,32 @@
       "m2": 56.0,
       "cena_m2": 18,
       "agencija": "beostan",
+      "izvor": "halo"
+    },
+    {
+      "id": "7b28badd1712",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savada-3-tosin-bunar-kompletno-namesten-stan/5425648217289?kid=4",
+      "naslov": "Savada 3, Tošin bunar kompletno namešten stan sa ",
+      "opis": "Izdajem kompletno namešten i opremljen stan od 34 m² na 8. spratu zgrade Savada 3, u ulici Tošin bunar 181, na Novom Beogradu. Stan čine svetla dnevna soba sa delom za spavanje, trpezarija povezana sa kuhinjom, kupatilo i lođa. Gleda na ulicu Tošin bunar, sa otvorenim pogledom i dosta zelenila preko puta. Soba : trpezarijski sto sa stolicama, bračni krevet, mali kauč, klub sto, trokrilni plakar, TV, klima Kuhinja : ugradna ploča i rerna, mašina za sudove, kombinovani frižider Kupatilo : kada, veš mašina, bojler Ostalo : parket, električne roletne, interfon, centralno grejanje, lift U blizini su West 65, Airport City i železnička stanica Tošin bunar. Uslovi: Kirija: 780 € mesečno + režije Depozit: jedna mesečna kirija Odmah useljiv Izdaje se isključivo nepušačima, bez kućnih ljubimaca",
+      "zgrada": "Savada",
+      "struktura": "1.0",
+      "cena": 780.0,
+      "m2": 34.0,
+      "cena_m2": 23,
+      "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "c01ed9473531",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/2-0-stan-namesten-sa-garazom---belville---pet/5425648112906?kid=4",
+      "naslov": "2.0 stan namešten sa garažom - Belville - pet frie",
+      "opis": "Izdaje se stan u naselju Belville, u zgradi Jorgovan, odmah pored Delta City-ja. Odlična povezanost sa ostalim delovma grada, kao i blizina Airport City-ja. Karakteristike stana: - površina - 60m2: stan + terasa - dnevni boravak sa trpezarijom i kuhinjom, spavaća soba, kuptailo - izdaje se namešten - centralno grejanje - klima - opcija zakupa i garažnog mesta na nivou -1 (cena 100 eur) - dozvoljeni kućni ljubimci - depozit Agencijska provizija iznosi 50% od iznosa jedne mesečne zakupnine.",
+      "zgrada": "Belvil",
+      "struktura": "2.0",
+      "cena": 900.0,
+      "m2": 60.0,
+      "cena_m2": 15,
+      "agencija": "BrickPro",
       "izvor": "halo"
     },
     {
@@ -408,19 +432,6 @@
       "izvor": "halo"
     },
     {
-      "id": "9f32ce93d160",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/belvil-jorgovan-lux-useljiv-garaza-id19700/5425648191333?kid=4",
-      "naslov": "Belvil,Jorgovan,lux,useljiv,garaža ID#19700",
-      "opis": "Stan je kompletno namešten sa belom tehnikom, takođe poseduje dve klime (u obe sobe), veš mašinu, mašinu za sudove, dva američka plakara - jedan u spavaćoj sobi drugi u hodniku, namešten internet, TV sbb. Sastoji se od: dnevnog boravka, spavaće sobe, trpezarije, kuhinje, kupatila i terase. Lokacija stana je izuzetno povoljna, direktan izlaz na tržni centar Delta City, pružajući vam brz pristup svim potrebnim sadržajima i uslugama. Dozvoljeni manji kućni ljubimci. Stan je odmah useljiv. Postoji mogućnost doplate za 1 garažno mesto u iznosu od 100e mesečno. Agencijska provizija 50% od prve zakupnine.",
-      "zgrada": "Belvil",
-      "struktura": "2.0",
-      "cena": 900.0,
-      "m2": 60.0,
-      "cena_m2": 15,
-      "agencija": "bilding-nekretnine-d-o-o",
-      "izvor": "halo"
-    },
-    {
       "id": "878a8ca9269a",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd-new-minel-tosin-bunar-2-5/5425648189625?kid=4",
       "naslov": "Novi Beograd | New Minel | Tošin Bunar | 2.5",
@@ -496,45 +507,6 @@
       "m2": 55.0,
       "cena_m2": 16,
       "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "63e9f230d76a",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---wellport-67606/5425648028945?kid=4",
-      "naslov": "Novi Beograd - Wellport #67606",
-      "opis": "50% od prve mesečne zakupnine",
-      "zgrada": "Wellport",
-      "struktura": "3.0",
-      "cena": 1800.0,
-      "m2": 90.0,
-      "cena_m2": 20,
-      "agencija": "beostan",
-      "izvor": "halo"
-    },
-    {
-      "id": "ca60b1c64a45",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/lastavice-lux-novogradnja-garaza-id-23474/5425645022682?kid=4",
-      "naslov": "Lastavice, lux, novogradnja, garaža, ID 23474",
-      "opis": "Funkcionalan stan u stambeno-poslovnom kompleksu Lastavice. Kompleks je visokog kvaliteta gradnje, na odličnoj lokaciji, preko puta TC Delta City. Stan je kompletno opremljen, poseduje dnevni boravak sa trpezarijom i kuhinjom koji zajedno čine jednu celinu, odvojenu spavaću sobu, kupatilo i prostranu terasu. Svetao je, južno orijentisan, sa pogledom na reku. Zgrada poseduje visok nivo obezbeđenja, recepciju sa portirom, kao i lepo uređen dečiji park. Garažno mesto je uračunato u cenu. Useljiv od 31. decembra 2026. godine &nbsp; Ukoliko ovaj stan odgovara Vašim željama, biće nam zadovoljstvo da Vam ga predstavimo uživo! Agencijska provizija za zakupca se plaća u iznosu od 50% + PDV dogovorene jednomesečne zakupnine za period zakupa u trajanju do 12 meseci",
-      "zgrada": "Lastavica",
-      "struktura": "1.5",
-      "cena": 900.0,
-      "m2": 46.0,
-      "cena_m2": 20,
-      "agencija": "eminent-nekretnine",
-      "izvor": "halo"
-    },
-    {
-      "id": "b5bd81dd4d58",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-lux-stan-sa-garazom/5425648072049?kid=4",
-      "naslov": "A blok, lux stan sa garažom",
-      "opis": "A Blok, LUX stan u III fazi, garaza uključena u cenu. Svetao,klimatizovan, useljiv 01.januara Ag provizija 50 % ID 7315. - 7315",
-      "zgrada": "A Blok",
-      "struktura": "2.0",
-      "cena": 1000.0,
-      "m2": 55.0,
-      "cena_m2": 18,
-      "agencija": "astranowa",
       "izvor": "halo"
     },
     {
@@ -639,6 +611,45 @@
       "m2": 50.0,
       "cena_m2": 20,
       "agencija": null,
+      "izvor": "halo"
+    },
+    {
+      "id": "44710ebfdeb5",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=1",
+      "naslov": "West 65 - Lux penthaus",
+      "opis": "Ovaj prelepi, luksuzni stan se nalazi u jednom od najaktuelnijih modernih kompleksa u Beogradu – naselju West 65, koje predstavlja savršen spoj privatnosti i urbane dinamike, uz prelepo uređene zajedničke prostore i vrhunsku infrastrukturu. Kompleks ima video nadzor i obezbeđenje 24/7. Odlično je povezan sa ostalim delovima grada. Penthaus ima četvorosobnu strukturu i ukupnu površinu 194m², od čega je 108m² grejna površina i 86m² fenomenalna terasa. Stan je trostrano orijentisan, što obezbeđuje dobru osvetljenost tokom dana. Raspored podrazumeva ulazni hodnik, dnevnu sobu sa trpezarijom, kuhinju, tri spavaće sobe, letnju kuhinju na terasi, ostavu, kupatilo i toalet. Uz stan su obezbeđena dva garažna mesta, a svako se izdaje po ceni od 150 EUR. Posrednička naknada je u skladu sa Opštim uslovima poslovanja BENEFIT NEKRETNINE DOO, koje možete videti na našem sajtu www.benefitnekretnine.rs Agencija Benefit nekretnine - agent Luka",
+      "zgrada": "West 65",
+      "struktura": "4.0",
+      "cena": 2700.0,
+      "m2": 194.0,
+      "cena_m2": 14,
+      "agencija": "Benefit",
+      "izvor": "halo"
+    },
+    {
+      "id": "d5e6caa34aff",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/new-minel-n-beograd-tosin-bunar-2-0-lux-stan/5425648218997?kid=1",
+      "naslov": "NEW Minel N.Beograd, Tošin bunar 2.0 lux stan",
+      "opis": "LUKSUZAN STAN 2.0, 42 m² | NOVOGRADNJA | TOŠIN BUNAR | NOVI BEOGRAD Izdaje se luksuzan, potpuno nov i moderno opremljen dvosoban stan površine 42 m², u novoj stambenoj zgradi na Tošinom bunaru, Novi Beograd. Stan je svetao, funkcionalan i pažljivo uređen. Sastoji se od dnevne sobe sa izlazom na terasu, trpezarijskog dela, kompletno opremljene kuhinje, prostrane spavaće sobe, kupatila sa tuš-kabinom i predsoblja sa garderoberima. Grejanje je centralno, uz split sistem klimatizacije. Odlična lokacija omogućava brzu povezanost sa auto-putem, aerodromom Nikola Tesla i ostalim delovima grada. U blizini se nalaze tržni centri, prodavnice, restorani i brojni sadržaji. Stan je odmah useljiv. Dugoročan zakup, minimum godinu dana. Depozit u visini jedne mesečne zakupnine. Agencijska provizija 50% od prve mesečne zakupnine. MAXIS GROUP DOO Broj u registru posrednika:1850 Agent prodaje: Bojan Vranić, licenca br. 5744 &nbsp;060/0660 429",
+      "zgrada": "New Minel",
+      "struktura": "2.0",
+      "cena": 800.0,
+      "m2": 40.0,
+      "cena_m2": 20,
+      "agencija": "MaxisGroup1",
+      "izvor": "halo"
+    },
+    {
+      "id": "4ee0d5d43e08",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-16-stan-prefinjenog-luksuza-izdavanje/5425648216313?kid=1",
+      "naslov": "A blok 16 | Stan prefinjenog luksuza | Izdavanje",
+      "opis": "U prilici smo da vam ponudimo za zakup stan vrhunskog kvaliteta gradnje i jedinstvene završne obrade i dizajna enterijera, na izuzetno atraktivnoj lokaciji, u prestižnom satambeno-poslovnom naselju A blok . &nbsp; Stan je u velikoj meri dodatno adaptiran prema potrebama prvog i jedinog vlasnika - uz upotrebu orahovog drveta, kamena, vrhunskog parketa, fan-coil klimatizacije, a sa nameštajem od punog drveta, đakuzi kadom, surround muzičkim ozvučenjem u celom stanu... &nbsp; Na spratu postoje svega dva stana , što garantuje posebnu kulturu intimnosti življenja i visoke higijene! &nbsp; Stan je trosoban i izuzetno funkcionalno koncipiran , a poseduje veliki open space dnevni boravak sa izdvojenim kuhinjsko-trpezarijskim delom , dve komforne spavaće sobe, od kojih svaka ima svoje ozbiljne kapacitete za odlaganje stvari, dva kupatila i lepu prostranu i dobro ušuškanu natkrivenu terasu. &nbsp; &nbsp; Stan izuzetog stila, neprolaznog kvaliteta nameštaja i tehnike, a stan je sveže okrečen i ne zahteva nikakva veća ulaganja za život budućih stanara! &nbsp; Mogućnost zakupa garažnog mesta , po ceni od 100 eur. &nbsp; Depozit je obavezan! &nbsp; Kredium je prepoznat kao Platinum &amp; Gold Ag",
+      "zgrada": "A Blok",
+      "struktura": "3.0",
+      "cena": 1500.0,
+      "m2": 71.0,
+      "cena_m2": 21,
+      "agencija": "Kredium",
       "izvor": "halo"
     },
     {
@@ -1500,6 +1511,19 @@
       "izvor": "halo"
     },
     {
+      "id": "3b8187f94cd9",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---wellport-67606/5425648028945?kid=1",
+      "naslov": "Novi Beograd - Wellport #67606",
+      "opis": "50% od prve mesečne zakupnine",
+      "zgrada": "Wellport",
+      "struktura": "3.0",
+      "cena": 1800.0,
+      "m2": 90.0,
+      "cena_m2": 20,
+      "agencija": "beostan",
+      "izvor": "halo"
+    },
+    {
       "id": "d38e244d0d5b",
       "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/wellport-kula-retko-na-trzistu-id10007/5425648078264?kid=1",
       "naslov": "Wellport kula , retko na tržištu ID#10007",
@@ -1549,71 +1573,6 @@
       "m2": 176.0,
       "cena_m2": 19,
       "agencija": "m-real-estate",
-      "izvor": "halo"
-    },
-    {
-      "id": "44710ebfdeb5",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/west-65---lux-penthaus/5425647646062?kid=1",
-      "naslov": "West 65 - Lux penthaus",
-      "opis": "Ovaj prelepi, luksuzni stan se nalazi u jednom od najaktuelnijih modernih kompleksa u Beogradu – naselju West 65, koje predstavlja savršen spoj privatnosti i urbane dinamike, uz prelepo uređene zajedničke prostore i vrhunsku infrastrukturu. Kompleks ima video nadzor i obezbeđenje 24/7. Odlično je povezan sa ostalim delovima grada. Penthaus ima četvorosobnu strukturu i ukupnu površinu 194m², od čega je 108m² grejna površina i 86m² fenomenalna terasa. Stan je trostrano orijentisan, što obezbeđuje dobru osvetljenost tokom dana. Raspored podrazumeva ulazni hodnik, dnevnu sobu sa trpezarijom, kuhinju, tri spavaće sobe, letnju kuhinju na terasi, ostavu, kupatilo i toalet. Uz stan su obezbeđena dva garažna mesta, a svako se izdaje po ceni od 150 EUR. Posrednička naknada je u skladu sa Opštim uslovima poslovanja BENEFIT NEKRETNINE DOO, koje možete videti na našem sajtu www.benefitnekretnine.rs Agencija Benefit nekretnine - agent Luka",
-      "zgrada": "West 65",
-      "struktura": "4.0",
-      "cena": 2700.0,
-      "m2": 194.0,
-      "cena_m2": 14,
-      "agencija": "Benefit",
-      "izvor": "halo"
-    },
-    {
-      "id": "7ccdf89fdd7d",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/namesten-dvosoban-stan-new-minel-od-11-januar/5425648218818?kid=4",
-      "naslov": "Namešten dvosoban stan, New Minel, od 11. januara",
-      "opis": "Izdajem namešten dvosoban apartman u kompleksu New Minel, Tošin bunar, Novi Beograd. 48 m2, drugi sprat, lift. Ulica i zgrada su mirne. Dnevna soba, kuhinja, odvojena spavaća soba, kupatilo i terasa. Nameštaj i bela tehnika su kompletni. Posteljina i posuđe nisu uključeni. Useljiv od 11. januara 2027. Kirija: 750 € mesečno Režije: 120 € mesečno, fiksno cele godine (struja, voda, Infostan i internet) Depozit: 1500 € Zakup: 12 meseci, uz ugovor i zapisnik o primopredaji Najviše dve osobe. Pušenje samo na terasi. Ljubimac po dogovoru, uz poseban depozit. Moguć je i zakup na firmu, uz fakturu. Direktno od vlasnika, bez agencijske provizije. Napišite u poruci ko bi stanovao, od kog datuma i na koliko dugo. ENGLISH: Furnished one-bedroom apartment in New Minel, 48 m2, 2nd floor, lift, terrace. Available from 11 January 2027. Rent EUR 750 + EUR 120 fixed utilities (electricity, water, heating and building charges, internet). Deposit EUR 1500. 12-month lease, maximum two people, smoking on the terrace only. Company lease possible. No agency fee.",
-      "zgrada": "New Minel",
-      "struktura": "2.0",
-      "cena": 750.0,
-      "m2": 48.0,
-      "cena_m2": 16,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "7b28badd1712",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/savada-3-tosin-bunar-kompletno-namesten-stan/5425648217289?kid=4",
-      "naslov": "Savada 3, Tošin bunar kompletno namešten stan sa ",
-      "opis": "Izdajem kompletno namešten i opremljen stan od 34 m² na 8. spratu zgrade Savada 3, u ulici Tošin bunar 181, na Novom Beogradu. Stan čine svetla dnevna soba sa delom za spavanje, trpezarija povezana sa kuhinjom, kupatilo i lođa. Gleda na ulicu Tošin bunar, sa otvorenim pogledom i dosta zelenila preko puta. Soba : trpezarijski sto sa stolicama, bračni krevet, mali kauč, klub sto, trokrilni plakar, TV, klima Kuhinja : ugradna ploča i rerna, mašina za sudove, kombinovani frižider Kupatilo : kada, veš mašina, bojler Ostalo : parket, električne roletne, interfon, centralno grejanje, lift U blizini su West 65, Airport City i železnička stanica Tošin bunar. Uslovi: Kirija: 780 € mesečno + režije Depozit: jedna mesečna kirija Odmah useljiv Izdaje se isključivo nepušačima, bez kućnih ljubimaca",
-      "zgrada": "Savada",
-      "struktura": "1.0",
-      "cena": 780.0,
-      "m2": 34.0,
-      "cena_m2": 23,
-      "agencija": null,
-      "izvor": "halo"
-    },
-    {
-      "id": "d5e6caa34aff",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/new-minel-n-beograd-tosin-bunar-2-0-lux-stan/5425648218997?kid=1",
-      "naslov": "NEW Minel N.Beograd, Tošin bunar 2.0 lux stan",
-      "opis": "LUKSUZAN STAN 2.0, 42 m² | NOVOGRADNJA | TOŠIN BUNAR | NOVI BEOGRAD Izdaje se luksuzan, potpuno nov i moderno opremljen dvosoban stan površine 42 m², u novoj stambenoj zgradi na Tošinom bunaru, Novi Beograd. Stan je svetao, funkcionalan i pažljivo uređen. Sastoji se od dnevne sobe sa izlazom na terasu, trpezarijskog dela, kompletno opremljene kuhinje, prostrane spavaće sobe, kupatila sa tuš-kabinom i predsoblja sa garderoberima. Grejanje je centralno, uz split sistem klimatizacije. Odlična lokacija omogućava brzu povezanost sa auto-putem, aerodromom Nikola Tesla i ostalim delovima grada. U blizini se nalaze tržni centri, prodavnice, restorani i brojni sadržaji. Stan je odmah useljiv. Dugoročan zakup, minimum godinu dana. Depozit u visini jedne mesečne zakupnine. Agencijska provizija 50% od prve mesečne zakupnine. MAXIS GROUP DOO Broj u registru posrednika:1850 Agent prodaje: Bojan Vranić, licenca br. 5744 &nbsp;060/0660 429",
-      "zgrada": "New Minel",
-      "struktura": "2.0",
-      "cena": 800.0,
-      "m2": 40.0,
-      "cena_m2": 20,
-      "agencija": "MaxisGroup1",
-      "izvor": "halo"
-    },
-    {
-      "id": "4ee0d5d43e08",
-      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/a-blok-16-stan-prefinjenog-luksuza-izdavanje/5425648216313?kid=1",
-      "naslov": "A blok 16 | Stan prefinjenog luksuza | Izdavanje",
-      "opis": "U prilici smo da vam ponudimo za zakup stan vrhunskog kvaliteta gradnje i jedinstvene završne obrade i dizajna enterijera, na izuzetno atraktivnoj lokaciji, u prestižnom satambeno-poslovnom naselju A blok . &nbsp; Stan je u velikoj meri dodatno adaptiran prema potrebama prvog i jedinog vlasnika - uz upotrebu orahovog drveta, kamena, vrhunskog parketa, fan-coil klimatizacije, a sa nameštajem od punog drveta, đakuzi kadom, surround muzičkim ozvučenjem u celom stanu... &nbsp; Na spratu postoje svega dva stana , što garantuje posebnu kulturu intimnosti življenja i visoke higijene! &nbsp; Stan je trosoban i izuzetno funkcionalno koncipiran , a poseduje veliki open space dnevni boravak sa izdvojenim kuhinjsko-trpezarijskim delom , dve komforne spavaće sobe, od kojih svaka ima svoje ozbiljne kapacitete za odlaganje stvari, dva kupatila i lepu prostranu i dobro ušuškanu natkrivenu terasu. &nbsp; &nbsp; Stan izuzetog stila, neprolaznog kvaliteta nameštaja i tehnike, a stan je sveže okrečen i ne zahteva nikakva veća ulaganja za život budućih stanara! &nbsp; Mogućnost zakupa garažnog mesta , po ceni od 100 eur. &nbsp; Depozit je obavezan! &nbsp; Kredium je prepoznat kao Platinum &amp; Gold Ag",
-      "zgrada": "A Blok",
-      "struktura": "3.0",
-      "cena": 1500.0,
-      "m2": 71.0,
-      "cena_m2": 21,
-      "agencija": "Kredium",
       "izvor": "halo"
     }
   ]
