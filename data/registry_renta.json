@@ -58578,7 +58578,7 @@
     "614a06643bf9bb70": {
       "uid": "614a06643bf9bb70",
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "is_active": true,
       "deactivated_at": null,
       "fp_loose": "4fed1cc6eed7ab5a",
@@ -58596,7 +58596,7 @@
         "halo"
       ],
       "last_seen_src": {
-        "halo": "2027-01-01"
+        "halo": "2027-01-02"
       },
       "source_ids": {
         "halo": "64c6d9a93d55"
@@ -60362,10 +60362,52 @@
       "price_first": 780.0,
       "price_current": 780.0,
       "price_changes": [],
+      "days_listed": 0,
+      "cena_m2": 23
+    },
+    "55f3a41ef5a10bad": {
+      "uid": "55f3a41ef5a10bad",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "is_active": true,
+      "deactivated_at": null,
+      "fp_loose": "9e724de7997d2778",
+      "fp_loose_all": [
+        "9e724de7997d2778"
+      ],
+      "fp_nosprat": "3212ba0d22c20e8f",
+      "fp_nosprat_all": [
+        "3212ba0d22c20e8f"
+      ],
+      "fp_strict_all": [
+        "2aa58f1bdb540cfb"
+      ],
+      "sources": [
+        "halo"
+      ],
+      "last_seen_src": {
+        "halo": "2027-01-02"
+      },
+      "source_ids": {
+        "halo": "cac5be732727"
+      },
+      "source_urls": [
+        "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---savada-a-blok-70279/5425648225169?kid=1"
+      ],
+      "zgrada": "A Blok",
+      "struktura": "1.0",
+      "str_label": null,
+      "m2": 35.0,
+      "sprat": null,
+      "agencija": "beostan",
+      "naslov": "Novi Beograd - Savada a blok #70279",
+      "price_first": 750.0,
+      "price_current": 750.0,
+      "price_changes": [],
       "days_listed": 0
     }
   },
-  "updated_at": "2027-01-02T05:03:28.998151+00:00",
+  "updated_at": "2027-01-02T10:43:32.683830+00:00",
   "last_run": {
     "4zida": "2027-01-01",
     "nadjidom": "2026-12-21",

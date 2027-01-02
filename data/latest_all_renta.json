@@ -3,11 +3,12 @@
   "source": "all",
   "date": "2027-01-02",
   "scraped_at": "2027-01-02",
-  "total_raw": 280,
+  "total_raw": 281,
   "total_unique": 195,
-  "total_dups": 85,
+  "total_dups": 86,
   "diff_new": [
-    "18062ddade801409"
+    "18062ddade801409",
+    "55f3a41ef5a10bad"
   ],
   "diff_removed": [
     "bb7ff29dfc0864d8",
@@ -6756,7 +6757,7 @@
       "prva_cena": 1000.0,
       "promena_cene_pct": null,
       "first_seen": "2026-12-26",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "dedup_key": "New Minel|48.0|1000.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
@@ -7708,6 +7709,33 @@
       "first_seen": "2027-01-02",
       "last_seen": "2027-01-02",
       "dedup_key": "Savada|34.0|780.0",
+      "zgrada_izvor": "naslov",
+      "agencija_izvor": "scraper",
+      "posrednik": true,
+      "tip_prodaje": null,
+      "cena_m2_sumnjiva": false
+    },
+    {
+      "id": "55f3a41ef5a10bad",
+      "url": "https://www.halooglasi.com/nekretnine/izdavanje-stanova/novi-beograd---savada-a-blok-70279/5425648225169?kid=1",
+      "naslov": "Novi Beograd - Savada a blok #70279",
+      "zgrada": "A Blok",
+      "agencija": "Beostan",
+      "struktura": "1.0",
+      "str_label": null,
+      "m2": 35.0,
+      "cena": 750.0,
+      "cena_m2": 21,
+      "sprat": null,
+      "izvori": [
+        "halo"
+      ],
+      "dana_na_trzistu": 0,
+      "prva_cena": 750.0,
+      "promena_cene_pct": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "dedup_key": "A Blok|35.0|750.0",
       "zgrada_izvor": "naslov",
       "agencija_izvor": "scraper",
       "posrednik": true,
